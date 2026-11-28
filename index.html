@@ -12,7 +12,7 @@
   <meta property="og:image" content="https://mr-radio.github.io/bukahyeon-dashboard/assets/pwa/icon-512.png">
   <meta property="og:url" content="https://mr-radio.github.io/bukahyeon-dashboard/">
   <link rel="canonical" href="https://mr-radio.github.io/bukahyeon-dashboard/">
-  <link rel="stylesheet" href="assets/styles.css?v=20261128-chat-share">
+  <link rel="stylesheet" href="assets/styles.css?v=20261128-abacus-visitors">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" href="assets/pwa/icon-192.png">
   <link rel="apple-touch-icon" href="assets/pwa/icon-192.png">
@@ -57,9 +57,11 @@
   </main>
   <footer class="site-footer">
     <span class="site-footer-notice">개인이 운영하는 정보 대시보드 · 조합 공식 사이트가 아닙니다.</span>
-    <a class="site-visit-count" href="https://hitscounter.dev/history?url=https%3A%2F%2Fmr-radio.github.io%2Fbukahyeon-dashboard%2F" target="_blank" rel="noopener noreferrer" title="오늘·누적 페이지 조회수 (새로고침 포함, 고유 방문자 수가 아닙니다)" aria-label="오늘 및 누적 페이지 조회 횟수 자세히 보기">
-      <img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fmr-radio.github.io%2Fbukahyeon-dashboard%2F&amp;label=Views&amp;color=%23174a3c&amp;style=flat&amp;tz=Asia%2FSeoul" loading="eager" decoding="async" referrerpolicy="no-referrer" alt="오늘 / 누적 조회수" height="16">
-    </a>
+    <span class="visitor-totals" title="한국시간 기준, 브라우저별 하루 1회 기록합니다. 실제 고유 인원 수와 다를 수 있습니다.">
+      <span>오늘 방문자 <b data-visitor-today aria-live="polite">—</b></span>
+      <span aria-hidden="true" class="visitor-divider">·</span>
+      <span>누적 방문 <b data-visitor-total aria-live="polite">—</b></span>
+    </span>
   </footer>
 </div>
 <dialog id="pwaDialog" class="pwa-dialog" aria-labelledby="pwaTitle"><div class="pwa-dialog-head"><strong id="pwaTitle"></strong><button type="button" id="pwaClose" aria-label="닫기">×</button></div><div id="pwaBody"></div><p id="pwaStatus" role="status"></p></dialog>
@@ -75,5 +77,6 @@ const PREMIUM_DAILY_HISTORY={"2":[{"date":"2026-11-25","value":14.30375},{"date"
 </script>
 <script src="assets/app.js?v=20261128-chat-buttons"></script>
 <script src="assets/pwa/pwa.js"></script>
+<script src="assets/visitor-counter.js?v=20261128-abacus-visitors" defer></script>
 </body>
 </html>
