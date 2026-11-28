@@ -2,12 +2,12 @@
   "date": "2026-11-29",
   "timezone": "Asia/Seoul",
   "startedAt": "2026-11-29T07:25:00+09:00",
-  "status": "in_progress",
+  "status": "completed_with_limitations",
   "categories": {
     "news": {
       "status": "partial",
-      "newCount": 6,
-      "cutoff": "2026-11-29T07:36:00+09:00",
+      "newCount": 8,
+      "cutoff": "2026-11-29T07:32:00+09:00",
       "savedFiles": [
         "index.html"
       ],
@@ -18,7 +18,7 @@
       "status": "completed",
       "newCount": 3,
       "checkedBlogs": 6,
-      "cutoff": "2026-11-29T07:38:00+09:00",
+      "cutoff": "2026-11-29T07:35:00+09:00",
       "savedFiles": [
         "index.html"
       ],
@@ -28,7 +28,7 @@
     "seoul": {
       "status": "completed",
       "newCount": 4,
-      "cutoff": "2026-11-29T07:43:00+09:00",
+      "cutoff": "2026-11-29T07:37:00+09:00",
       "savedFiles": [
         "index.html"
       ],
@@ -58,7 +58,127 @@
         "index.html"
       ],
       "resumeAt": null
+    },
+    "nearby": {
+      "status": "partial",
+      "newCount": 0,
+      "cutoff": "2026-11-29T07:40:00+09:00",
+      "savedFiles": [
+        "index.html"
+      ],
+      "results": [
+        {
+          "name": "경희궁자이 2단지",
+          "status": "incomplete",
+          "reason": "mola 원문 실거래 갱신 지연. 검색 교차검토했으나 최신 신고·취소 상태까지 확인 못함. 기존 값·확인일 보존."
+        },
+        {
+          "name": "마포래미안푸르지오 2단지",
+          "status": "incomplete",
+          "reason": "mola 원문 실거래 갱신 지연. KB는 선택된84.89㎡ 타입만 노출하여 전체84㎡대 최신 신고·취소를 확인 못함. 4단지 자료도 검토했으나 기존 기록보다 새84매매 없음."
+        },
+        {
+          "name": "마포자이힐스테이트 라첼스",
+          "status": "completed",
+          "newCount": 0,
+          "sourceAsOf": "2026-11-28",
+          "contractDate": "2026-11-10",
+          "price": 30,
+          "size": "84.99㎡",
+          "floor": "15층",
+          "tradeType": "분양권",
+          "canceled": false
+        }
+      ],
+      "resumeAt": "경희궁자이·마래푸 실거래 출처의 갱신 복구 후 최신 신고·취소 확인"
+    },
+    "premium3": {
+      "status": "completed",
+      "scope": "partial",
+      "newCount": 1,
+      "surveyDate": "2026-11-29",
+      "count": 21,
+      "min": 10.4,
+      "max": 12,
+      "average": 11.085714285714285,
+      "totalAdvertised": 42,
+      "savedFiles": [
+        "data/premium/2026-11-29-3.json",
+        "index.html"
+      ],
+      "limitation": "공개 목록 첫 30개 카드 중 독립 URL 28개를 검토. P·피·프리미엄 명시 금액만 추출하고 동일 면적·층의 중복 의심 2건 제외. 그룹 매물 2카드는 상세 P 미노출로 제외. 브라우저 경로는 네이버 오류 페이지로 이동해 전체 42건 전수확인 불가.",
+      "resumeAt": "네이버 브라우저 오류 해소 후 나머지 매물 및 그룹 매물 확인",
+      "cutoff": "2026-11-29T07:40:00+09:00"
+    },
+    "premium2": {
+      "status": "completed",
+      "scope": "partial",
+      "newCount": 1,
+      "surveyDate": "2026-11-29",
+      "count": 18,
+      "min": 12.5,
+      "max": 16.48,
+      "average": 13.848888888888887,
+      "totalAdvertised": 46,
+      "savedFiles": [
+        "data/premium/2026-11-29-2.json",
+        "index.html"
+      ],
+      "limitation": "첫 30개 카드의 독립 URL 25개와 기존 중복 비교 대상 상세를 확인. P·피·프리미엄 명시 금액만 추출. 면적·가격·P·타입으로 중복 의심을 제외하되 주소·동호수 미공개로 완전한 식별은 불가. 32.84㎡ 두 매물은 가격/P 및 위치 안내가 달라 유지. 전수조사 아님.",
+      "resumeAt": "네이버 브라우저 오류 해소 후 나머지 매물 및 그룹 매물 확인",
+      "cutoff": "2026-11-29T07:42:00+09:00"
     }
   },
-  "savedFiles": []
+  "savedFiles": [
+    "index.html",
+    "data/chat/2026-11-28.json",
+    "data/premium/2026-11-29-3.json",
+    "data/premium/2026-11-29-2.json",
+    "data/updates/2026-11-29.json"
+  ],
+  "completedAt": "2026-11-29T07:46:00+09:00",
+  "timeNote": "자료 기준 시각은 한국시간 조회 시각을 분 단위로 기록. 아현뚜방만 전날 23:59:59까지이며 29일 대화는 제외.",
+  "github": {
+    "saved": true,
+    "indexBlobSha": "0ddcf6a200027ab9871ccd6120e4a4cb1a48c38c",
+    "rereadVerified": true
+  },
+  "publicDeployment": {
+    "status": "verified",
+    "url": "https://mr-radio.github.io/bukahyeon-dashboard/",
+    "checkedAt": "2026-11-29T07:45:37+09:00",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "checks": [
+      "홈 2×2 카드·NEW 표시 보존",
+      "최근 등록일 11/29 표시",
+      "28일 브리핑 주요사항~11번 주제 전체 표시",
+      "톡방 바로가기·공유 버튼 보존",
+      "북3 11.09억·북2 13.85억 및 표본 수·범위·한계 표시",
+      "홈14일·상세30일 그래프 5개 조사일 기록",
+      "전주 비교 자료 없음 표시",
+      "기존 앱·PWA·Abacus 방문 통계 스크립트 보존",
+      "가로 넘침 없음"
+    ],
+    "observedConsoleErrors": 0
+  },
+  "incomplete": [
+    {
+      "category": "news",
+      "reason": "카페 hansuri2250/8370 원문 로그인 필요. 검색 결과 노출 범위 밖 자료의 완전성 확인 불가.",
+      "resumeAt": "공개 본문이 제공되면 검증 후 추가"
+    },
+    {
+      "category": "nearby",
+      "reason": "경희궁자이2·마래푸2 실거래 출처 갱신 지연. 최신 신고·취소 검증 미완료.",
+      "resumeAt": "출처 갱신 복구 또는 최신 원자료 확보 시 재확인"
+    },
+    {
+      "category": "premium",
+      "reason": "북3 전체42개·북2전체46개 중 일부 표본. 네이버 브라우저는 오류 페이지로 연결되고 스크랩은 첫30카드까지만 로드.",
+      "resumeAt": "나머지 카드와 그룹 매물 확인"
+    }
+  ]
 }
