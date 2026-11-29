@@ -209,7 +209,7 @@
   "presentationUpdates": [
     {
       "type": "article_summary_expansion",
-      "status": "saved",
+      "status": "completed",
       "requestedBehavior": "제목 클릭 시 충분한 항목별 요약을 펼치고 원문 보기 버튼으로만 외부 이동. 다른 글을 열면 이전 글 자동 접기.",
       "scope": [
         "최근소식",
@@ -231,7 +231,19 @@
         "syntax": true,
         "sharedSummary": true,
         "escapedText": true,
-        "public": "pending"
+        "public": {
+          "status": "verified",
+          "newsExpansion": true,
+          "blogExpansion": true,
+          "detailSummarySections": 5,
+          "sharedOriginalUrl": true,
+          "previousArticleAutoCollapsed": true,
+          "titleScrollTop": 12,
+          "latestFivePreserved": true,
+          "horizontalOverflow": false,
+          "pagesBuild": "success",
+          "consoleErrors": 0
+        }
       }
     }
   ]
