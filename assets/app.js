@@ -202,20 +202,7 @@ function homeTiles() {
 }
 
 let newsMode = '전체';
-function newsRows() {
-  const q = ($('nq')?.value || '').trim().toLowerCase();
-  const source = newsMode === '서울 정비사업'
-    ? DATA.seoul.map(x => ({...x,kind:'뉴스',area:'서울 정비사업'})) : DATA.news;
-  const items = newestFirst(source.filter(x =>
-    (newsMode==='서울 정비사업'||newsMode==='전체'||x.kind===newsMode) &&
-    (!q || (x.title+' '+x.source+' '+articleSummaryText(x)+' '+(x.area||'')).toLowerCase().includes(q))));
-  if (!items.length) return '<div class="news-empty">등록된 '+esc(newsMode)+' 소식이 없습니다.<small>검증된 새 글이 수집되면 여기에 표시됩니다.</small></div>';
-  return items.map(x => '<details class="news-card article-brief"><summary>'+
-    '<span class="news-meta"><span class="news-tag">'+(x.kind==='뉴스'?'NEWS':x.kind==='블로그'?'BLOG':esc(x.kind))+'</span>'+
-    badgeIfNew(newsMode==='서울 정비사업'?'seoul':'news',x.url)+'<time>'+esc(x.date.replaceAll('-','.'))+'</time><span>·</span><span>'+esc(x.source)+'</span><span class="origin-note">· '+esc(x.area||'북아현')+'</span></span>'+
-    '<span class="news-headline">'+esc(x.title)+'</span></summary>'+
-    '<div class="article-summary">'+articleSummaryHtml(x)+articleOriginal(x)+'</div></details>').join('');
-}
+function newsRows(){let q=(document.getElementById('nq')?.value||'').trim().toLowerCase();let source=newsMode==='서울 정비사업'?DATA.seoul.map(x=>({...x,kind:'뉴스',area:'서울 정비사업'})):DATA.news;let items=source.filter(x=>(newsMode==='서울 정비사업'||newsMode==='전체'||x.kind===newsMode)&&(!q||(x.title+' '+x.source+' '+x.summary+' '+(x.area||'')).toLowerCase().includes(q))).sort((a,b)=>b.date.localeCompare(a.date));if(!items.length)return `<div class="news-empty">등록된 ${esc(newsMode)} 소식이 없습니다.<small>검증된 새 글이 수집되면 여기에 표시됩니다.</small></div>`;return items.map(x=>`<a class="news-card" target="_blank" rel="noopener noreferrer" href="${esc(x.url)}" aria-label="게시글 원문 열기: ${esc(x.title)}"><div class="news-meta"><span class="news-tag">${x.kind==='뉴스'?'NEWS':x.kind==='블로그'?'BLOG':esc(x.kind)}</span>${badgeIfNew(newsMode==='서울 정비사업'?'seoul':'news',x.url)}<time>${esc(x.date.replaceAll('-','.'))}</time><span>·</span><span>${esc(x.source)}</span><span class="origin-note">· ${esc(x.area||'북아현')} · 원문 바로가기 ↗</span></div><div class="news-headline">${esc(x.title)}</div><p>${esc(x.summary||'관련 보도를 원문에서 확인할 수 있습니다.')}</p></a>`).join('')}
 
 function newsDetail(){return `<div class="news-filter" role="group" aria-label="소식 유형">${['전체','뉴스','블로그','카페','서울 정비사업'].map(t=>`<button type="button" class="news-chip ${t===newsMode?'selected':''}" data-news-mode="${t}" aria-pressed="${t===newsMode}">${t}</button>`).join('')}</div><div class="seoul-search"><input id="nq" type="search" placeholder="북아현3구역 · 조합 · 이주 등 검색" aria-label="최근소식 검색"></div><div class="news-cards" id="newsItems">${newsRows()}</div>`}
 
