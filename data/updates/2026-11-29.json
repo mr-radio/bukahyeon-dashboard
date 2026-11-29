@@ -266,6 +266,232 @@
         "blogDetailedSummaryPreserved": true,
         "pagesBuild": "success"
       }
+    },
+    {
+      "type": "six_blogs_latest_five_bullet_summaries",
+      "status": "saved",
+      "request": "6명 최신5개씩 총30개를 번호·소제목 없이 점 목록으로 요약",
+      "style": "원문 핵심 주장·이유·결론을 2~4개 문단으로 압축. 각 문단은 • 로 시작. 공통 제목·번호 없음. 사실·의견·광고·거래완료·과거 일정 구분.",
+      "summaryCount": 30,
+      "authors": [
+        {
+          "id": "ahyeonddu",
+          "count": 5
+        },
+        {
+          "id": "philipcommunications",
+          "count": 5
+        },
+        {
+          "id": "yoonyoung17",
+          "count": 5
+        },
+        {
+          "id": "miryeo2032",
+          "count": 5
+        },
+        {
+          "id": "heros0694",
+          "count": 5
+        },
+        {
+          "id": "joyland7499",
+          "count": 5
+        }
+      ],
+      "verifiedSources": [
+        {
+          "url": "https://blog.naver.com/ahyeonddu/224496666853",
+          "date": "2026-11-29",
+          "title": "(103) 철거계약 관련 반론(?)에 대한 아현뚜의 입장",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/ahyeonddu/224494229201",
+          "date": "2026-11-27",
+          "title": "(102) 북아현 3구역과 업무추진비",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/ahyeonddu/224493044124",
+          "date": "2026-11-26",
+          "title": "(101) 2026년 11월 26일 북아현3구역 뉴스레터(feat. 아현뚜 카톡방)",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/ahyeonddu/224490455972",
+          "date": "2026-11-24",
+          "title": "(100) 100화 기념 소감 + 제320회 서대문구의회 제2차 재정건설위원회(2026.11.24) 내용 요약",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/ahyeonddu/224486204675",
+          "date": "2026-11-21",
+          "title": "(99) 가재울7구역이 북3에 주는 시사점",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://m.blog.naver.com/philipcommunications/224493866988",
+          "date": "2026-11-27",
+          "title": "[아파트 회장이 정비사업 조합장에게 전하는 이야기] 비싼 나무를 심는 것과 좋은 나무를 심는 것은 다르다",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://m.blog.naver.com/philipcommunications/224490467292",
+          "date": "2026-11-24",
+          "title": "[아파트 회장이 정비사업 조합장에게 전하는 이야기] 좋은 조경은 아파트를 짓기 전부터 시작된다",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://m.blog.naver.com/philipcommunications/224487549130",
+          "date": "2026-11-22",
+          "title": "[아파트 회장이 정비사업 조합장에게 전하는 이야기] 도면에는 작지만, 삶에서는 큰 것들",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://m.blog.naver.com/philipcommunications/224486460181",
+          "date": "2026-11-21",
+          "title": "[아파트 회장이 정비사업 조합장에게 전하는 이야기] 마루 한 장, 타일 한 장에도 이유가 있다",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://m.blog.naver.com/philipcommunications/224486325731",
+          "date": "2026-11-21",
+          "title": "[아파트 회장이 정비사업 조합장에게 전하는 이야기] 창문이 넓어지면 집이 달라진다",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/yoonyoung17/224480414327",
+          "date": "2026-11-17",
+          "title": "북아현3구역 일지 #28 — 공사비 검증과 조합원 부담",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/yoonyoung17/224478356298",
+          "date": "2026-11-15",
+          "title": "북아현3구역 일지 #27 — 새 집행부에 바라는 점",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/yoonyoung17/224468315128",
+          "date": "2026-11-07",
+          "title": "북아현 3구역 일지 #26 — 업체 지원과 조합 운영",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/yoonyoung17/224463364072",
+          "date": "2026-11-03",
+          "title": "북아현3구역 일지 #25",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/miryeo2032/224493294027",
+          "date": "2026-11-26",
+          "title": "북아현2구역 조합장 선고 결과, 벌금 90만 원!",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://m.blog.naver.com/miryeo2032/224477073768",
+          "date": "2026-11-14",
+          "title": "북아현3구역 급매물이 나오는 이유는? 지금이 매수 기회일까요?",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://m.blog.naver.com/miryeo2032/224477059351",
+          "date": "2026-11-14",
+          "title": "북아현3구역 급급매물",
+          "method": "본문 이미지 브라우저 화면 확인"
+        },
+        {
+          "url": "https://blog.naver.com/miryeo2032/224462640011",
+          "date": "2026-11-02",
+          "title": "북아현2구역 관리처분인가 조건사항 직권취소!",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/miryeo2032/224434490650",
+          "date": "2026-10-07",
+          "title": "북아현2구역 분양신청 철회 공고가 왔다고요? 현금청산 희망 조합원 대상 안내입니다",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://m.blog.naver.com/heros0694/224496130194",
+          "date": "2026-11-28",
+          "title": "북아현2구역 프리미엄 12.5억 거래｜이주의 공포가 만들어낸 급매물인가?",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/heros0694/224492666843",
+          "date": "2026-11-26",
+          "title": "북아현2구역 북아현맨션 관리실 폐쇄 및 전기·수도 공급 종료 안내",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/heros0694/224485696977",
+          "date": "2026-11-21",
+          "title": "순천 주암면 대봉감 과 첫눈 아미산 전경",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/heros0694/224481622662",
+          "date": "2026-11-18",
+          "title": "북아현2구역 이주 본격화｜빠른 이주 속도, 그러나 마지막 1%가 가장 어렵습니다",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/heros0694/224480266097",
+          "date": "2026-11-17",
+          "title": "태산명동서일필(泰山鳴動鼠一匹)",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://m.blog.naver.com/joyland7499/224495987204",
+          "date": "2026-11-28",
+          "title": "[추천] 무허가 지상권 매매 - 북아현 3구역",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://m.blog.naver.com/joyland7499/224495898152",
+          "date": "2026-11-28",
+          "title": "북아현 2구역 소식 - 겨울철 공실 재확인하기 (11월 28일)",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://m.blog.naver.com/joyland7499/224495024661",
+          "date": "2026-11-27",
+          "title": "[추천] 북아현 2구역 P 13억 84타입 입주권 급매",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/yoonyoung17/224447940328",
+          "date": "2026-10-20",
+          "title": "북아현 3구역 일지 #24",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/joyland7499/224494714887",
+          "date": "2026-11-27",
+          "title": "[거래완료] 북아현 2구역 P 13.1억",
+          "method": "공개 원문 본문 확인"
+        },
+        {
+          "url": "https://blog.naver.com/joyland7499/224494247851",
+          "date": "2026-11-27",
+          "title": "[조건변동 급매 거래완료] P 10.5억 (11월 27일)",
+          "method": "공개 원문 본문 확인"
+        }
+      ],
+      "corrections": [
+        "부자 언니 되기 #24 게시일2026-10-20 복구 및 최신5개 순서 수정",
+        "부동산랜드 11/27 거래완료 글2건 누락 추가 및 최신5개 복구"
+      ],
+      "newBlogPosts": 2,
+      "newsChanged": false,
+      "premiumChanged": false,
+      "files": [
+        "index.html"
+      ],
+      "publicVerification": "pending"
     }
   ]
 }
