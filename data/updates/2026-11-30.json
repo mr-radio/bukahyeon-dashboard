@@ -4,11 +4,20 @@
   "status": "in_progress",
   "items": {
     "news": {
-      "status": "incomplete",
-      "newCount": 0,
-      "cutoff": "2026-11-29T21:15:12.259Z",
-      "reason": "네이버 뉴스·블로그·카페 검색 일부 성공. 추가 최신순·관련도 페이지 수집 엔진 오류, jaegebal/6548747 본문 미노출. 대체 경로 확인 예정.",
-      "resumeAt": "검색 및 공개 원문 대체 수집"
+      "status": "partial",
+      "newCount": 2,
+      "cutoff": "2026-11-29T21:20:33.850Z",
+      "savedFiles": [
+        "index.html"
+      ],
+      "reason": "네이버 최신순 검색과 원문 확인 후2건 추가. 카페 jaegebal/6548747 본문 미노출. 일부 키워드 검색 실패로 누락 여부 전수 확인 불가.",
+      "excluded": [
+        {
+          "url": "https://blog.naver.com/lessword/224495556936",
+          "reason": "구청 총회 소집 가능일 산정 등 핵심 법률·일정 주장의 근거를 확인하지 못해 제외"
+        }
+      ],
+      "resumeAt": "공개 카페 본문 및 추가 키워드 결과 확인"
     }
   },
   "notes": []
