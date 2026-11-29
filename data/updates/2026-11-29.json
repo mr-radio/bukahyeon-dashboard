@@ -248,7 +248,7 @@
     },
     {
       "type": "restore_news_direct_links",
-      "status": "saved",
+      "status": "completed",
       "scope": [
         "최근소식",
         "서울 정비사업"
@@ -259,7 +259,13 @@
         "assets/app.js",
         "index.html"
       ],
-      "validation": "pending"
+      "validation": {
+        "public": "verified",
+        "newsOriginalLinks": 60,
+        "newsAccordions": 0,
+        "blogDetailedSummaryPreserved": true,
+        "pagesBuild": "success"
+      }
     }
   ]
 }
