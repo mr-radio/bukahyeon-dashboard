@@ -17,7 +17,8 @@
           "reason": "구청 총회 소집 가능일 산정 등 핵심 법률·일정 주장의 근거를 확인하지 못해 제외"
         }
       ],
-      "resumeAt": "공개 카페 본문 및 추가 키워드 결과 확인"
+      "resumeAt": "공개 카페 본문 및 추가 키워드 결과 확인",
+      "additionalSearch": "대체 검색 엔진은 blog.naver.com·news.naver.com robots.txt 차단 반환"
     },
     "blogs": {
       "status": "completed",
@@ -28,7 +29,8 @@
         "index.html"
       ],
       "method": "PC 카테고리 목록 직접 조회. 오류는 Playwright로 전환. 신진수 RSS 게시시각2026-11-29 23:59:10 확인. 부동산랜드 RSS 최신5개 대조. 최신5개와 모든글보기 유지.",
-      "resumeAt": null
+      "resumeAt": null,
+      "validationFix": "공개 검증에서 신규 글 categoryNo 누락 확인 후47로 보완"
     },
     "seoul": {
       "status": "partial",
@@ -38,7 +40,8 @@
         "index.html"
       ],
       "reason": "네이버 최신순 검색에서 11/29 저녁~11/30 오전5건 원문 확인. 리모델링 기사는 기존 사건 중복 제외. 검색 노출 제한으로 이전 등록시각까지 전체 구간 확인은 미완료.",
-      "resumeAt": "11/29 오전~저녁 미노출 기사 확인"
+      "resumeAt": "11/29 오전~저녁 미노출 기사 확인",
+      "additionalSearch": "대체 검색 엔진은 blog.naver.com·news.naver.com robots.txt 차단 반환"
     },
     "chat": {
       "status": "completed",
@@ -101,6 +104,30 @@
         }
       ],
       "resumeAt": "경희궁자이·마래푸 최신 신고·취소 원자료 확보"
+    },
+    "premium3": {
+      "status": "incomplete",
+      "newCount": 0,
+      "attemptDate": "2026-11-30",
+      "surveyDatePreserved": "2026-11-29",
+      "reason": "Firecrawl 시간 초과 후 이미지 제외·60초 제한으로 재시도했으나 모든 엔진 실패. 브라우저는 네이버 오류 페이지로 이동. 직접 지도 경로도 응답 지연으로 중단.",
+      "savedFiles": [
+        "index.html"
+      ],
+      "resumeAt": "네이버 원문 목록 접근 복구 후 P 명시 매물 재수집",
+      "preservedCount": 21
+    },
+    "premium2": {
+      "status": "incomplete",
+      "newCount": 0,
+      "attemptDate": "2026-11-30",
+      "surveyDatePreserved": "2026-11-29",
+      "reason": "Firecrawl 이미지 제외·60초 제한으로 조회했으나 모든 엔진 실패.",
+      "savedFiles": [
+        "index.html"
+      ],
+      "resumeAt": "네이버 원문 목록 접근 복구 후 P 명시 매물 재수집",
+      "preservedCount": 18
     }
   },
   "notes": []
