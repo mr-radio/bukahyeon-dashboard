@@ -214,21 +214,20 @@
   },
   "publicDeployment": {
     "status": "verified",
-    "url": "https://mr-radio.github.io/bukahyeon-dashboard/",
-    "checkedAt": "2026-11-30T06:34:47.924+09:00",
+    "url": "https://mr-radio.github.io/bukahyeon-dashboard/#prices",
+    "checkedAt": "2026-11-30T07:11:41.446+09:00",
     "build": {
+      "head": "a39afc7ccbe811ed5a551183b68e2a576bb64697",
       "status": "completed",
-      "conclusion": "success",
-      "head": "a55c5311a2f3c977b40bb1273189f3758a4d6356"
+      "conclusion": "success"
     },
     "checks": [
-      "최근소식2건 원문 링크 표시",
-      "블로그 새글categoryNo47 보완·최신5개·점목록4개·원문버튼",
-      "11/29 브리핑 주요사항 및12개 주제 전체 표시",
-      "서울 뉴스5건·유형필터 작동",
-      "북3 11.09억·북2 13.85억 11/29자료 및11/30지연 표시",
-      "홈2×2카드·톡방바로가기·방문통계 표시",
-      "가로 넘침 없음(1363×936 화면)"
+      "조사2026.11.30·북3평균11.13억·북2평균14.21억 표시",
+      "북3범위10.4~12억·북2범위12.5~17억·각표본30건",
+      "재수집지연표시해제",
+      "30일그래프 확인일6일·전주비교자료없음",
+      "주변3단지실거래·신규출처링크",
+      "가로넘침없음"
     ]
   },
   "savedFiles": [
@@ -395,6 +394,24 @@
           }
         ],
         "otherDataPreserved": true
+      },
+      "publicDeployment": {
+        "status": "verified",
+        "url": "https://mr-radio.github.io/bukahyeon-dashboard/#prices",
+        "checkedAt": "2026-11-30T07:11:41.446+09:00",
+        "build": {
+          "head": "a39afc7ccbe811ed5a551183b68e2a576bb64697",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        "checks": [
+          "조사2026.11.30·북3평균11.13억·북2평균14.21억 표시",
+          "북3범위10.4~12억·북2범위12.5~17억·각표본30건",
+          "재수집지연표시해제",
+          "30일그래프 확인일6일·전주비교자료없음",
+          "주변3단지실거래·신규출처링크",
+          "가로넘침없음"
+        ]
       }
     }
   ]
