@@ -1,12 +1,12 @@
 {
   "date": "2026-11-30",
-  "startedAt": "2026-11-29T21:13:49.122Z",
-  "status": "in_progress",
+  "startedAt": "2026-11-30T06:13:49.122+09:00",
+  "status": "completed_with_limitations",
   "items": {
     "news": {
       "status": "partial",
       "newCount": 2,
-      "cutoff": "2026-11-29T21:20:33.850Z",
+      "cutoff": "2026-11-30T06:20:33.850+09:00",
       "savedFiles": [
         "index.html"
       ],
@@ -24,7 +24,7 @@
       "status": "completed",
       "newCount": 1,
       "checkedBlogs": 6,
-      "cutoff": "2026-11-29T21:21:21.823Z",
+      "cutoff": "2026-11-30T06:21:21.823+09:00",
       "savedFiles": [
         "index.html"
       ],
@@ -35,7 +35,7 @@
     "seoul": {
       "status": "partial",
       "newCount": 5,
-      "cutoff": "2026-11-29T21:23:42.501Z",
+      "cutoff": "2026-11-30T06:23:42.501+09:00",
       "savedFiles": [
         "index.html"
       ],
@@ -50,7 +50,7 @@
         "2026-11-29"
       ],
       "sourceExportedAt": "2026-11-30T06:07:00+09:00",
-      "sourceModifiedAt": "2026-11-29T21:08:02.749Z",
+      "sourceModifiedAt": "2026-11-30T06:08:02.749+09:00",
       "lastConversationAt": "2026-11-30T00:12:00+09:00",
       "cutoff": "2026-11-29T23:59:59+09:00",
       "sourceCharacters": 48475,
@@ -76,7 +76,7 @@
     "nearby": {
       "status": "partial",
       "newCount": 0,
-      "cutoff": "2026-11-29T21:27:35.618Z",
+      "cutoff": "2026-11-30T06:27:35.618+09:00",
       "savedFiles": [
         "index.html"
       ],
@@ -130,5 +130,106 @@
       "preservedCount": 18
     }
   },
-  "notes": []
+  "notes": [
+    "검색·수집 실패 항목은 신규0건 조사완료로 처리하지 않음. 북2·북3 기존확인시세·조사일·일별기록 보존. 11/30일 P 기록을 만들지 않음."
+  ],
+  "timezone": "Asia/Seoul",
+  "completedAt": "2026-11-30T06:34:47.924+09:00",
+  "github": {
+    "saved": true,
+    "rereadVerified": true,
+    "checks": {
+      "chatMatches": true,
+      "chatCount": 1,
+      "excludedToday": true,
+      "newsAdded": 2,
+      "seoulAdded": 5,
+      "blogs": [
+        {
+          "id": "ahyeonddu",
+          "preview": 5
+        },
+        {
+          "id": "philipcommunications",
+          "preview": 5
+        },
+        {
+          "id": "yoonyoung17",
+          "preview": 5
+        },
+        {
+          "id": "miryeo2032",
+          "preview": 5
+        },
+        {
+          "id": "heros0694",
+          "preview": 5
+        },
+        {
+          "id": "joyland7499",
+          "preview": 5
+        }
+      ],
+      "newBlogShown": true,
+      "premiumPreserved": true,
+      "premiumBaseUnchanged": true,
+      "historyUnchanged": true,
+      "scripts": [
+        "<script src=\"assets/app.js?v=20261129-blog-summaries-only\">",
+        "<script src=\"assets/pwa/pwa.js\">",
+        "<script src=\"assets/visitor-counter.js?v=20261128-abacus-visitors\" defer>"
+      ]
+    }
+  },
+  "publicDeployment": {
+    "status": "verified",
+    "url": "https://mr-radio.github.io/bukahyeon-dashboard/",
+    "checkedAt": "2026-11-30T06:34:47.924+09:00",
+    "build": {
+      "status": "completed",
+      "conclusion": "success",
+      "head": "a55c5311a2f3c977b40bb1273189f3758a4d6356"
+    },
+    "checks": [
+      "최근소식2건 원문 링크 표시",
+      "블로그 새글categoryNo47 보완·최신5개·점목록4개·원문버튼",
+      "11/29 브리핑 주요사항 및12개 주제 전체 표시",
+      "서울 뉴스5건·유형필터 작동",
+      "북3 11.09억·북2 13.85억 11/29자료 및11/30지연 표시",
+      "홈2×2카드·톡방바로가기·방문통계 표시",
+      "가로 넘침 없음(1363×936 화면)"
+    ]
+  },
+  "savedFiles": [
+    "index.html",
+    "data/chat/2026-11-29.json",
+    "data/updates/2026-11-30.json"
+  ],
+  "incomplete": [
+    {
+      "category": "news",
+      "reason": "네이버 최신순 검색과 원문 확인 후2건 추가. 카페 jaegebal/6548747 본문 미노출. 일부 키워드 검색 실패로 누락 여부 전수 확인 불가.",
+      "resumeAt": "공개 카페 본문 및 추가 키워드 결과 확인"
+    },
+    {
+      "category": "seoul",
+      "reason": "네이버 최신순 검색에서 11/29 저녁~11/30 오전5건 원문 확인. 리모델링 기사는 기존 사건 중복 제외. 검색 노출 제한으로 이전 등록시각까지 전체 구간 확인은 미완료.",
+      "resumeAt": "11/29 오전~저녁 미노출 기사 확인"
+    },
+    {
+      "category": "nearby",
+      "reason": "일부 출처 최신자료 검증 미완료",
+      "resumeAt": "경희궁자이·마래푸 최신 신고·취소 원자료 확보"
+    },
+    {
+      "category": "premium3",
+      "reason": "Firecrawl 시간 초과 후 이미지 제외·60초 제한으로 재시도했으나 모든 엔진 실패. 브라우저는 네이버 오류 페이지로 이동. 직접 지도 경로도 응답 지연으로 중단.",
+      "resumeAt": "네이버 원문 목록 접근 복구 후 P 명시 매물 재수집"
+    },
+    {
+      "category": "premium2",
+      "reason": "Firecrawl 이미지 제외·60초 제한으로 조회했으나 모든 엔진 실패.",
+      "resumeAt": "네이버 원문 목록 접근 복구 후 P 명시 매물 재수집"
+    }
+  ]
 }
