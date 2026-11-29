@@ -245,6 +245,21 @@
           "consoleErrors": 0
         }
       }
+    },
+    {
+      "type": "restore_news_direct_links",
+      "status": "saved",
+      "scope": [
+        "최근소식",
+        "서울 정비사업"
+      ],
+      "behavior": "뉴스 카드의 짧은 요약과 클릭 시 원문 이동 복원. 상세 요약 펼치기 및 별도 원문 버튼은 블로그 목록에만 유지.",
+      "futureSummaryPolicy": "상세 요약은 지정 블로그에서 사용. 최근소식은 기존 짧은 summary 및 원문 직접 링크 유지.",
+      "files": [
+        "assets/app.js",
+        "index.html"
+      ],
+      "validation": "pending"
     }
   ]
 }
