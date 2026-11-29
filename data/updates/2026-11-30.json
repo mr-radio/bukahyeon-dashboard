@@ -39,6 +39,36 @@
       ],
       "reason": "네이버 최신순 검색에서 11/29 저녁~11/30 오전5건 원문 확인. 리모델링 기사는 기존 사건 중복 제외. 검색 노출 제한으로 이전 등록시각까지 전체 구간 확인은 미완료.",
       "resumeAt": "11/29 오전~저녁 미노출 기사 확인"
+    },
+    "chat": {
+      "status": "completed",
+      "newCount": 1,
+      "briefingDates": [
+        "2026-11-29"
+      ],
+      "sourceExportedAt": "2026-11-30T06:07:00+09:00",
+      "sourceModifiedAt": "2026-11-29T21:08:02.749Z",
+      "lastConversationAt": "2026-11-30T00:12:00+09:00",
+      "cutoff": "2026-11-29T23:59:59+09:00",
+      "sourceCharacters": 48475,
+      "reviewedChunks": [
+        6000,
+        6000,
+        6000,
+        6000,
+        6000,
+        6000,
+        6000,
+        6000,
+        475
+      ],
+      "topics": 12,
+      "summaryCharacters": 4390,
+      "savedFiles": [
+        "data/chat/2026-11-29.json",
+        "index.html"
+      ],
+      "resumeAt": null
     }
   },
   "notes": []
