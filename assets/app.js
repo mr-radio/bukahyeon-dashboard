@@ -12,6 +12,39 @@ const link = (url, label = '원문 보기') => `<a href="${esc(url)}" target="_b
 const linkedText = text => text.split(/(https?:\/\/[^\s<>]+)/g)
   .map(part => /^https?:\/\//.test(part) ? link(part, part) : esc(part)).join('');
 
+
+const articleKey = url => {
+  try {
+    const u = new URL(url);
+    const blog = u.hostname.replace(/^m\./, '') === 'blog.naver.com';
+    if (blog && /PostView\.naver$/.test(u.pathname)) return 'blog.naver.com/'+u.searchParams.get('blogId')+'/'+u.searchParams.get('logNo');
+    return u.hostname.replace(/^m\./, '')+u.pathname.replace(/\/$/, '');
+  } catch { return String(url); }
+};
+const articleSummaries = new Map();
+for (const item of [...DATA.seoul, ...DATA.news, ...DATA.bloggers.flatMap(b => b.posts)]) {
+  const key = articleKey(item.url), prior = articleSummaries.get(key) || {};
+  articleSummaries.set(key, {
+    detailSummary: item.detailSummary || prior.detailSummary,
+    summary: item.summary || prior.summary
+  });
+}
+function articleSummaryText(item) {
+  const shared = articleSummaries.get(articleKey(item.url)) || {};
+  return item.detailSummary || shared.detailSummary || item.summary || shared.summary || '';
+}
+function articleSummaryHtml(item) {
+  const text = articleSummaryText(item);
+  if (!text) return '<p class="summary-empty">요약이 아직 등록되지 않았습니다.</p>';
+  return text.split(/\n\n+/).map(block => {
+    const [heading, ...body] = block.split('\n');
+    return /^\d+\.\s/.test(heading)
+      ? '<section class="article-summary-section"><h4>'+esc(heading)+'</h4><p>'+esc(body.join('\n'))+'</p></section>'
+      : '<p>'+esc(block)+'</p>';
+  }).join('');
+}
+const articleOriginal = item => '<a class="article-original" href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>';
+
 // Keep existing visitor preferences and locally saved premium history.
 const HISTORY_KEY = 'bukahyeon-premium-weekly-v8';
 const SEEN_KEY = 'bukahyeon_dashboard_seen_v1';
@@ -169,15 +202,33 @@ function homeTiles() {
 }
 
 let newsMode = '전체';
-function newsRows(){let q=(document.getElementById('nq')?.value||'').trim().toLowerCase();let source=newsMode==='서울 정비사업'?DATA.seoul.map(x=>({...x,kind:'뉴스',area:'서울 정비사업'})):DATA.news;let items=source.filter(x=>(newsMode==='서울 정비사업'||newsMode==='전체'||x.kind===newsMode)&&(!q||(x.title+' '+x.source+' '+x.summary+' '+(x.area||'')).toLowerCase().includes(q))).sort((a,b)=>b.date.localeCompare(a.date));if(!items.length)return `<div class="news-empty">등록된 ${esc(newsMode)} 소식이 없습니다.<small>검증된 새 글이 수집되면 여기에 표시됩니다.</small></div>`;return items.map(x=>`<a class="news-card" target="_blank" rel="noopener noreferrer" href="${esc(x.url)}" aria-label="게시글 원문 열기: ${esc(x.title)}"><div class="news-meta"><span class="news-tag">${x.kind==='뉴스'?'NEWS':x.kind==='블로그'?'BLOG':esc(x.kind)}</span>${badgeIfNew(newsMode==='서울 정비사업'?'seoul':'news',x.url)}<time>${esc(x.date.replaceAll('-','.'))}</time><span>·</span><span>${esc(x.source)}</span><span class="origin-note">· ${esc(x.area||'북아현')} · 원문 바로가기 ↗</span></div><div class="news-headline">${esc(x.title)}</div><p>${esc(x.summary||'관련 보도를 원문에서 확인할 수 있습니다.')}</p></a>`).join('')}
+function newsRows() {
+  const q = ($('nq')?.value || '').trim().toLowerCase();
+  const source = newsMode === '서울 정비사업'
+    ? DATA.seoul.map(x => ({...x,kind:'뉴스',area:'서울 정비사업'})) : DATA.news;
+  const items = newestFirst(source.filter(x =>
+    (newsMode==='서울 정비사업'||newsMode==='전체'||x.kind===newsMode) &&
+    (!q || (x.title+' '+x.source+' '+articleSummaryText(x)+' '+(x.area||'')).toLowerCase().includes(q))));
+  if (!items.length) return '<div class="news-empty">등록된 '+esc(newsMode)+' 소식이 없습니다.<small>검증된 새 글이 수집되면 여기에 표시됩니다.</small></div>';
+  return items.map(x => '<details class="news-card article-brief"><summary>'+
+    '<span class="news-meta"><span class="news-tag">'+(x.kind==='뉴스'?'NEWS':x.kind==='블로그'?'BLOG':esc(x.kind))+'</span>'+
+    badgeIfNew(newsMode==='서울 정비사업'?'seoul':'news',x.url)+'<time>'+esc(x.date.replaceAll('-','.'))+'</time><span>·</span><span>'+esc(x.source)+'</span><span class="origin-note">· '+esc(x.area||'북아현')+'</span></span>'+
+    '<span class="news-headline">'+esc(x.title)+'</span></summary>'+
+    '<div class="article-summary">'+articleSummaryHtml(x)+articleOriginal(x)+'</div></details>').join('');
+}
 
 function newsDetail(){return `<div class="news-filter" role="group" aria-label="소식 유형">${['전체','뉴스','블로그','카페','서울 정비사업'].map(t=>`<button type="button" class="news-chip ${t===newsMode?'selected':''}" data-news-mode="${t}" aria-pressed="${t===newsMode}">${t}</button>`).join('')}</div><div class="seoul-search"><input id="nq" type="search" placeholder="북아현3구역 · 조합 · 이주 등 검색" aria-label="최근소식 검색"></div><div class="news-cards" id="newsItems">${newsRows()}</div>`}
 
-function authorCards(items){return items.map(b=>{
-  const posts=b.scope==='category'?b.posts.filter(p=>p.categoryNo===b.feedCategoryNo):b.posts;
-  const preview=posts.slice(0,5).map(p=>`<a class="post" target="_blank" rel="noopener noreferrer" href="${esc(p.url)}">↗ ${badgeIfNew('blogs',p.url)}${esc(p.title)} ${p.date?`<small>(${esc(p.date)})</small>`:''}</a>`).join('');
-  return `<div class="author"><h3>${esc(b.name)} ${posts.slice(0,5).some(p=>newIds.blogs.has(p.url))?newMark():''}</h3>${preview}<div class="bottom">${link(b.url,b.scope==='category'?'재개발 글 전체 보기 ↗':'블로그 모든 글 보기 ↗')}</div></div>`;
-}).join('')}
+function authorCards(items) {
+  return items.map(b => {
+    const posts = bloggerPosts(b);
+    const preview = posts.slice(0,5).map(p => '<details class="post article-brief"><summary>'+
+      badgeIfNew('blogs',p.url)+esc(p.title)+(p.date?'<small> ('+esc(p.date)+')</small>':'')+
+      '</summary><div class="article-summary">'+articleSummaryHtml(p)+articleOriginal(p)+'</div></details>').join('');
+    return '<div class="author"><h3>'+esc(b.name)+' '+(posts.slice(0,5).some(p=>newIds.blogs.has(p.url))?newMark():'')+
+      '</h3>'+preview+'<div class="bottom">'+link(b.url,b.scope==='category'?'재개발 글 전체 보기 ↗':'블로그 모든 글 보기 ↗')+'</div></div>';
+  }).join('');
+}
 
 function blogDetail(){return `<div class="filter"><input id="blogq" placeholder="블로거 이름·글 제목 검색" aria-label="블로그 검색"></div><div class="author-grid" id="authors">${authorCards(DATA.bloggers)}</div>`}
 
@@ -318,12 +369,12 @@ let briefingNavigation = 0;
 briefingContainer.addEventListener('click', event => {
   const summary = event.target.closest('summary');
   const brief = summary?.parentElement;
-  if (!brief?.matches('.chat-brief')) return;
+  if (!brief?.matches('.chat-brief, .article-brief')) return;
   event.preventDefault();
   const shouldOpen = !brief.open;
   const navigation = ++briefingNavigation;
   // Finish collapsing the old content before calculating the new title position.
-  briefingContainer.querySelectorAll('.chat-brief[open]').forEach(other => {
+  briefingContainer.querySelectorAll('.chat-brief[open], .article-brief[open]').forEach(other => {
     if (other !== brief) other.open = false;
   });
   brief.open = shouldOpen;
@@ -338,8 +389,8 @@ briefingContainer.addEventListener('click', event => {
 });
 briefingContainer.addEventListener('toggle', event => {
   const opened = event.target;
-  if (!opened.matches?.('.chat-brief') || !opened.open) return;
-  briefingContainer.querySelectorAll('.chat-brief[open]').forEach(other => {
+  if (!opened.matches?.('.chat-brief, .article-brief') || !opened.open) return;
+  briefingContainer.querySelectorAll('.chat-brief[open], .article-brief[open]').forEach(other => {
     if (other !== opened) other.open = false;
   });
 }, true);
