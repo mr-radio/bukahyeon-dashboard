@@ -180,5 +180,24 @@
       "reason": "북3 전체42개·북2전체46개 중 일부 표본. 네이버 브라우저는 오류 페이지로 연결되고 스크랩은 첫30카드까지만 로드.",
       "resumeAt": "나머지 카드와 그룹 매물 확인"
     }
+  ],
+  "incrementalUpdates": [
+    {
+      "request": "아현뚜 새 글을 최근소식·블로그에 추가",
+      "date": "2026-11-29",
+      "status": "saved",
+      "post": {
+        "title": "(103) 철거계약 관련 반론(?)에 대한 아현뚜의 입장",
+        "date": "2026-11-29",
+        "url": "https://blog.naver.com/ahyeonddu/224496666853"
+      },
+      "newsNewCount": 1,
+      "blogNewCount": 1,
+      "sourceVerification": "PC 공개 목록과 모바일 원문 본문 확인. 게시 시각은 조회 시 38분 전으로 표시.",
+      "savedFiles": [
+        "index.html"
+      ],
+      "publicVerification": "pending"
+    }
   ]
 }
