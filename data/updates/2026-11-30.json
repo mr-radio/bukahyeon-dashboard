@@ -18,6 +18,17 @@
         }
       ],
       "resumeAt": "공개 카페 본문 및 추가 키워드 결과 확인"
+    },
+    "blogs": {
+      "status": "completed",
+      "newCount": 1,
+      "checkedBlogs": 6,
+      "cutoff": "2026-11-29T21:21:21.823Z",
+      "savedFiles": [
+        "index.html"
+      ],
+      "method": "PC 카테고리 목록 직접 조회. 오류는 Playwright로 전환. 신진수 RSS 게시시각2026-11-29 23:59:10 확인. 부동산랜드 RSS 최신5개 대조. 최신5개와 모든글보기 유지.",
+      "resumeAt": null
     }
   },
   "notes": []
