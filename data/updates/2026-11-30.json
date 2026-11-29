@@ -69,6 +69,38 @@
         "index.html"
       ],
       "resumeAt": null
+    },
+    "nearby": {
+      "status": "partial",
+      "newCount": 0,
+      "cutoff": "2026-11-29T21:27:35.618Z",
+      "savedFiles": [
+        "index.html"
+      ],
+      "results": [
+        {
+          "name": "경희궁자이2",
+          "status": "incomplete",
+          "reason": "출처 실거래 갱신 지연. 기존 금액·조사일 유지"
+        },
+        {
+          "name": "마포래미안푸르지오2",
+          "status": "incomplete",
+          "reason": "출처 실거래 갱신 지연. 기존 금액·조사일 유지"
+        },
+        {
+          "name": "라첼스",
+          "status": "completed",
+          "contractDate": "2026-11-10",
+          "price": 30,
+          "size": "84.99㎡",
+          "floor": "15층",
+          "tradeType": "분양권",
+          "sourceAsOf": "2026-11-30",
+          "canceled": false
+        }
+      ],
+      "resumeAt": "경희궁자이·마래푸 최신 신고·취소 원자료 확보"
     }
   },
   "notes": []
