@@ -74,64 +74,95 @@
       "resumeAt": null
     },
     "nearby": {
-      "status": "partial",
+      "status": "completed",
       "newCount": 0,
-      "cutoff": "2026-11-30T06:27:35.618+09:00",
+      "cutoff": "2026-11-30T07:09:46.487+09:00",
+      "sourceAsOf": "2026-11-30",
       "savedFiles": [
         "index.html"
       ],
       "results": [
         {
-          "name": "경희궁자이2",
-          "status": "incomplete",
-          "reason": "출처 실거래 갱신 지연. 기존 금액·조사일 유지"
-        },
-        {
-          "name": "마포래미안푸르지오2",
-          "status": "incomplete",
-          "reason": "출처 실거래 갱신 지연. 기존 금액·조사일 유지"
-        },
-        {
-          "name": "라첼스",
+          "name": "경희궁자이 2단지",
           "status": "completed",
-          "contractDate": "2026-11-10",
+          "price": 27.5,
+          "contractDate": "2026-11-02",
+          "size": "84.61㎡",
+          "floor": "21층",
+          "tradeType": "매매",
+          "source": "https://www.jipgam.kr/seoul/apt/11110-2445",
+          "checkedAt": "2026-11-30",
+          "canceled": false
+        },
+        {
+          "name": "마포래미안푸르지오 2단지",
+          "status": "completed",
+          "price": 26.65,
+          "contractDate": "2026-09-29",
+          "size": "84.60㎡",
+          "floor": "20층",
+          "tradeType": "매매",
+          "source": "https://www.jipgam.kr/seoul/apt/11440-5406",
+          "checkedAt": "2026-11-30",
+          "canceled": false
+        },
+        {
+          "name": "마포자이힐스테이트 라첼스",
+          "status": "completed",
           "price": 30,
+          "contractDate": "2026-11-10",
           "size": "84.99㎡",
           "floor": "15층",
           "tradeType": "분양권",
-          "sourceAsOf": "2026-11-30",
+          "source": "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html",
+          "checkedAt": "2026-11-30",
           "canceled": false
         }
       ],
-      "resumeAt": "경희궁자이·마래푸 최신 신고·취소 원자료 확보"
+      "resumeAt": null
     },
     "premium3": {
-      "status": "incomplete",
-      "newCount": 0,
-      "attemptDate": "2026-11-30",
-      "surveyDatePreserved": "2026-11-29",
-      "reason": "Firecrawl 시간 초과 후 이미지 제외·60초 제한으로 재시도했으나 모든 엔진 실패. 브라우저는 네이버 오류 페이지로 이동. 직접 지도 경로도 응답 지연으로 중단.",
+      "status": "completed",
+      "scope": "partial",
+      "surveyDate": "2026-11-30",
+      "cutoff": "2026-11-30T07:09:46.487+09:00",
+      "count": 30,
+      "min": 10.4,
+      "max": 12,
+      "average": 11.129999999999999,
+      "totalAdvertised": 40,
+      "listedCardsInspected": 40,
+      "listedRowsInspected": 41,
+      "reason": "노출 목록은 끝까지 검토했지만 P 미기재·금액 불일치·단위 누락 광고는 제외. 공개 주소·동호수의 제한 및 전체 토지/지분 면적 차이로 완전한 중복 식별은 불가. 59·74·84·101·114타입 등이 섞인 일부 유효 표본이며 표본 확대에 따른 평균 변화를 시장의 가격 변동으로 볼 수 없음.",
       "savedFiles": [
+        "data/premium/2026-11-30-3.json",
         "index.html"
       ],
-      "resumeAt": "네이버 원문 목록 접근 복구 후 P 명시 매물 재수집",
-      "preservedCount": 21
+      "resumeAt": "추가 원문으로 불명확 P·중복 물건 식별 가능한 경우 보완"
     },
     "premium2": {
-      "status": "incomplete",
-      "newCount": 0,
-      "attemptDate": "2026-11-30",
-      "surveyDatePreserved": "2026-11-29",
-      "reason": "Firecrawl 이미지 제외·60초 제한으로 조회했으나 모든 엔진 실패.",
+      "status": "completed",
+      "scope": "partial",
+      "surveyDate": "2026-11-30",
+      "cutoff": "2026-11-30T07:09:46.487+09:00",
+      "count": 30,
+      "min": 12.5,
+      "max": 17,
+      "average": 14.209333333333332,
+      "totalAdvertised": 46,
+      "listedCardsInspected": 46,
+      "listedRowsInspected": 50,
+      "reason": "노출 목록은 끝까지 검토했지만 P 미기재·금액 불일치·단위 누락 광고는 제외. 공개 주소·동호수의 제한 및 전체 토지/지분 면적 차이로 완전한 중복 식별은 불가. 59·74·84·101·114타입 등이 섞인 일부 유효 표본이며 표본 확대에 따른 평균 변화를 시장의 가격 변동으로 볼 수 없음.",
       "savedFiles": [
+        "data/premium/2026-11-30-2.json",
         "index.html"
       ],
-      "resumeAt": "네이버 원문 목록 접근 복구 후 P 명시 매물 재수집",
-      "preservedCount": 18
+      "resumeAt": "추가 원문으로 불명확 P·중복 물건 식별 가능한 경우 보완"
     }
   },
   "notes": [
-    "검색·수집 실패 항목은 신규0건 조사완료로 처리하지 않음. 북2·북3 기존확인시세·조사일·일별기록 보존. 11/30일 P 기록을 만들지 않음."
+    "검색·수집 실패 항목은 신규0건 조사완료로 처리하지 않음. 북2·북3 기존확인시세·조사일·일별기록 보존. 11/30일 P 기록을 만들지 않음.",
+    "후속 시세 요청: 브라우저 홈에서 정상 진입해 북3 40개·북2 46개 카드를 끝까지 확인하고 묶음 펼치기 수행. P 미기재·불명확·중복 의심 제외 후 각각30건. 시세 재수집 지연 해소."
   ],
   "timezone": "Asia/Seoul",
   "completedAt": "2026-11-30T06:34:47.924+09:00",
@@ -203,7 +234,9 @@
   "savedFiles": [
     "index.html",
     "data/chat/2026-11-29.json",
-    "data/updates/2026-11-30.json"
+    "data/updates/2026-11-30.json",
+    "data/premium/2026-11-30-3.json",
+    "data/premium/2026-11-30-2.json"
   ],
   "incomplete": [
     {
@@ -215,21 +248,154 @@
       "category": "seoul",
       "reason": "네이버 최신순 검색에서 11/29 저녁~11/30 오전5건 원문 확인. 리모델링 기사는 기존 사건 중복 제외. 검색 노출 제한으로 이전 등록시각까지 전체 구간 확인은 미완료.",
       "resumeAt": "11/29 오전~저녁 미노출 기사 확인"
-    },
+    }
+  ],
+  "incrementalUpdates": [
     {
-      "category": "nearby",
-      "reason": "일부 출처 최신자료 검증 미완료",
-      "resumeAt": "경희궁자이·마래푸 최신 신고·취소 원자료 확보"
-    },
-    {
-      "category": "premium3",
-      "reason": "Firecrawl 시간 초과 후 이미지 제외·60초 제한으로 재시도했으나 모든 엔진 실패. 브라우저는 네이버 오류 페이지로 이동. 직접 지도 경로도 응답 지연으로 중단.",
-      "resumeAt": "네이버 원문 목록 접근 복구 후 P 명시 매물 재수집"
-    },
-    {
-      "category": "premium2",
-      "reason": "Firecrawl 이미지 제외·60초 제한으로 조회했으나 모든 엔진 실패.",
-      "resumeAt": "네이버 원문 목록 접근 복구 후 P 명시 매물 재수집"
+      "request": "시세 오늘 기준으로 다시 업데이트",
+      "checkedAt": "2026-11-30T07:09:46.487+09:00",
+      "status": "completed",
+      "scope": "partial",
+      "previousAttempt": {
+        "premium3": {
+          "status": "incomplete",
+          "newCount": 0,
+          "attemptDate": "2026-11-30",
+          "surveyDatePreserved": "2026-11-29",
+          "reason": "Firecrawl 시간 초과 후 이미지 제외·60초 제한으로 재시도했으나 모든 엔진 실패. 브라우저는 네이버 오류 페이지로 이동. 직접 지도 경로도 응답 지연으로 중단.",
+          "savedFiles": [
+            "index.html"
+          ],
+          "resumeAt": "네이버 원문 목록 접근 복구 후 P 명시 매물 재수집",
+          "preservedCount": 21
+        },
+        "premium2": {
+          "status": "incomplete",
+          "newCount": 0,
+          "attemptDate": "2026-11-30",
+          "surveyDatePreserved": "2026-11-29",
+          "reason": "Firecrawl 이미지 제외·60초 제한으로 조회했으나 모든 엔진 실패.",
+          "savedFiles": [
+            "index.html"
+          ],
+          "resumeAt": "네이버 원문 목록 접근 복구 후 P 명시 매물 재수집",
+          "preservedCount": 18
+        }
+      },
+      "results": {
+        "premium3": {
+          "status": "completed",
+          "scope": "partial",
+          "surveyDate": "2026-11-30",
+          "cutoff": "2026-11-30T07:09:46.487+09:00",
+          "count": 30,
+          "min": 10.4,
+          "max": 12,
+          "average": 11.129999999999999,
+          "totalAdvertised": 40,
+          "listedCardsInspected": 40,
+          "listedRowsInspected": 41,
+          "reason": "노출 목록은 끝까지 검토했지만 P 미기재·금액 불일치·단위 누락 광고는 제외. 공개 주소·동호수의 제한 및 전체 토지/지분 면적 차이로 완전한 중복 식별은 불가. 59·74·84·101·114타입 등이 섞인 일부 유효 표본이며 표본 확대에 따른 평균 변화를 시장의 가격 변동으로 볼 수 없음.",
+          "savedFiles": [
+            "data/premium/2026-11-30-3.json",
+            "index.html"
+          ],
+          "resumeAt": "추가 원문으로 불명확 P·중복 물건 식별 가능한 경우 보완"
+        },
+        "premium2": {
+          "status": "completed",
+          "scope": "partial",
+          "surveyDate": "2026-11-30",
+          "cutoff": "2026-11-30T07:09:46.487+09:00",
+          "count": 30,
+          "min": 12.5,
+          "max": 17,
+          "average": 14.209333333333332,
+          "totalAdvertised": 46,
+          "listedCardsInspected": 46,
+          "listedRowsInspected": 50,
+          "reason": "노출 목록은 끝까지 검토했지만 P 미기재·금액 불일치·단위 누락 광고는 제외. 공개 주소·동호수의 제한 및 전체 토지/지분 면적 차이로 완전한 중복 식별은 불가. 59·74·84·101·114타입 등이 섞인 일부 유효 표본이며 표본 확대에 따른 평균 변화를 시장의 가격 변동으로 볼 수 없음.",
+          "savedFiles": [
+            "data/premium/2026-11-30-2.json",
+            "index.html"
+          ],
+          "resumeAt": "추가 원문으로 불명확 P·중복 물건 식별 가능한 경우 보완"
+        },
+        "nearby": {
+          "status": "completed",
+          "newCount": 0,
+          "cutoff": "2026-11-30T07:09:46.487+09:00",
+          "sourceAsOf": "2026-11-30",
+          "savedFiles": [
+            "index.html"
+          ],
+          "results": [
+            {
+              "name": "경희궁자이 2단지",
+              "status": "completed",
+              "price": 27.5,
+              "contractDate": "2026-11-02",
+              "size": "84.61㎡",
+              "floor": "21층",
+              "tradeType": "매매",
+              "source": "https://www.jipgam.kr/seoul/apt/11110-2445",
+              "checkedAt": "2026-11-30",
+              "canceled": false
+            },
+            {
+              "name": "마포래미안푸르지오 2단지",
+              "status": "completed",
+              "price": 26.65,
+              "contractDate": "2026-09-29",
+              "size": "84.60㎡",
+              "floor": "20층",
+              "tradeType": "매매",
+              "source": "https://www.jipgam.kr/seoul/apt/11440-5406",
+              "checkedAt": "2026-11-30",
+              "canceled": false
+            },
+            {
+              "name": "마포자이힐스테이트 라첼스",
+              "status": "completed",
+              "price": 30,
+              "contractDate": "2026-11-10",
+              "size": "84.99㎡",
+              "floor": "15층",
+              "tradeType": "분양권",
+              "source": "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html",
+              "checkedAt": "2026-11-30",
+              "canceled": false
+            }
+          ],
+          "resumeAt": null
+        }
+      },
+      "savedFiles": [
+        "index.html",
+        "data/premium/2026-11-30-3.json",
+        "data/premium/2026-11-30-2.json"
+      ],
+      "validation": {
+        "zones": [
+          {
+            "zone": 3,
+            "count": 30,
+            "unique": 30,
+            "average": 11.129999999999999,
+            "indexMatches": true,
+            "historyMatches": true
+          },
+          {
+            "zone": 2,
+            "count": 30,
+            "unique": 30,
+            "average": 14.209333333333332,
+            "indexMatches": true,
+            "historyMatches": true
+          }
+        ],
+        "otherDataPreserved": true
+      }
     }
   ]
 }
