@@ -288,3 +288,20 @@ body.view-home .wrap {height: 100svh; min-height: 0;}
 .detail .chat-day-heading h3{margin:5px 0 0;line-height:1.5}
 .detail .chat-day-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:16px 0}
 .detail .chat-day-nav a,.detail .chat-day-nav button{border:1px solid var(--b);border-radius:9px;background:white;color:#174a3c;padding:9px 12px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+
+/* Expand article summaries in place; external navigation has its own button. */
+.detail details.article-brief {cursor:default}
+.detail .article-brief > summary {cursor:pointer;list-style:none;position:relative;padding-right:23px;overflow-wrap:anywhere}
+.detail .article-brief > summary::-webkit-details-marker {display:none}
+.detail .article-brief > summary::after {content:"⌄";position:absolute;right:0;top:0;color:var(--muted);font-size:18px}
+.detail .article-brief[open] > summary::after {content:"⌃"}
+.detail .news-card .news-meta {display:flex;flex-wrap:wrap}
+.detail .author details.post {display:block;border-top:1px solid #edf1ee;padding:10px 0;font-size:12px;line-height:1.5}
+.detail .article-summary {margin-top:14px;border-top:1px solid #edf1ee;padding-top:4px;overflow-wrap:anywhere}
+.detail .article-summary p {font-size:14px;line-height:1.8;color:#354d42;white-space:pre-line;margin:12px 0}
+.detail .article-summary-section {margin:18px 0}
+.detail .article-summary-section h4 {font-size:14px;line-height:1.6;margin:0 0 5px;color:var(--text)}
+.detail .article-summary-section p {margin:0}
+.detail .article-original {display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;margin:6px 0 2px;border:1px solid #c9ddd1;border-radius:9px;background:#f2f8f4;color:var(--green);font-size:13px;font-weight:700;text-decoration:none}
+.detail .article-original:hover {background:#e7f2eb}
+.detail .summary-empty {color:var(--muted)}
