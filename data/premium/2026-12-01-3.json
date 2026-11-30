@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-01",
+  "checkedAt": "2026-12-01T06:26:47.841+09:00",
+  "zone": 3,
+  "source": "https://naver.me/G6RJIqgQ",
+  "scope": "partial",
+  "totalAdvertised": 41,
+  "listedCardsInspected": 41,
+  "listedRowsInspected": 42,
+  "sampleCount": 31,
+  "min": 10.4,
+  "max": 12,
+  "average": 11.061290322580646,
+  "unit": "억원",
+  "method": "12월 1일 브라우저에서 네이버 부동산 홈→구역 상세→목록 끝까지 확인→중개사 묶음 펼치기. 실제 매물 설명의 P·피·프리미엄 명시 금액만 추출, 면적·층·가격·조건·확인일을 비교해 중복 의심 제외.",
+  "limitation": "노출 목록은 끝까지 검토했지만 P 미기재·금액 불일치·단위 누락 광고는 제외. 공개 주소·동호수의 제한 및 전체 토지/지분 면적 차이로 완전한 중복 식별은 불가. 59·74·84·101·114타입 등이 섞인 일부 유효 표본이며 표본 확대에 따른 평균 변화를 시장의 가격 변동으로 볼 수 없음.",
+  "excluded": [
+    {
+      "id": "2664753667",
+      "reason": "현재 공개 목록에 P·피·프리미엄 명시 없음"
+    },
+    {
+      "id": "2664236986",
+      "reason": "현재 공개 목록에 P·피·프리미엄 명시 없음"
+    },
+    {
+      "id": "2664107250",
+      "reason": "현재 공개 목록에 P·피·프리미엄 명시 없음"
+    },
+    {
+      "id": "2663928204",
+      "reason": "현재 공개 목록에 P·피·프리미엄 명시 없음"
+    },
+    {
+      "id": "2662148412",
+      "reason": "현재 공개 목록에 P·피·프리미엄 명시 없음"
+    },
+    {
+      "id": "2661729915",
+      "reason": "현재 공개 목록에 P·피·프리미엄 명시 없음"
+    },
+    {
+      "id": "2661577165",
+      "reason": "현재 공개 목록에 P·피·프리미엄 명시 없음"
+    },
+    {
+      "id": "2661470009",
+      "reason": "235.4㎡·연415.87㎡·-/3층 중복 의심, 최신 2661629552 사용"
+    },
+    {
+      "id": "2661465120",
+      "reason": "73㎡ 단독 중복 의심, 11/30 확인 2664913918 사용"
+    },
+    {
+      "id": "2659184048",
+      "reason": "네이버 동일물건 묶음 30.77㎡, 최신 2660200991 사용"
+    },
+    {
+      "id": "2660720697",
+      "reason": "30㎡·연30㎡·동일 중개사·무주택 조건 중복 의심, 최신2661722717 사용"
+    }
+  ],
+  "records": [
+    {
+      "id": "2664490507",
+      "p": 11.3,
+      "area": "45.35㎡",
+      "price": "13억 8,600",
+      "description": "북3 P11.3억 초투 약12억 84타입 가능",
+      "url": "https://fin.land.naver.com/articles/2664490507"
+    },
+    {
+      "id": "2664913918",
+      "p": 11,
+      "area": "73㎡",
+      "price": "14억",
+      "description": "북3. 단독주택. 피 11억.",
+      "url": "https://fin.land.naver.com/articles/2664913918"
+    },
+    {
+      "id": "2662914203",
+      "p": 11.5,
+      "area": "193.4㎡ 연219.51 -/2층",
+      "price": "13억 5,000",
+      "description": "북아현3구역,p11.5억,84배정신청",
+      "url": "https://fin.land.naver.com/articles/2662914203"
+    },
+    {
+      "id": "2663322719",
+      "p": 10.5,
+      "area": "645㎡",
+      "price": "11억",
+      "description": "빌라 최저 피10.5 초투 약10.9억 84제곱 입주권 확실",
+      "url": "https://fin.land.naver.com/articles/2663322719"
+    },
+    {
+      "id": "2663305491",
+      "p": 11.5,
+      "area": "47.12㎡ 4/5층",
+      "price": "14억 4,700",
+      "description": "북3 P11.5억 초투 11억 전후 84타입 입주 대출가능",
+      "url": "https://fin.land.naver.com/articles/2663305491"
+    },
+    {
+      "id": "2663138136",
+      "p": 11,
+      "area": "173.6㎡ 연197.96 2/2층",
+      "price": "12억 7,000",
+      "description": "프리미엄11억, 대출시 투자금 9억 가능 ,84신청",
+      "url": "https://fin.land.naver.com/articles/2663138136"
+    },
+    {
+      "id": "2664952697",
+      "p": 10.5,
+      "area": "238㎡ 연612.25 2/4층",
+      "price": "13억 6,000",
+      "description": "프리미엄10.5억 초투10.2억",
+      "url": "https://fin.land.naver.com/articles/2664952697"
+    },
+    {
+      "id": "2664811722",
+      "p": 10.5,
+      "area": "210㎡",
+      "price": "13억 500",
+      "description": "북3구역 피10억5천 급매,피 제일 저렴한 물건",
+      "url": "https://fin.land.naver.com/articles/2664811722"
+    },
+    {
+      "id": "2664473003",
+      "p": 10.6,
+      "area": "39.92㎡ 연59.2 2/2층",
+      "price": "12억 7,000",
+      "description": "84타입 P10.6 초투 10억대",
+      "url": "https://fin.land.naver.com/articles/2664473003"
+    },
+    {
+      "id": "2661887300",
+      "p": 10.4,
+      "area": "324㎡",
+      "price": "12억",
+      "description": "빌라 84제곱 확실 피 10.4억 초투 11.1억",
+      "url": "https://fin.land.naver.com/articles/2661887300"
+    },
+    {
+      "id": "2663928737",
+      "p": 11,
+      "area": "51.72㎡ 2/2층",
+      "price": "13억 2,000",
+      "description": "북아현3구역 84형 P 11억 초투 11.5억",
+      "url": "https://fin.land.naver.com/articles/2663928737"
+    },
+    {
+      "id": "2659949052",
+      "p": 11,
+      "area": "43.4㎡",
+      "price": "12억 7,500",
+      "description": "급매 다세대 피 11억 84타입가능 대출시 투자금액9억",
+      "url": "https://fin.land.naver.com/articles/2659949052"
+    },
+    {
+      "id": "2661503186",
+      "p": 10.8,
+      "area": "171.6㎡",
+      "price": "12억 9,000",
+      "description": "다세대 피 10.8억 초투 약11.25억",
+      "url": "https://fin.land.naver.com/articles/2661503186"
+    },
+    {
+      "id": "2661629552",
+      "p": 10.9,
+      "area": "235.4㎡ 연415.87 -/3층",
+      "price": "13억",
+      "description": "다세대 최저 피 10.9억 대출 시 최저초투 7억 가능",
+      "url": "https://fin.land.naver.com/articles/2661629552"
+    },
+    {
+      "id": "2661466118",
+      "p": 12,
+      "area": "178㎡ 연282.58 3/-층",
+      "price": "25억 6,000",
+      "description": "I 북아현3구역 I 올근생 I 피12억",
+      "url": "https://fin.land.naver.com/articles/2661466118"
+    },
+    {
+      "id": "2660443099",
+      "p": 10.8,
+      "area": "40.71㎡ 연84.21 B1/4층",
+      "price": "11억 5,000",
+      "description": "북아현3구역, 84㎡신청, P 10.8억원, 급매",
+      "url": "https://fin.land.naver.com/articles/2660443099"
+    },
+    {
+      "id": "2660656484",
+      "p": 11,
+      "area": "277.33㎡ 연661.92 2/5층",
+      "price": "12억 5,000",
+      "description": "북아현3구역 84형 p11억 초투11억",
+      "url": "https://fin.land.naver.com/articles/2660656484"
+    },
+    {
+      "id": "2660232601",
+      "p": 10.4,
+      "area": "63㎡",
+      "price": "12억",
+      "description": "연립 최저 피 10.4억 초투 11억",
+      "url": "https://fin.land.naver.com/articles/2660232601"
+    },
+    {
+      "id": "2660228959",
+      "p": 11,
+      "area": "70.4㎡",
+      "price": "11억 100",
+      "description": "27년3월 잔금 가능 피 11억 초투 약11억100",
+      "url": "https://fin.land.naver.com/articles/2660228959"
+    },
+    {
+      "id": "2660204509",
+      "p": 11.2,
+      "area": "60.75㎡",
+      "price": "13억 9,000",
+      "description": "급매, 북아현3구역, 피11.2억, 초투13.86억, 대출가능, 입주가능",
+      "url": "https://fin.land.naver.com/articles/2660204509"
+    },
+    {
+      "id": "2660200718",
+      "p": 12,
+      "area": "47.13㎡",
+      "price": "15억",
+      "description": "북아현3구역, 입주가능, 피12억, 대출시 초투11억대 가능",
+      "url": "https://fin.land.naver.com/articles/2660200718"
+    },
+    {
+      "id": "2660200991",
+      "p": 11.3,
+      "area": "30.77㎡",
+      "price": "14억 4,000",
+      "description": "추천, 북아현3구역, 피11.3억, 초투12억",
+      "url": "https://fin.land.naver.com/articles/2660200991"
+    },
+    {
+      "id": "2660203376",
+      "p": 10.9,
+      "area": "51.5㎡",
+      "price": "13억 500",
+      "description": "급매, 북아현3구역 피10.9억, 초투대출하면 9억대",
+      "url": "https://fin.land.naver.com/articles/2660203376"
+    },
+    {
+      "id": "2659406921",
+      "p": 10.4,
+      "area": "179.8㎡ 2/4층",
+      "price": "12억",
+      "description": "급매 피 10.4억 초투 11.1억 84제곱 배정 확실",
+      "url": "https://fin.land.naver.com/articles/2659406921"
+    },
+    {
+      "id": "2661720539",
+      "p": 10.9,
+      "area": "40㎡ 연40",
+      "price": "14억",
+      "description": "북아현3구역 I 피 10.9억 I 84타입O",
+      "url": "https://fin.land.naver.com/articles/2661720539"
+    },
+    {
+      "id": "2661722717",
+      "p": 12,
+      "area": "30㎡ 연30",
+      "price": "15억 1,000",
+      "description": "북아현3구역 I 피12억 I 무주택자만O",
+      "url": "https://fin.land.naver.com/articles/2661722717"
+    },
+    {
+      "id": "2661365572",
+      "p": 10.5,
+      "area": "273㎡ 연83",
+      "price": "10억 7,000",
+      "description": "I 북아현3구역 I 무허가 I 피10.5억 I 세입자有",
+      "url": "https://fin.land.naver.com/articles/2661365572"
+    },
+    {
+      "id": "2660720071",
+      "p": 12,
+      "area": "40㎡ 연40",
+      "price": "15억 3,000",
+      "description": "I 북아현3구역 I 아파트매물 I 피12억",
+      "url": "https://fin.land.naver.com/articles/2660720071"
+    },
+    {
+      "id": "2660728047",
+      "p": 11.5,
+      "area": "20㎡ 연20",
+      "price": "14억",
+      "description": "북아현3구역 I 무허가자토 I 원뿔원 I 피11.5억 I 세입자有",
+      "url": "https://fin.land.naver.com/articles/2660728047"
+    },
+    {
+      "id": "2660726318",
+      "p": 11.5,
+      "area": "181㎡ 연10",
+      "price": "17억 8,000",
+      "description": "I 북아현3구역 I 나대지 I 피11.5억 I 다주택자추천",
+      "url": "https://fin.land.naver.com/articles/2660726318"
+    },
+    {
+      "id": "2660220609",
+      "p": 11,
+      "area": "20㎡ 연20",
+      "price": "18억 6,000",
+      "description": "I 북아현3구역 I 피11억",
+      "url": "https://fin.land.naver.com/articles/2660220609"
+    }
+  ]
+}
