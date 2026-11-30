@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Seoul",
+  "startedAt": "2026-12-01T06:09:02.505+09:00",
+  "status": "in_progress",
+  "items": {
+    "news": {
+      "status": "success",
+      "newCount": 7,
+      "sourceScope": "네이버 뉴스·블로그·공개 카페 검색 및 원문 확인",
+      "savedFiles": [
+        "index.html"
+      ],
+      "cutoff": "2026-12-01 한국시간 조사 시점",
+      "excluded": "중복 사건·광고 반복·사업개요를 재인용한 일반 해설 제외"
+    }
+  },
+  "savedFiles": [
+    "index.html"
+  ]
+}
