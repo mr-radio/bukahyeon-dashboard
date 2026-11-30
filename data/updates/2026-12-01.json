@@ -6,13 +6,41 @@
   "items": {
     "news": {
       "status": "success",
-      "newCount": 7,
+      "newCount": 15,
       "sourceScope": "네이버 뉴스·블로그·공개 카페 검색 및 원문 확인",
       "savedFiles": [
         "index.html"
       ],
       "cutoff": "2026-12-01 한국시간 조사 시점",
-      "excluded": "중복 사건·광고 반복·사업개요를 재인용한 일반 해설 제외"
+      "excluded": "중복 사건·광고 반복·사업개요를 재인용한 일반 해설 제외",
+      "recheck": {
+        "status": "success",
+        "newCount": 8,
+        "counts": {
+          "news": 0,
+          "blog": 5,
+          "cafe": 3
+        },
+        "cutoff": "2026-12-01T06:55:56.465+09:00",
+        "sourceScope": "네이버 뉴스·블로그·카페 11개 검색어 각각 최신순·관련도순 재검색, 공개 원문과 기존 목록 대조",
+        "excluded": "같은 사건의 반복 보도, 중복 매물 광고, 로그인 필요 카페 글 제외",
+        "savedFiles": [
+          "index.html",
+          "data/updates/2026-12-01.json"
+        ],
+        "contentCommit": "2c240337f1544e49d963151b1966567307df14c8",
+        "sources": [
+          "https://m.blog.naver.com/therhrh2/224497446804",
+          "https://m.blog.naver.com/45tpqordjr/224498961368",
+          "https://m.blog.naver.com/wayofgt/224497862653",
+          "https://m.blog.naver.com/mr-radio/224498125285",
+          "https://m.blog.naver.com/hublessing100/224494760956",
+          "https://cafe.naver.com/land7499/194",
+          "https://cafe.naver.com/hansuri2250/8376",
+          "https://cafe.naver.com/hansuri2250/8375"
+        ],
+        "resumeAt": "공개 페이지 표시 확인"
+      }
     },
     "bloggers": {
       "status": "success",
