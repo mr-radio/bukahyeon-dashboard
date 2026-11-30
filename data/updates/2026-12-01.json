@@ -67,6 +67,20 @@
         "index.html"
       ],
       "result": "3개 단지 최신84㎡대 실거래 재확인. 신규·취소·정정 변경 없음. 라첼스는 분양권으로 구분."
+    },
+    "premium3": {
+      "status": "success",
+      "scope": "partial",
+      "sampleCount": 31,
+      "min": 10.4,
+      "max": 12,
+      "average": 11.061290322580646,
+      "listedCardsInspected": 41,
+      "listedRowsInspected": 42,
+      "savedFiles": [
+        "index.html",
+        "data/premium/2026-12-01-3.json"
+      ]
     }
   },
   "savedFiles": [
