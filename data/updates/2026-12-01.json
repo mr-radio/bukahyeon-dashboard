@@ -37,6 +37,21 @@
       "savedFiles": [
         "index.html"
       ]
+    },
+    "chat": {
+      "status": "success",
+      "newCount": 1,
+      "date": "2026-11-30",
+      "sourceFile": "/storage/emulated/0/Documents/KakaoTalk/Chats/KakaoTalk_Chats_2026-12-01_06.07.36_785890646/KakaoTalkChats.txt",
+      "exportedAt": "2026-12-01T06:07:00+09:00",
+      "lastMessage": "2026-11-30T22:45:00+09:00",
+      "reviewedCharacters": 37702,
+      "summaryCharacters": 3900,
+      "savedFiles": [
+        "index.html",
+        "data/chat/2026-11-30.json"
+      ],
+      "excluded": "당일 대화·사진 추정·개인 의혹·욕설·반복·잡담"
     }
   },
   "savedFiles": [
