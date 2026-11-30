@@ -39,7 +39,12 @@
           "https://cafe.naver.com/hansuri2250/8376",
           "https://cafe.naver.com/hansuri2250/8375"
         ],
-        "resumeAt": "공개 페이지 표시 확인"
+        "deployment": {
+          "status": "verified",
+          "checkedAt": "2026-12-01T06:56:42.016+09:00",
+          "url": "https://mr-radio.github.io/bukahyeon-dashboard/?news-recheck=2c24033#news",
+          "renderedNewCount": 8
+        }
       }
     },
     "bloggers": {
