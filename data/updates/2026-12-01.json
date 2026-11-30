@@ -29,6 +29,14 @@
         "index.html"
       ],
       "format": "제목 없는 불릿 요약·원문 버튼, 지정 카테고리 유지"
+    },
+    "seoul": {
+      "status": "success",
+      "newCount": 3,
+      "source": "네이버 뉴스 최신순·원문",
+      "savedFiles": [
+        "index.html"
+      ]
     }
   },
   "savedFiles": [
