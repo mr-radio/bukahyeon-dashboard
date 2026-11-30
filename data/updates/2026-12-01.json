@@ -52,6 +52,21 @@
         "data/chat/2026-11-30.json"
       ],
       "excluded": "당일 대화·사진 추정·개인 의혹·욕설·반복·잡담"
+    },
+    "near": {
+      "status": "success",
+      "newCount": 0,
+      "checkedAt": "2026-12-01",
+      "sourceDataDate": "2026-11-30",
+      "sources": [
+        "https://www.jipgam.kr/seoul/apt/11110-2445",
+        "https://www.jipgam.kr/seoul/apt/11440-5406",
+        "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html"
+      ],
+      "savedFiles": [
+        "index.html"
+      ],
+      "result": "3개 단지 최신84㎡대 실거래 재확인. 신규·취소·정정 변경 없음. 라첼스는 분양권으로 구분."
     }
   },
   "savedFiles": [
