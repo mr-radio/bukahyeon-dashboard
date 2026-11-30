@@ -81,9 +81,27 @@
         "index.html",
         "data/premium/2026-12-01-3.json"
       ]
+    },
+    "premium2": {
+      "status": "success",
+      "scope": "partial",
+      "sampleCount": 29,
+      "min": 12.5,
+      "max": 17,
+      "average": 14.164827586206895,
+      "listedCardsInspected": 45,
+      "listedRowsInspected": 50,
+      "savedFiles": [
+        "index.html",
+        "data/premium/2026-12-01-2.json"
+      ]
     }
   },
   "savedFiles": [
-    "index.html"
+    "index.html",
+    "data/chat/2026-11-30.json",
+    "data/premium/2026-12-01-3.json",
+    "data/premium/2026-12-01-2.json",
+    "data/updates/2026-12-01.json"
   ]
 }
