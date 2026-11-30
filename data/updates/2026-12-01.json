@@ -13,6 +13,22 @@
       ],
       "cutoff": "2026-12-01 한국시간 조사 시점",
       "excluded": "중복 사건·광고 반복·사업개요를 재인용한 일반 해설 제외"
+    },
+    "bloggers": {
+      "status": "success",
+      "newCount": 6,
+      "counts": {
+        "ahyeonddu": 1,
+        "philipcommunications": 2,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 0,
+        "joyland7499": 3
+      },
+      "savedFiles": [
+        "index.html"
+      ],
+      "format": "제목 없는 불릿 요약·원문 버튼, 지정 카테고리 유지"
     }
   },
   "savedFiles": [
