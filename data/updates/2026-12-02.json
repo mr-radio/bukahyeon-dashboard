@@ -30,6 +30,32 @@
       "savedFiles": [
         "index.html"
       ]
+    },
+    "seoul": {
+      "checkedAt": "2026-12-02T06:13:04.128+09:00",
+      "status": "success",
+      "newCount": 6,
+      "commit": "02dbb0f093ced06fa6c2cad755f935737cd3f0f0",
+      "savedFiles": [
+        "index.html"
+      ],
+      "sourceScope": "네이버 뉴스 5개 검색어 최신순·관련도순 및 원문 대조"
+    },
+    "chat": {
+      "checkedAt": "2026-12-02T06:13:04.128+09:00",
+      "status": "success",
+      "newCount": 1,
+      "date": "2026-12-01",
+      "sourceFile": "/storage/emulated/0/Documents/KakaoTalk/Chats/KakaoTalk_Chats_2026-12-02_06.04.26_785890646/KakaoTalkChats.txt",
+      "modifiedAt": "2026-12-01T21:04:54.395Z",
+      "lastMessage": "2026-12-01T23:59:00+09:00",
+      "reviewedCharacters": 49334,
+      "summaryCharacters": 3534,
+      "commit": "8fc97b276414aca16a5a35f9113bae4531bc6c78",
+      "savedFiles": [
+        "data/chat/2026-12-01.json",
+        "index.html"
+      ]
     }
   }
 }
