@@ -305,3 +305,20 @@ body.view-home .wrap {height: 100svh; min-height: 0;}
 .detail .article-original {display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;margin:6px 0 2px;border:1px solid #c9ddd1;border-radius:9px;background:#f2f8f4;color:var(--green);font-size:13px;font-weight:700;text-decoration:none}
 .detail .article-original:hover {background:#e7f2eb}
 .detail .summary-empty {color:var(--muted)}
+
+/* Individual blogger view: keep the existing detail layout and compact summaries. */
+.detail .blogger-direct-title{color:inherit;text-decoration:none}
+.detail .blogger-direct-title:hover{text-decoration:underline}
+.detail .blogger-direct-shortcut{display:inline-block;font-size:11px;color:var(--green);margin:2px 0 8px;font-weight:650}
+.detail .blogger-route-actions{display:flex;align-items:center;gap:10px;justify-content:space-between;margin:3px 0 12px;font-size:12px}
+.detail .blogger-route-actions a{color:var(--green);text-decoration:none}
+.detail .blogger-route-actions button{border:1px solid #c9ddd1;border-radius:8px;background:#edf5ef;color:var(--green);font-size:11px;padding:7px 10px;font-weight:700;white-space:nowrap;cursor:pointer}
+.detail .blogger-solo{max-width:780px;margin:0 auto;padding:16px;border:1px solid var(--line);background:white;border-radius:15px}
+.detail .blogger-solo h3{font-size:17px;margin:0}
+.detail .blogger-solo-caption{font-size:11px!important;line-height:1.6;color:var(--muted);margin:4px 0 13px}
+.detail .blog-feature-image{margin:12px auto 14px;display:flex;flex-direction:column;align-items:center;gap:4px;max-width:100%}
+.detail .blog-feature-image[hidden]{display:none!important}
+.detail .blog-feature-image>a{display:flex;justify-content:center;align-items:center;max-width:100%;border:1px solid #e4ebe5;border-radius:9px;background:#f6f9f6;overflow:hidden}
+.detail .blog-feature-image img{display:block;width:300px;height:150px;max-width:100%;object-fit:contain}
+.detail .blog-feature-image figcaption{font-size:10px;color:var(--muted);text-align:center}
+@media(max-width:700px){.detail .blogger-solo{padding:12px}.detail .blog-feature-image img{width:min(300px,100%)}}
