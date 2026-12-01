@@ -312,7 +312,8 @@ body.view-home .wrap {height: 100svh; min-height: 0;}
 .detail .blogger-direct-shortcut{display:inline-block;font-size:11px;color:var(--green);margin:2px 0 8px;font-weight:650}
 .detail .blogger-route-actions{display:flex;align-items:center;gap:10px;justify-content:space-between;margin:3px 0 12px;font-size:12px}
 .detail .blogger-route-actions a{color:var(--green);text-decoration:none}
-.detail .blogger-route-actions button{border:1px solid #c9ddd1;border-radius:8px;background:#edf5ef;color:var(--green);font-size:11px;padding:7px 10px;font-weight:700;white-space:nowrap;cursor:pointer}
+.detail .blogger-route-actions button{display:inline-flex;align-items:center;justify-content:center;gap:5px;border:1px solid #c9ddd1;border-radius:8px;background:#edf5ef;color:var(--green);font-size:11px;padding:7px 10px;font-weight:700;white-space:nowrap;cursor:pointer}
+.detail .blogger-share-icon{display:block;flex:none}
 .detail .blogger-solo{max-width:780px;margin:0 auto;padding:16px;border:1px solid var(--line);background:white;border-radius:15px}
 .detail .blogger-solo h3{font-size:17px;margin:0}
 .detail .blogger-solo-caption{font-size:11px!important;line-height:1.6;color:var(--muted);margin:4px 0 13px}
