@@ -232,7 +232,7 @@ function authorCards(items){
 function blogDetail(){return '<div class="filter"><input id="blogq" placeholder="블로거 이름·글 제목 검색" aria-label="블로그 검색"></div><div class="author-grid" id="authors">'+authorCards(DATA.bloggers)+'</div>'}
 function bloggerDetail(b){
  const posts=bloggerPosts(b);
- return '<div class="blogger-route-actions"><a href="#blogs">← 블로그 전체 목록</a><button type="button" data-blog-share="'+esc(b.id)+'">주소 공유 ↗</button></div><div class="author blogger-solo"><h3>'+esc(b.name)+'</h3><p class="blogger-solo-caption">최신 글 '+Math.min(posts.length,5)+'개 · 제목을 눌러 요약 보기</p>'+posts.slice(0,5).map(blogPostCard).join('')+'<div class="bottom">'+link(b.url,b.scope==='category'?'해당 카테고리 모든 글 보기 ↗':'블로그 모든 글 보기 ↗')+'</div></div>';
+ return '<div class="blogger-route-actions"><a href="#blogs">← 블로그 전체 목록</a><button type="button" data-blog-share="'+esc(b.id)+'"><svg class="blogger-share-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.2m-6.6 7 6.6 4.2"/></svg><span>주소 공유</span></button></div><div class="author blogger-solo"><h3>'+esc(b.name)+'</h3><p class="blogger-solo-caption">최신 글 '+Math.min(posts.length,5)+'개 · 제목을 눌러 요약 보기</p>'+posts.slice(0,5).map(blogPostCard).join('')+'<div class="bottom">'+link(b.url,b.scope==='category'?'해당 카테고리 모든 글 보기 ↗':'블로그 모든 글 보기 ↗')+'</div></div>';
 }
 async function shareBlogger(id){
  const b=DATA.bloggers.find(x=>x.id===id);if(!b)return;
