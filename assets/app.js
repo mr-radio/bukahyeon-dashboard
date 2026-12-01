@@ -43,11 +43,22 @@ function articleSummaryHtml(item) {
       : '<p>'+esc(block)+'</p>';
   }).join('');
 }
+// Display a compact, source-verified photo collage. Never infer missing images.
 function blogPhoto(p){
- if(!p.image || typeof p.image!=='string')return '';
- let u;try{u=new URL(p.image)}catch{return ''}
- if(u.protocol!=='https:'||u.hostname!=='mblogthumb-phinf.pstatic.net')return '';
- return '<figure class="blog-feature-image"><a href="'+esc(p.url)+'" target="_blank" rel="noopener noreferrer"><img data-src="'+esc(u.href)+'" alt="블로그 원문 참고 이미지" width="300" height="150" loading="lazy" decoding="async"></a><figcaption>원문 이미지 · 눌러서 원문 보기</figcaption></figure>';
+ const sources=Array.isArray(p.images) && p.images.length ? p.images : p.image ? [p.image] : [];
+ const urls=[...new Set(sources)].filter(src=>{
+   if(typeof src!=='string')return false;
+   try{const u=new URL(src);return u.protocol==='https:'&&u.hostname==='mblogthumb-phinf.pstatic.net'}
+   catch{return false}
+ }).slice(0,4);
+ if(!urls.length)return '';
+ const count=urls.length;
+ const extra=Math.max(0,Math.floor(Number(p.imageCount)||count)-count);
+ const tiles=urls.map((src,i)=>{
+   const extraBadge=(i===count-1&&extra>0)?'<span class="blog-collage-extra" aria-hidden="true">+'+extra+'</span>':'';
+   return '<a class="blog-collage-cell" href="'+esc(p.url)+'" target="_blank" rel="noopener noreferrer" aria-label="블로그 원문 이미지 '+(i+1)+' 보기"><img data-src="'+esc(src)+'" alt="블로그 본문 이미지 '+(i+1)+'" width="150" height="88" loading="lazy" decoding="async">'+extraBadge+'</a>';
+ }).join('');
+ return '<figure class="blog-collage blog-collage-n'+count+'"><div class="blog-collage-grid">'+tiles+'</div><figcaption>원문 이미지 '+count+'장'+(extra>0?' 외 '+extra+'장':'')+' · 누르면 원문으로 이동</figcaption></figure>';
 }
 const articleOriginal = item => '<a class="article-original" href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>';
 
@@ -373,7 +384,7 @@ document.addEventListener('click', event => {
   }
 });
 const briefingContainer = $('detailContent');
-briefingContainer.addEventListener('error',e=>{if(e.target.matches?.('.blog-feature-image img'))e.target.closest('.blog-feature-image')?.setAttribute('hidden','')},true);
+briefingContainer.addEventListener('error',e=>{if(e.target.matches?.('.blog-collage img')){const tile=e.target.closest('.blog-collage-cell');const collage=e.target.closest('.blog-collage');tile?.remove();const remaining=collage?.querySelectorAll('.blog-collage-cell').length||0;if(collage){if(remaining===0)collage.hidden=true;else collage.className='blog-collage blog-collage-n'+remaining}}},true);
 let briefingNavigation = 0;
 briefingContainer.addEventListener('click', event => {
   const summary = event.target.closest('summary');
