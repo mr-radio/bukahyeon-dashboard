@@ -316,9 +316,16 @@ body.view-home .wrap {height: 100svh; min-height: 0;}
 .detail .blogger-solo{max-width:780px;margin:0 auto;padding:16px;border:1px solid var(--line);background:white;border-radius:15px}
 .detail .blogger-solo h3{font-size:17px;margin:0}
 .detail .blogger-solo-caption{font-size:11px!important;line-height:1.6;color:var(--muted);margin:4px 0 13px}
-.detail .blog-feature-image{margin:12px auto 14px;display:flex;flex-direction:column;align-items:center;gap:4px;max-width:100%}
-.detail .blog-feature-image[hidden]{display:none!important}
-.detail .blog-feature-image>a{display:flex;justify-content:center;align-items:center;max-width:100%;border:1px solid #e4ebe5;border-radius:9px;background:#f6f9f6;overflow:hidden}
-.detail .blog-feature-image img{display:block;width:300px;height:150px;max-width:100%;object-fit:contain}
-.detail .blog-feature-image figcaption{font-size:10px;color:var(--muted);text-align:center}
-@media(max-width:700px){.detail .blogger-solo{padding:12px}.detail .blog-feature-image img{width:min(300px,100%)}}
+
+/* Compact 1–4 photo collage, only loaded when its article is expanded. */
+.detail .blog-collage{width:min(100%,330px);margin:12px auto 14px;max-width:100%;display:flex;flex-direction:column;align-items:stretch;gap:5px}
+.detail .blog-collage[hidden]{display:none!important}
+.detail .blog-collage-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:4px;width:100%;height:176px;overflow:hidden;border-radius:9px;background:#f2f6f3}
+.detail .blog-collage-cell{display:block;position:relative;min-width:0;min-height:0;overflow:hidden;background:#f2f6f3;border:1px solid #e4ebe5;text-decoration:none}
+.detail .blog-collage-cell img{display:block;width:100%;height:100%;object-fit:contain}
+.detail .blog-collage-n1 .blog-collage-cell:first-child{grid-column:span 2;grid-row:span 2}
+.detail .blog-collage-n2 .blog-collage-cell{grid-row:span 2}
+.detail .blog-collage-n3 .blog-collage-cell:first-child{grid-column:span 2}
+.detail .blog-collage-extra{position:absolute;inset:0;background:rgba(23,74,60,.63);color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800}
+.detail .blog-collage figcaption{font-size:10px;color:var(--muted);text-align:center;line-height:1.4}
+@media(max-width:700px){.detail .blogger-solo{padding:12px}.detail .blog-collage{width:min(100%,320px)}.detail .blog-collage-grid{height:170px}}
