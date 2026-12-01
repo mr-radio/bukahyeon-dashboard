@@ -5,11 +5,11 @@
   "status": "in_progress",
   "items": {
     "news": {
-      "checkedAt": "2026-12-02T06:09:16.464+09:00",
+      "checkedAt": "2026-12-02T06:18:17.886+09:00",
       "status": "success",
       "newCount": 7,
       "commit": "d7f1836797b48bdda0f75bd9e8299a2b4e30e2ee",
-      "searchCoverage": "62/66개 검색 응답 성공. 뉴스·블로그·공개 카페 최신순 및 관련도순을 대조. 일부 카페 원문 조회 불가 및 반복 보도·중복 광고 제외.",
+      "searchCoverage": "북아현·서대문 관련 11개 검색어, 뉴스·블로그·카페, 최신순·관련도순의 66개 검색 결과 문서를 대조. 첫 수집 상태가 달랐던 문서도 재파싱해 추가 후보 없음. 일부 카페 원문 조회 불가 및 반복 보도·중복 광고 제외.",
       "savedFiles": [
         "index.html"
       ]
@@ -56,6 +56,54 @@
         "data/chat/2026-12-01.json",
         "index.html"
       ]
+    },
+    "near": {
+      "checkedAt": "2026-12-02T06:18:17.886+09:00",
+      "status": "success",
+      "newCount": 0,
+      "sourceDataDate": "2026-12-02",
+      "commit": "331f8c8f887397484aff184c6a3510e4e1ddce50",
+      "sources": [
+        "https://www.jipgam.kr/seoul/apt/11110-2445",
+        "https://www.jipgam.kr/seoul/apt/11440-5406",
+        "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html"
+      ],
+      "savedFiles": [
+        "index.html"
+      ],
+      "result": "전용 84㎡대 최신 매매 2건·분양권 1건 재확인. 신규·해제·정정 변경 없음."
+    },
+    "premium3": {
+      "checkedAt": "2026-12-02T06:18:17.886+09:00",
+      "status": "success",
+      "scope": "partial",
+      "sampleCount": 29,
+      "min": 10.4,
+      "max": 12,
+      "average": 11.082758620689656,
+      "listedCardsInspected": 42,
+      "listedRowsInspected": 43,
+      "savedFiles": [
+        "data/premium/2026-12-02-3.json",
+        "index.html"
+      ],
+      "commit": "1b48b35c74f88d5bfbad03fb29d11e8783155abd"
+    },
+    "premium2": {
+      "checkedAt": "2026-12-02T06:18:17.886+09:00",
+      "status": "success",
+      "scope": "partial",
+      "sampleCount": 29,
+      "min": 12.5,
+      "max": 17,
+      "average": 14.164827586206897,
+      "listedCardsInspected": 46,
+      "listedRowsInspected": 51,
+      "savedFiles": [
+        "data/premium/2026-12-02-2.json",
+        "index.html"
+      ],
+      "commit": "1b48b35c74f88d5bfbad03fb29d11e8783155abd"
     }
   }
 }
