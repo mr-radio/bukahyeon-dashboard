@@ -43,6 +43,12 @@ function articleSummaryHtml(item) {
       : '<p>'+esc(block)+'</p>';
   }).join('');
 }
+function blogPhoto(p){
+ if(!p.image || typeof p.image!=='string')return '';
+ let u;try{u=new URL(p.image)}catch{return ''}
+ if(u.protocol!=='https:'||u.hostname!=='mblogthumb-phinf.pstatic.net')return '';
+ return '<figure class="blog-feature-image"><a href="'+esc(p.url)+'" target="_blank" rel="noopener noreferrer"><img data-src="'+esc(u.href)+'" alt="블로그 원문 참고 이미지" width="300" height="150" loading="lazy" decoding="async"></a><figcaption>원문 이미지 · 눌러서 원문 보기</figcaption></figure>';
+}
 const articleOriginal = item => '<a class="article-original" href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>';
 
 // Keep existing visitor preferences and locally saved premium history.
@@ -206,18 +212,23 @@ function newsRows(){let q=(document.getElementById('nq')?.value||'').trim().toLo
 
 function newsDetail(){return `<div class="news-filter" role="group" aria-label="소식 유형">${['전체','뉴스','블로그','카페','서울 정비사업'].map(t=>`<button type="button" class="news-chip ${t===newsMode?'selected':''}" data-news-mode="${t}" aria-pressed="${t===newsMode}">${t}</button>`).join('')}</div><div class="seoul-search"><input id="nq" type="search" placeholder="북아현3구역 · 조합 · 이주 등 검색" aria-label="최근소식 검색"></div><div class="news-cards" id="newsItems">${newsRows()}</div>`}
 
-function authorCards(items) {
-  return items.map(b => {
-    const posts = bloggerPosts(b);
-    const preview = posts.slice(0,5).map(p => '<details class="post article-brief"><summary>'+
-      badgeIfNew('blogs',p.url)+esc(p.title)+(p.date?'<small> ('+esc(p.date)+')</small>':'')+
-      '</summary><div class="article-summary">'+articleSummaryHtml(p)+articleOriginal(p)+'</div></details>').join('');
-    return '<div class="author"><h3>'+esc(b.name)+' '+(posts.slice(0,5).some(p=>newIds.blogs.has(p.url))?newMark():'')+
-      '</h3>'+preview+'<div class="bottom">'+link(b.url,b.scope==='category'?'재개발 글 전체 보기 ↗':'블로그 모든 글 보기 ↗')+'</div></div>';
-  }).join('');
+function blogPostCard(p){
+ return '<details class="post article-brief"><summary>'+badgeIfNew('blogs',p.url)+esc(p.title)+(p.date?'<small> ('+esc(p.date)+')</small>':'')+'</summary><div class="article-summary">'+blogPhoto(p)+articleSummaryHtml(p)+articleOriginal(p)+'</div></details>';
 }
-
-function blogDetail(){return `<div class="filter"><input id="blogq" placeholder="블로거 이름·글 제목 검색" aria-label="블로그 검색"></div><div class="author-grid" id="authors">${authorCards(DATA.bloggers)}</div>`}
+function authorCards(items){
+ return items.map(b=>'<div class="author"><h3><a class="blogger-direct-title" href="#blog/'+esc(b.id)+'">'+esc(b.name)+'</a> '+(bloggerPosts(b).slice(0,5).some(p=>newIds.blogs.has(p.url))?newMark():'')+'</h3><a class="blogger-direct-shortcut" href="#blog/'+esc(b.id)+'">이 블로거만 보기 ↗</a>'+bloggerPosts(b).slice(0,5).map(blogPostCard).join('')+'<div class="bottom">'+link(b.url,b.scope==='category'?'재개발 글 전체 보기 ↗':'블로그 모든 글 보기 ↗')+'</div></div>').join('');
+}
+function blogDetail(){return '<div class="filter"><input id="blogq" placeholder="블로거 이름·글 제목 검색" aria-label="블로그 검색"></div><div class="author-grid" id="authors">'+authorCards(DATA.bloggers)+'</div>'}
+function bloggerDetail(b){
+ const posts=bloggerPosts(b);
+ return '<div class="blogger-route-actions"><a href="#blogs">← 블로그 전체 목록</a><button type="button" data-blog-share="'+esc(b.id)+'">주소 공유 ↗</button></div><div class="author blogger-solo"><h3>'+esc(b.name)+'</h3><p class="blogger-solo-caption">최신 글 '+Math.min(posts.length,5)+'개 · 제목을 눌러 요약 보기</p>'+posts.slice(0,5).map(blogPostCard).join('')+'<div class="bottom">'+link(b.url,b.scope==='category'?'해당 카테고리 모든 글 보기 ↗':'블로그 모든 글 보기 ↗')+'</div></div>';
+}
+async function shareBlogger(id){
+ const b=DATA.bloggers.find(x=>x.id===id);if(!b)return;
+ const u=new URL('./',location.href);u.hash='blog/'+b.id;
+ if(navigator.share){try{await navigator.share({title:b.name+' | 북아현 블로그',url:u.href});return}catch(e){if(e.name==='AbortError')return}}
+ try{await navigator.clipboard.writeText(u.href);alert('주소를 복사했습니다.')}catch{prompt('아래 링크를 복사하세요.',u.href)}
+}
 
 // Date-specific share URLs reuse the existing published briefing data.
 const chatShareIcon = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></svg>';
@@ -302,14 +313,17 @@ const routes = {
 function renderRoute() {
   const page = location.hash.slice(1);
   const chatDay = /^chat\/(\d{4}-\d{2}-\d{2})$/.exec(page);
-  const route = chatDay ? ['아현뚜방 브리핑', () => chatDayDetail(chatDay[1])] : Object.hasOwn(routes, page) ? routes[page] : null;
-  document.title = chatDay ? '아현뚜방 브리핑 · '+chatDay[1]+' | 북아현3구역' : '북아현3구역 브리핑 | 재개발 시세·소식 대시보드';
+  const blogMatch=/^blog\/([a-z0-9_-]+)$/.exec(page);
+  const selectedBlogger=blogMatch?DATA.bloggers.find(b=>b.id===blogMatch[1]):null;
+  const route = selectedBlogger ? [selectedBlogger.name,()=>bloggerDetail(selectedBlogger)] : chatDay ? ['아현뚜방 브리핑', () => chatDayDetail(chatDay[1])] : Object.hasOwn(routes, page) ? routes[page] : null;
+  document.title = selectedBlogger ? selectedBlogger.name+' | 북아현3구역 블로그' : chatDay ? '아현뚜방 브리핑 · '+chatDay[1]+' | 북아현3구역' : '북아현3구역 브리핑 | 재개발 시세·소식 대시보드';
   document.body.classList.toggle('view-home', !route);
   $('dashboard').hidden = Boolean(route);
   $('detail').hidden = !route;
   $('detailChatLink').hidden = page !== 'chat' && !chatDay;
   $('detail').classList.toggle('chat-route', page === 'chat' || Boolean(chatDay));
   document.body.classList.toggle('view-chat-day', Boolean(chatDay));
+  document.body.classList.toggle('view-blogger', Boolean(selectedBlogger));
   if (route) {
     if (page === 'seoul') newsMode = '서울 정비사업';
     else if (page === 'news') newsMode = '전체';
@@ -317,6 +331,11 @@ function renderRoute() {
     $('detailTitle').textContent = route[0];
     $('detailContent').innerHTML = route[1]();
     if (route[2]) markSectionViewed(route[2]);
+    if (selectedBlogger) {
+      const seen=new Set(seenIds.blogs);
+      bloggerPosts(selectedBlogger).forEach(p=>seen.add(p.url));
+      seenIds.blogs=[...seen];saveSeen();
+    }
     if (chatDay) {
       const post = CHAT_POSTS.find(item => item.date === chatDay[1]);
       if (post && !seenIds.chat.includes(post.id)) { seenIds.chat.push(post.id); saveSeen(); }
@@ -329,6 +348,8 @@ function renderRoute() {
   window.scrollTo(0, 0);
 }
 document.addEventListener('click', event => {
+  const blogShare=event.target.closest('[data-blog-share]');
+  if(blogShare){shareBlogger(blogShare.dataset.blogShare);return}
   const share = event.target.closest('[data-chat-share]');
   if (share) { shareChatDay(share.dataset.chatShare); return; }
   const navigation = event.target.closest('[data-page]');
@@ -352,6 +373,7 @@ document.addEventListener('click', event => {
   }
 });
 const briefingContainer = $('detailContent');
+briefingContainer.addEventListener('error',e=>{if(e.target.matches?.('.blog-feature-image img'))e.target.closest('.blog-feature-image')?.setAttribute('hidden','')},true);
 let briefingNavigation = 0;
 briefingContainer.addEventListener('click', event => {
   const summary = event.target.closest('summary');
@@ -366,6 +388,7 @@ briefingContainer.addEventListener('click', event => {
   });
   brief.open = shouldOpen;
   if (!shouldOpen) return;
+  brief.querySelectorAll('img[data-src]').forEach(img=>{img.src=img.dataset.src;img.removeAttribute('data-src')});
   requestAnimationFrame(() => requestAnimationFrame(() => {
     if (navigation !== briefingNavigation || !brief.isConnected || !brief.open) return;
     window.scrollTo({
