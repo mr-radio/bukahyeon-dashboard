@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Seoul",
+  "startedAt": "2026-12-02T06:09:16.464+09:00",
+  "status": "in_progress",
+  "items": {
+    "news": {
+      "checkedAt": "2026-12-02T06:09:16.464+09:00",
+      "status": "success",
+      "newCount": 7,
+      "commit": "d7f1836797b48bdda0f75bd9e8299a2b4e30e2ee",
+      "searchCoverage": "62/66개 검색 응답 성공. 뉴스·블로그·공개 카페 최신순 및 관련도순을 대조. 일부 카페 원문 조회 불가 및 반복 보도·중복 광고 제외.",
+      "savedFiles": [
+        "index.html"
+      ]
+    },
+    "blogs": {
+      "checkedAt": "2026-12-02T06:09:16.464+09:00",
+      "status": "success",
+      "newCount": 3,
+      "counts": {
+        "ahyeonddu": 0,
+        "philipcommunications": 1,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 0,
+        "joyland7499": 2
+      },
+      "commit": "683e72a4df312b3d391db02e1cd31036ff02af30",
+      "savedFiles": [
+        "index.html"
+      ]
+    }
+  }
+}
