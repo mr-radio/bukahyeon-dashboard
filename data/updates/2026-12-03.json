@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "timezone": "Asia/Seoul",
-  "status": "in_progress",
+  "status": "success",
   "items": {
     "news": {
       "checkedAt": "2026-12-03T06:18:18.939+09:00",
@@ -99,5 +99,18 @@
       ],
       "commit": "2e38865b76b81613f30c33595017ed2296d31bea"
     }
-  }
+  },
+  "deployment": {
+    "status": "verified",
+    "publicUrl": "https://mr-radio.github.io/bukahyeon-dashboard/?update=20261203-2e38865",
+    "contentCommit": "2e38865b76b81613f30c33595017ed2296d31bea",
+    "checked": [
+      "홈 카드 4개",
+      "최근소식·지정 블로그·서울 정비사업 신규 항목",
+      "12월 2일 브리핑",
+      "12월 3일 북3·북2 평균과 표본 수",
+      "주변 실거래 출처 링크 3개"
+    ]
+  },
+  "finishedAt": "2026-12-03T06:19:40.247+09:00"
 }
