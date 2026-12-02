@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Seoul",
+  "status": "in_progress",
+  "items": {
+    "news": {
+      "checkedAt": "2026-12-03T06:18:18.939+09:00",
+      "status": "success",
+      "newCount": 6,
+      "sourceScope": "네이버 뉴스·블로그·카페 66개 검색 결과 및 공개 원문 대조",
+      "excluded": "원문에 접근할 수 없는 카페 글과 중복 광고·보도 제외",
+      "savedFiles": [
+        "index.html"
+      ],
+      "commit": "d80af0aa7026847e75d862540747ab8c50061381"
+    },
+    "blogs": {
+      "checkedAt": "2026-12-03T06:18:18.939+09:00",
+      "status": "success",
+      "newCount": 3,
+      "counts": {
+        "ahyeonddu": 1,
+        "philipcommunications": 0,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 0,
+        "joyland7499": 2
+      },
+      "savedFiles": [
+        "index.html"
+      ],
+      "commit": "d15028d169e5b3bf5ddfda6f45f8c3b4a2df63c2"
+    },
+    "seoul": {
+      "checkedAt": "2026-12-03T06:18:18.939+09:00",
+      "status": "success",
+      "newCount": 6,
+      "sourceScope": "네이버 뉴스 최신순·관련도순 및 원문 대조",
+      "savedFiles": [
+        "index.html"
+      ],
+      "commit": "78ec42006928ee9f41f522fdf28f331fef06804d"
+    },
+    "chat": {
+      "checkedAt": "2026-12-03T06:18:18.939+09:00",
+      "status": "success",
+      "newCount": 1,
+      "date": "2026-12-02",
+      "lastMessage": "2026-12-02T22:41:00+09:00",
+      "reviewedCharacters": 32335,
+      "summaryCharacters": 3028,
+      "sourceFile": "/storage/emulated/0/Documents/KakaoTalk/Chats/KakaoTalk_Chats_2026-12-03_06.09.45_785890646/KakaoTalkChats.txt",
+      "savedFiles": [
+        "data/chat/2026-12-02.json",
+        "index.html"
+      ],
+      "commit": "b736442957d0f05d15c9abdc3c661c1745291d64"
+    },
+    "near": {
+      "checkedAt": "2026-12-03T06:18:18.939+09:00",
+      "status": "success",
+      "newCount": 0,
+      "sourceDataDate": "2026-12-03",
+      "sources": [
+        "https://www.jipgam.kr/seoul/apt/11110-2445",
+        "https://www.jipgam.kr/seoul/apt/11440-5406",
+        "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html"
+      ],
+      "savedFiles": [
+        "index.html"
+      ],
+      "commit": "30a4474fe0d4026a8385583d9080b30c3c63f56c"
+    },
+    "premium3": {
+      "checkedAt": "2026-12-03T06:18:18.939+09:00",
+      "status": "success",
+      "scope": "partial",
+      "sampleCount": 27,
+      "min": 10.4,
+      "max": 12,
+      "average": 11.103703703703706,
+      "savedFiles": [
+        "index.html",
+        "data/premium/2026-12-03-3.json"
+      ],
+      "commit": "2e38865b76b81613f30c33595017ed2296d31bea"
+    },
+    "premium2": {
+      "checkedAt": "2026-12-03T06:18:18.939+09:00",
+      "status": "success",
+      "scope": "partial",
+      "sampleCount": 29,
+      "min": 12.6,
+      "max": 17,
+      "average": 14.044137931034482,
+      "savedFiles": [
+        "index.html",
+        "data/premium/2026-12-03-2.json"
+      ],
+      "commit": "2e38865b76b81613f30c33595017ed2296d31bea"
+    }
+  }
+}
