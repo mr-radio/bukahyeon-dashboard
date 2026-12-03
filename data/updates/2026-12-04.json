@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Seoul",
+  "status": "in_progress",
+  "items": {
+    "news": {
+      "status": "success",
+      "newCount": 5,
+      "coverage": "네이버 직접 검색 58/66 응답 및 지정 블로그·서울 검색과 원문 보완. 일부 검색·카페 원문 조회 실패",
+      "savedFiles": [
+        "index.html"
+      ]
+    },
+    "bloggers": {
+      "status": "success",
+      "newCount": 2,
+      "counts": {
+        "ahyeonddu": 0,
+        "philipcommunications": 1,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 0,
+        "joyland7499": 1
+      },
+      "savedFiles": [
+        "index.html"
+      ]
+    },
+    "seoul": {
+      "status": "success",
+      "newCount": 6,
+      "savedFiles": [
+        "index.html"
+      ]
+    },
+    "chat": {
+      "status": "success",
+      "newCount": 1,
+      "date": "2026-12-03",
+      "sourceFile": "/storage/emulated/0/Documents/KakaoTalk/Chats/KakaoTalk_Chats_2026-12-04_06.03.02_785890646/KakaoTalkChats.txt",
+      "lastMessage": "2026-12-03T23:26:00+09:00",
+      "reviewedCharacters": 41449,
+      "summaryCharacters": 2546,
+      "savedFiles": [
+        "index.html",
+        "data/chat/2026-12-03.json"
+      ]
+    },
+    "near": {
+      "status": "success",
+      "newCount": 0,
+      "sourceDataDate": "2026-12-04",
+      "savedFiles": [
+        "index.html"
+      ]
+    }
+  },
+  "resumeAt": "premium3"
+}
