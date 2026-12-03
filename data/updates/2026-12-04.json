@@ -1,12 +1,12 @@
 {
   "date": "2026-12-04",
   "timezone": "Asia/Seoul",
-  "status": "in_progress",
+  "status": "partial",
   "items": {
     "news": {
       "status": "success",
       "newCount": 5,
-      "coverage": "네이버 직접 검색 58/66 응답 및 지정 블로그·서울 검색과 원문 보완. 일부 검색·카페 원문 조회 실패",
+      "coverage": "66/66 검색 결과 응답 확보. 8건 재조회 후 신규 후보는 기존 현저동 동일 사건 보도 2건. 일부 카페 원문 접근 불가로 제외.",
       "savedFiles": [
         "index.html"
       ]
@@ -53,7 +53,37 @@
       "savedFiles": [
         "index.html"
       ]
+    },
+    "premium3": {
+      "status": "failed_preserved",
+      "attemptDate": "2026-12-04",
+      "reason": "네이버 부동산 구역 상세와 단축 링크 모두 404, 홈 검색도 시간 초과",
+      "preservedSurveyDate": "2026-12-03",
+      "savedFiles": [
+        "index.html"
+      ],
+      "resumeAt": "네이버 매물 구역 상세 재접속"
+    },
+    "premium2": {
+      "status": "failed_preserved",
+      "attemptDate": "2026-12-04",
+      "reason": "네이버 부동산 구역 상세와 단축 링크 모두 404, 홈 검색도 시간 초과",
+      "preservedSurveyDate": "2026-12-03",
+      "savedFiles": [
+        "index.html"
+      ],
+      "resumeAt": "네이버 매물 구역 상세 재접속"
     }
   },
-  "resumeAt": "premium3"
+  "deployment": {
+    "status": "verified",
+    "publicUrl": "https://mr-radio.github.io/bukahyeon-dashboard/?update=20261204-final-a338cf8",
+    "checked": [
+      "공개 HTML 신규 데이터",
+      "시세 재수집 지연 표시",
+      "최근소식·블로그·브리핑 화면"
+    ],
+    "commit": "a338cf8bc6aa68b48776a6452ec5a620f7454cb1"
+  },
+  "finishedAt": "2026-12-04T06:15:15.643+09:00"
 }
