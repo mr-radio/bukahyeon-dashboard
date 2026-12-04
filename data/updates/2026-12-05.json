@@ -77,7 +77,9 @@
     "indexSha": "f6794fa309e51fd72edc8378d68a220e00832007"
   },
   "deployment": {
-    "status": "pending",
-    "url": "https://mr-radio.github.io/bukahyeon-dashboard/"
+    "status": "success",
+    "url": "https://mr-radio.github.io/bukahyeon-dashboard/",
+    "verifiedAt": "2026-12-04T23:47:06.680Z",
+    "note": "최종 수정본 공개 HTML 확인, 홈 화면 및 브리핑·시세 렌더링 확인"
   }
 }
