@@ -76,7 +76,9 @@
     "chatMatch": true
   },
   "deployment": {
-    "status": "pending",
-    "url": "https://mr-radio.github.io/bukahyeon-dashboard/"
+    "status": "success",
+    "url": "https://mr-radio.github.io/bukahyeon-dashboard/",
+    "verifiedAt": "2026-12-05T22:39:19.776Z",
+    "note": "공개 홈에서 북3 10.95억, 북2 13.84억, 12월 6일 P 조사 및 12월 5일 브리핑, 신규 블로그·카페 확인"
   }
 }
