@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-06",
+  "zone": 3,
+  "source": "https://naver.me/G6RJIqgQ",
+  "totalAdvertised": 43,
+  "scope": "partial",
+  "records": [
+    {
+      "id": "2665283576",
+      "premium": 10.2,
+      "url": "https://fin.land.naver.com/articles/2665283576"
+    },
+    {
+      "id": "2664490507",
+      "premium": 11.3,
+      "url": "https://fin.land.naver.com/articles/2664490507"
+    },
+    {
+      "id": "2664913918",
+      "premium": 11,
+      "url": "https://fin.land.naver.com/articles/2664913918"
+    },
+    {
+      "id": "2662914203",
+      "premium": 11.5,
+      "url": "https://fin.land.naver.com/articles/2662914203"
+    },
+    {
+      "id": "2666064051",
+      "premium": 10.5,
+      "url": "https://fin.land.naver.com/articles/2666064051"
+    },
+    {
+      "id": "2665792388",
+      "premium": 10.3,
+      "url": "https://fin.land.naver.com/articles/2665792388"
+    },
+    {
+      "id": "2665537472",
+      "premium": 10.5,
+      "url": "https://fin.land.naver.com/articles/2665537472"
+    },
+    {
+      "id": "2665538455",
+      "premium": 10.5,
+      "url": "https://fin.land.naver.com/articles/2665538455"
+    },
+    {
+      "id": "2663305491",
+      "premium": 11.5,
+      "url": "https://fin.land.naver.com/articles/2663305491"
+    },
+    {
+      "id": "2663322719",
+      "premium": 10.5,
+      "url": "https://fin.land.naver.com/articles/2663322719"
+    },
+    {
+      "id": "2663138136",
+      "premium": 11,
+      "url": "https://fin.land.naver.com/articles/2663138136"
+    },
+    {
+      "id": "2664811722",
+      "premium": 10.5,
+      "url": "https://fin.land.naver.com/articles/2664811722"
+    },
+    {
+      "id": "2664473003",
+      "premium": 10.6,
+      "url": "https://fin.land.naver.com/articles/2664473003"
+    },
+    {
+      "id": "2663928737",
+      "premium": 11,
+      "url": "https://fin.land.naver.com/articles/2663928737"
+    },
+    {
+      "id": "2659949052",
+      "premium": 11,
+      "url": "https://fin.land.naver.com/articles/2659949052"
+    },
+    {
+      "id": "2661629552",
+      "premium": 10.9,
+      "url": "https://fin.land.naver.com/articles/2661629552"
+    },
+    {
+      "id": "2661503186",
+      "premium": 10.8,
+      "url": "https://fin.land.naver.com/articles/2661503186"
+    },
+    {
+      "id": "2661466118",
+      "premium": 12,
+      "url": "https://fin.land.naver.com/articles/2661466118"
+    },
+    {
+      "id": "2666149250",
+      "premium": 11,
+      "url": "https://fin.land.naver.com/articles/2666149250"
+    },
+    {
+      "id": "2660443099",
+      "premium": 10.8,
+      "url": "https://fin.land.naver.com/articles/2660443099"
+    },
+    {
+      "id": "2660228959",
+      "premium": 11,
+      "url": "https://fin.land.naver.com/articles/2660228959"
+    },
+    {
+      "id": "2660200718",
+      "premium": 12,
+      "url": "https://fin.land.naver.com/articles/2660200718"
+    },
+    {
+      "id": "2660200991",
+      "premium": 11.3,
+      "url": "https://fin.land.naver.com/articles/2660200991"
+    },
+    {
+      "id": "2665535328",
+      "premium": 10.5,
+      "url": "https://fin.land.naver.com/articles/2665535328"
+    },
+    {
+      "id": "2661722717",
+      "premium": 12,
+      "url": "https://fin.land.naver.com/articles/2661722717"
+    },
+    {
+      "id": "2661720539",
+      "premium": 10.9,
+      "url": "https://fin.land.naver.com/articles/2661720539"
+    },
+    {
+      "id": "2661365572",
+      "premium": 10.5,
+      "url": "https://fin.land.naver.com/articles/2661365572"
+    },
+    {
+      "id": "2660720071",
+      "premium": 12,
+      "url": "https://fin.land.naver.com/articles/2660720071"
+    },
+    {
+      "id": "2660728047",
+      "premium": 10,
+      "url": "https://fin.land.naver.com/articles/2660728047"
+    },
+    {
+      "id": "2660726318",
+      "premium": 11.5,
+      "url": "https://fin.land.naver.com/articles/2660726318"
+    },
+    {
+      "id": "2660220609",
+      "premium": 11,
+      "url": "https://fin.land.naver.com/articles/2660220609"
+    },
+    {
+      "id": "2666226204",
+      "premium": 10.2,
+      "url": "https://fin.land.naver.com/articles/2666226204"
+    }
+  ],
+  "excluded": [
+    "2661470009: 동일 면적·층 및 유사 매매가, 2661629552와 중복 의심",
+    "2661465120: 대지 73㎡ 및 유사 가격, 2664913918과 중복 의심",
+    "2660720697: 동일 30㎡ 무허가 자격 조건, 2661722717과 중복 의심"
+  ],
+  "method": "12월 6일 네이버 공개 매물 카드 전체 확인, 명시 P만 추출, 중복 의심 및 미표시 제외. 전일 조사와 매물 ID 대조."
+}
