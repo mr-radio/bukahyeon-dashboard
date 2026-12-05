@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Seoul",
+  "status": "partial",
+  "checkedAt": "2026-12-05T22:38:26.217Z",
+  "items": {
+    "recentNews": {
+      "status": "partial",
+      "newCount": 5,
+      "reason": "74개 검색 모두 응답. 일부 공개 카페 원문 조회 실패(4개). 확인 가능한 신규만 등록.",
+      "resume": "미확인 카페 원문",
+      "files": [
+        "index.html"
+      ]
+    },
+    "blogs": {
+      "status": "success",
+      "newCount": 4,
+      "checked": 6,
+      "files": [
+        "index.html"
+      ]
+    },
+    "seoul": {
+      "status": "success",
+      "newCount": 3,
+      "files": [
+        "index.html"
+      ]
+    },
+    "chat": {
+      "status": "success",
+      "date": "2026-12-05",
+      "newCount": 1,
+      "files": [
+        "data/chat/2026-12-05.json",
+        "index.html"
+      ]
+    },
+    "near": {
+      "status": "success",
+      "checked": 3,
+      "newCount": 0,
+      "files": [
+        "index.html"
+      ]
+    },
+    "premium3": {
+      "status": "success",
+      "scope": "partial",
+      "sampleCount": 32,
+      "average": 10.946875,
+      "min": 10,
+      "max": 12,
+      "files": [
+        "data/premium/2026-12-06-3.json",
+        "index.html"
+      ]
+    },
+    "premium2": {
+      "status": "success",
+      "scope": "partial",
+      "sampleCount": 36,
+      "average": 13.844166666666668,
+      "min": 12.3,
+      "max": 17,
+      "files": [
+        "data/premium/2026-12-06-2.json",
+        "index.html"
+      ]
+    }
+  },
+  "github": {
+    "verified": true,
+    "indexSha": "8f81a11204ee6cd4164ca6c264ba45a1c3669a1c",
+    "chatMatch": true
+  },
+  "deployment": {
+    "status": "pending",
+    "url": "https://mr-radio.github.io/bukahyeon-dashboard/"
+  }
+}
