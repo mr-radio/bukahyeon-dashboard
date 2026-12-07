@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-08",
+  "checkedAt": "2026-12-07T21:12:38.028Z",
+  "items": {
+    "news": {
+      "status": "partial",
+      "newCount": 9,
+      "files": [
+        "index.html"
+      ],
+      "reason": "74개 검색 중 8개 요청 실패, 일부 카페 원문 비공개 또는 접근 실패",
+      "resume": "실패 검색 및 카페 원문 재확인"
+    },
+    "blogs": {
+      "status": "success",
+      "newCount": 3,
+      "files": [
+        "index.html"
+      ]
+    },
+    "seoul": {
+      "status": "success",
+      "newCount": 8,
+      "files": [
+        "index.html"
+      ]
+    },
+    "chat": {
+      "status": "incomplete",
+      "newCount": 0,
+      "targetDate": "2026-12-07",
+      "reason": "접속 MCP 터널 연결 끊김 (300초 이상 응답 없음)",
+      "resume": "터널 재연결 후 최신 카카오톡 원문 확인"
+    },
+    "near": {
+      "status": "success",
+      "newCount": 0,
+      "files": [
+        "index.html"
+      ]
+    },
+    "premium3": {
+      "status": "success",
+      "sampleCount": 29,
+      "mean": 10.83793103448276,
+      "files": [
+        "index.html",
+        "data/premium/2026-12-08-3.json"
+      ]
+    },
+    "premium2": {
+      "status": "success",
+      "sampleCount": 33,
+      "mean": 13.766363636363637,
+      "files": [
+        "index.html",
+        "data/premium/2026-12-08-2.json"
+      ]
+    },
+    "deployment": {
+      "status": "pending",
+      "reason": "시세 공개 확인, 최근소식·블로그·서울 정비사업 최신 커밋 배포 대기",
+      "resume": "공개 페이지 재검증"
+    }
+  },
+  "githubSaved": true,
+  "publicVerified": false
+}
