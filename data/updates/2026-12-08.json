@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "checkedAt": "2026-12-07T21:12:38.028Z",
+  "checkedAt": "2026-12-07T21:13:04.460Z",
   "items": {
     "news": {
       "status": "partial",
@@ -19,11 +19,12 @@
       ]
     },
     "seoul": {
-      "status": "success",
+      "status": "partial",
       "newCount": 8,
       "files": [
         "index.html"
-      ]
+      ],
+      "reason": "서울 재건축·서울 정비사업 검색 일부 403, 성공한 검색 및 원문 검증 자료 8건 반영"
     },
     "chat": {
       "status": "incomplete",
@@ -58,11 +59,12 @@
       ]
     },
     "deployment": {
-      "status": "pending",
-      "reason": "시세 공개 확인, 최근소식·블로그·서울 정비사업 최신 커밋 배포 대기",
-      "resume": "공개 페이지 재검증"
+      "status": "success",
+      "publicVerified": true,
+      "reason": "공개 HTML 200 및 브라우저 홈 화면에서 오늘 시세·최근소식·블로그 반영 확인. 모바일 전용 뷰포트 검증 도구 세션 종료로 미확인."
     }
   },
   "githubSaved": true,
-  "publicVerified": false
+  "publicVerified": true,
+  "mobileVerified": false
 }
