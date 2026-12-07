@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "checkedAt": "2026-12-07T21:13:04.460Z",
+  "checkedAt": "2026-12-07T21:39:17.815Z",
   "items": {
     "news": {
       "status": "partial",
@@ -27,11 +27,15 @@
       "reason": "서울 재건축·서울 정비사업 검색 일부 403, 성공한 검색 및 원문 검증 자료 8건 반영"
     },
     "chat": {
-      "status": "incomplete",
-      "newCount": 0,
+      "status": "success",
+      "newCount": 1,
       "targetDate": "2026-12-07",
-      "reason": "접속 MCP 터널 연결 끊김 (300초 이상 응답 없음)",
-      "resume": "터널 재연결 후 최신 카카오톡 원문 확인"
+      "files": [
+        "index.html",
+        "data/chat/2026-12-07.json"
+      ],
+      "sourceLastMessage": "2026-12-07T22:45:00+09:00",
+      "publicVerified": false
     },
     "near": {
       "status": "success",
