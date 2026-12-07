@@ -139,15 +139,21 @@ function changeHtml(zone) {
   const sign = change.diff > 0 ? '+' : '';
   return `<span class="delta ${direction}">지난주 대비<b>${sign}${money(change.diff)} (${sign}${change.percent.toFixed(1)}%)</b></span>`;
 }
-// Daily observations on true calendar-day x positions; gaps are not interpolated.
+// Daily chart: carry forward missing dates after the first observation.
 function trendChart(zone, compact = false) {
   const history=premiumHistory(zone);
   if(!history.length)return '<div class="trend-empty">일별 조사 기록이 없습니다.</div>';
   const MS=86400000, days=compact?14:30;
   const endMs=Date.parse(history.at(-1).date+'T00:00:00Z');
   const startMs=endMs-(days-1)*MS;
-  const sample=history.map(p=>({...p,ms:Date.parse(p.date+'T00:00:00Z')}))
-    .filter(p=>p.ms>=startMs&&p.ms<=endMs);
+  // Carry forward the latest observed value for missing calendar dates, for chart display only.
+  const observed=new Map(history.map(p=>[Date.parse(p.date+'T00:00:00Z'),p.value]));
+  let value;
+  const sample=[];
+  for(let ms=Date.parse(history[0].date+'T00:00:00Z');ms<=endMs;ms+=MS){
+    if(observed.has(ms))value=observed.get(ms);
+    if(ms>=startMs&&Number.isFinite(value))sample.push({date:new Date(ms).toISOString().slice(0,10),value,ms});
+  }
   const W=510,H=compact?102:194,L=compact?18:28,R=compact?18:24,T=compact?13:18,B=compact?13:30;
   const values=sample.map(p=>p.value), min=Math.min(...values), max=Math.max(...values);
   const margin=min===max?.35:Math.max(.08,(max-min)*.22),lo=min-margin,hi=max+margin;
@@ -168,10 +174,10 @@ function trendChart(zone, compact = false) {
   }).join('');
   const first=new Date(startMs).toISOString().slice(5,10).replace('-','/');
   const last=new Date(endMs).toISOString().slice(5,10).replace('-','/');
-  return `<svg class="${compact?'compact-spark':'trend-svg'}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${zone}구역 최근 ${days}일 일별 프리미엄 추이, 확인된 날짜 ${sample.length}일">
+  return `<svg class="${compact?'compact-spark':'trend-svg'}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${zone}구역 최근 ${days}일 일별 프리미엄 추이, 표시 ${sample.length}일">
     <line x1="${L}" y1="${H-B}" x2="${W-R}" y2="${H-B}" stroke="#d6e4da"/>${ticks}${lines}${marks}</svg>
     <div class="trend-meta"><span>${first}</span><span>${last}</span></div>
-    ${compact?'':`<p class="daily-chart-note">확인된 날짜 ${sample.length}일 · 조사되지 않은 날짜는 연결하지 않습니다.${sample.length<2?' 기록이 더 쌓이면 일별 변화를 비교할 수 있습니다.':''}</p>`}`;
+    ${compact?'':`<p class="daily-chart-note">표시 ${sample.length}일 · 미조사일은 직전 수치를 적용합니다.${sample.length<2?' 기록이 더 쌓이면 일별 변화를 비교할 수 있습니다.':''}</p>`}`;
 }
 
 // Make use of empty space in existing card frames, without stretching the grid.
