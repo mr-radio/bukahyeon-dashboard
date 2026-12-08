@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Seoul",
+  "asOf": "2026-12-09T06:15:00+09:00",
+  "items": {
+    "news": {
+      "status": "partial",
+      "new": 6,
+      "note": "네이버 검색 및 원문 확인. 일부 카페 원문·게시일 확인 불가로 제외."
+    },
+    "blogs": {
+      "status": "success",
+      "new": 2
+    },
+    "seoul": {
+      "status": "success",
+      "new": 8
+    },
+    "chat": {
+      "status": "success",
+      "date": "2026-12-08",
+      "new": 1
+    },
+    "near": {
+      "status": "success",
+      "new": 0
+    },
+    "premium2": {
+      "status": "success",
+      "samples": 37
+    },
+    "premium3": {
+      "status": "success",
+      "samples": 29
+    }
+  },
+  "files": [
+    "index.html",
+    "data/chat/2026-12-08.json",
+    "data/premium/2026-12-09-2.json",
+    "data/premium/2026-12-09-3.json"
+  ],
+  "deployment": "pending",
+  "resume": "public deployment verification"
+}
