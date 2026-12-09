@@ -43,8 +43,11 @@
         "index.html",
         "data/chat/2026-12-09.json"
       ],
-      "deployment": "pending",
-      "resume": "public deployment verification"
+      "deployment": "success",
+      "resume": "오후 대화는 다음 정기 업데이트에서 확인",
+      "verifiedCommit": "7031bc520ec1ff28b153e23462b8d1494eec28c8",
+      "publicVerified": true,
+      "mobileWidth": 390
     }
   },
   "files": [
