@@ -32,13 +32,27 @@
     "premium3": {
       "status": "success",
       "samples": 29
+    },
+    "chatMorning": {
+      "status": "partial",
+      "date": "2026-12-09",
+      "new": 1,
+      "asOf": "2026-12-09T11:27:00+09:00",
+      "note": "사용자 요청에 따른 당일 오전 별도 브리핑. 오후 대화는 미수집.",
+      "files": [
+        "index.html",
+        "data/chat/2026-12-09.json"
+      ],
+      "deployment": "pending",
+      "resume": "public deployment verification"
     }
   },
   "files": [
     "index.html",
     "data/chat/2026-12-08.json",
     "data/premium/2026-12-09-2.json",
-    "data/premium/2026-12-09-3.json"
+    "data/premium/2026-12-09-3.json",
+    "data/chat/2026-12-09.json"
   ],
   "deployment": "pending",
   "resume": "public deployment verification"
