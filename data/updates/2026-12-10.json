@@ -6,11 +6,11 @@
     "news": {
       "status": "partial",
       "new": 5,
-      "note": "네이버 블로그 최신순 10개 키워드 및 네이버 뉴스 검색. 카페 원문 및 관련도순 일부 미확인.",
+      "note": "네이버 블로그 최신순 검색 10개 키워드 및 네이버 뉴스, 공개 카페 검색. 카페 후보 4건 원문 확인 시 로그인/실명 가입 안내로 확인 불가; 제외. 일부 관련도순 검색 미완료.",
       "files": [
         "index.html"
       ],
-      "resume": "공개 카페 및 관련도순 추가 검색"
+      "resume": "카페 접근 가능 시 원문 재확인; 일부 관련도순 추가 조사"
     },
     "blogs": {
       "status": "success",
@@ -21,9 +21,9 @@
       ]
     },
     "seoul": {
-      "status": "partial",
+      "status": "success",
       "new": 3,
-      "note": "네이버 뉴스 최신순 확인, 원문 확인 및 동일 사건 중복 제거; 추가 관련도 검색 미완료.",
+      "note": "네이버 뉴스 최신순 및 관련도순 검색, 원문 대조 및 동일 사건 중복 제거; 확인된 3건 반영.",
       "files": [
         "index.html"
       ]
@@ -72,6 +72,9 @@
     "data/premium/2026-12-10-2.json",
     "data/premium/2026-12-10-3.json"
   ],
-  "deployment": "pending",
-  "resume": "public deployment verification"
+  "deployment": "success",
+  "resume": "최근소식 카페 원문 확인 및 추가 관련도순 검색",
+  "publicVerified": true,
+  "verifiedCommit": "9c4edd16372e7f390540ea15c5bdb6c6d8c392c8",
+  "mobileWidth": 390
 }
