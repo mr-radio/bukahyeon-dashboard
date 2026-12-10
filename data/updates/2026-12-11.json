@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Seoul",
+  "asOf": "2026-12-10T22:30:33.222Z",
+  "items": {
+    "news": {
+      "newCount": 4,
+      "complete": false,
+      "reason": "일부 카페 원문 및 관련도순 추가 확인 미완료",
+      "files": [
+        "index.html"
+      ],
+      "resume": "최근소식 추가 후보"
+    },
+    "blogs": {
+      "newCount": 4,
+      "complete": true,
+      "files": [
+        "index.html"
+      ]
+    },
+    "seoul": {
+      "newCount": 4,
+      "complete": false,
+      "reason": "관련도순 추가 확인 미완료",
+      "files": [
+        "index.html"
+      ],
+      "resume": "관련도순 추가 검색"
+    },
+    "chat": {
+      "newCount": 1,
+      "complete": true,
+      "date": "2026-12-10",
+      "files": [
+        "index.html",
+        "data/chat/2026-12-10.json"
+      ]
+    },
+    "nearby": {
+      "newCount": 0,
+      "complete": true,
+      "files": [
+        "index.html"
+      ]
+    },
+    "premium3": {
+      "complete": true,
+      "scope": "partial",
+      "sampleCount": 28,
+      "average": 10.7375,
+      "files": [
+        "index.html",
+        "data/premium/2026-12-11-3.json"
+      ]
+    },
+    "premium2": {
+      "complete": true,
+      "scope": "partial",
+      "sampleCount": 28,
+      "average": 13.742142857142857,
+      "files": [
+        "index.html",
+        "data/premium/2026-12-11-2.json"
+      ]
+    }
+  },
+  "githubSaved": true,
+  "deploymentVerified": false,
+  "resume": "공개 배포 검증"
+}
