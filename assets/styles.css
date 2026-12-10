@@ -380,3 +380,10 @@ body.view-home .wrap {height: 100svh; min-height: 0;}
 .detail .hot-issue-body p{white-space:pre-line}
 .detail .hot-issue-original{display:inline-flex;padding:7px 11px;margin-top:8px;border:1px solid #c9ddd1;border-radius:8px;color:var(--green);font-size:12px;font-weight:700;text-decoration:none}
 @media(max-width:420px){.hot-popup-head{padding:15px 16px 3px}.hot-popup-body{padding:8px 16px 18px}.hot-popup-actions{padding:12px 16px 15px}}
+
+/* User-provided official notice image in user-managed hot issue details. */
+.detail .hot-issue-attachment{margin:13px auto 8px;width:min(100%,520px);text-align:center}
+.detail .hot-issue-attachment[hidden]{display:none}
+.detail .hot-issue-attachment a{display:block;border:1px solid #dbe5dd;border-radius:9px;overflow:hidden;background:#f2f6f3}
+.detail .hot-issue-attachment img{display:block;width:100%;height:auto;object-fit:contain}
+.detail .hot-issue-attachment figcaption{font-size:11px;color:var(--muted);padding:6px 2px;line-height:1.5}
