@@ -355,3 +355,28 @@ body.view-home .wrap {height: 100svh; min-height: 0;}
 .detail .news-filter{width:100%;max-width:100%;box-sizing:border-box;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
 .detail .news-filter .news-chip{min-width:0;padding:9px 6px;white-space:nowrap;font-size:clamp(11px,2.9vw,13px);line-height:1.35}
 @media(min-width:701px){.detail .news-filter{max-width:560px}.detail .news-filter .news-chip{font-size:13px;padding:11px 12px}}
+
+/* Home-only popup: displayed exclusively when a user-managed hot issue exists. */
+.hot-popup{width:min(420px,calc(100vw - 32px));max-width:calc(100vw - 32px);max-height:min(80dvh,640px);padding:0;border:1px solid #dae6dd;border-radius:18px;background:#fff;color:var(--text);box-shadow:0 18px 65px rgba(17,47,33,.24);overflow:auto}
+.hot-popup::backdrop{background:rgba(17,36,28,.52)}
+.hot-popup-head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px 4px}
+.hot-popup-label{font-size:11px;letter-spacing:.11em;font-weight:850;color:#1a6e4c}
+.hot-popup-x{border:0;background:transparent;color:#6e8177;font-size:27px;line-height:1;cursor:pointer;padding:0 3px}
+.hot-popup-body{padding:8px 20px 22px}
+.hot-popup-date{display:block;font-size:11px;color:#77887f;margin:0 0 8px}
+.hot-popup-body h2{font-size:clamp(19px,5vw,23px);line-height:1.4;letter-spacing:-.035em;margin:0 0 11px;overflow-wrap:anywhere;color:#163c2c}
+.hot-popup-body p{font-size:13px;line-height:1.75;white-space:pre-line;overflow-wrap:anywhere;margin:0;color:#53685c}
+.hot-popup-body p[hidden]{display:none}
+.hot-popup-actions{border-top:1px solid #e8eee9;padding:12px 20px 17px;display:flex;flex-direction:column;gap:13px}
+.hot-popup-skip{align-self:flex-start;background:transparent;border:0;color:#687c70;font-size:11px;padding:2px 0;cursor:pointer}
+.hot-popup-main-actions{display:flex;justify-content:flex-end;gap:8px}
+.hot-popup-main-actions button,.hot-popup-main-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:37px;padding:9px 13px;border-radius:9px;font-size:12px;font-weight:750;text-decoration:none;cursor:pointer}
+.hot-popup-main-actions button{border:1px solid #d4e0d8;background:#fff;color:#4c6054}
+.hot-popup-main-actions a{border:1px solid #164d39;background:#174a3c;color:#fff}
+.detail .hot-issue-card .news-headline{margin-bottom:0}
+.detail .hot-issue-details{border-top:1px solid #edf1ed;margin-top:13px;padding-top:10px}
+.detail .hot-issue-details summary{cursor:pointer;font-size:12px;font-weight:750;color:var(--green)}
+.detail .hot-issue-body{font-size:13px;line-height:1.8;overflow-wrap:anywhere}
+.detail .hot-issue-body p{white-space:pre-line}
+.detail .hot-issue-original{display:inline-flex;padding:7px 11px;margin-top:8px;border:1px solid #c9ddd1;border-radius:8px;color:var(--green);font-size:12px;font-weight:700;text-decoration:none}
+@media(max-width:420px){.hot-popup-head{padding:15px 16px 3px}.hot-popup-body{padding:8px 16px 18px}.hot-popup-actions{padding:12px 16px 15px}}
