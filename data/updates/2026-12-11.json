@@ -66,6 +66,9 @@
     }
   },
   "githubSaved": true,
-  "deploymentVerified": false,
-  "resume": "공개 배포 검증"
+  "deploymentVerified": true,
+  "resume": "최근소식 일부 카페 및 관련도순, 서울 정비사업 관련도순 추가 조사",
+  "publicScreenVerified": true,
+  "workflowStatus": "completed",
+  "mobileVerified": "390px home, prices, chat, blogger and news routes; no horizontal overflow"
 }
