@@ -224,17 +224,63 @@ function homeTiles() {
 
 }
 
+// Manually published hot issues only. Never promote news posts automatically.
+const approvedHotIssues=()=>HOT_ISSUES.filter(item=>item && item.title && /^\d{4}-\d{2}-\d{2}$/.test(item.date||''))
+  .slice().sort((a,b)=>b.date.localeCompare(a.date));
+function hotIssueRows(q=''){
+ const items=approvedHotIssues().filter(item=>!q||[item.title,item.summary||'',item.body||'',item.date].join(' ').toLowerCase().includes(q));
+ if(!items.length)return '<div class="news-empty">'+esc(q?'검색 결과가 없습니다.':'아직 등록된 핫이슈가 없습니다.')+'</div>';
+ return items.map(item=>{
+   const full=typeof item.body==='string'?item.body.trim():'';
+   const body=full?'<div class="hot-issue-body">'+full.split(/\n\n+/).map(chunk=>'<p>'+esc(chunk)+'</p>').join('')+'</div>':'';
+   const url=typeof item.url==='string' && item.url.startsWith('https://')?'<a class="hot-issue-original" href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">관련 원문 보기 ↗</a>':'';
+   return '<article class="news-card hot-issue-card"><div class="news-meta"><span class="news-tag">HOT ISSUE</span><time>'+esc(item.date.replaceAll('-','.'))+'</time></div><h3 class="news-headline">'+esc(item.title)+'</h3>'+
+    (item.summary?'<p>'+esc(item.summary)+'</p>':'')+
+    (body||url?'<details class="hot-issue-details"><summary>글 자세히 보기</summary>'+body+url+'</details>':'')+'</article>';
+ }).join('');
+}
+function hotIssueKstDate(){
+ return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+}
+const HOT_POPUP_SKIP_KEY='bukahyeon_hot_popup_skip_day_v1';
+let hotPopupShown=false;
+function showHotIssuePopup(){
+ if(hotPopupShown || location.hash || document.getElementById('dashboard').hidden)return;
+ const latest=approvedHotIssues()[0];
+ if(!latest)return;
+ try{if(localStorage.getItem(HOT_POPUP_SKIP_KEY)===hotIssueKstDate())return}catch{}
+ const dialog=document.getElementById('hotIssueDialog');
+ if(!dialog || dialog.open)return;
+ document.getElementById('hotIssuePopupDate').textContent=latest.date.replaceAll('-','.');
+ document.getElementById('hotIssuePopupHeading').textContent=latest.title;
+ const brief=(latest.summary||latest.body||'').trim();
+ document.getElementById('hotIssuePopupSummary').textContent=brief.length>210?brief.slice(0,210).trimEnd()+'…':brief;
+ document.getElementById('hotIssuePopupSummary').hidden=!brief;
+ hotPopupShown=true;
+ dialog.showModal();
+}
+function closeHotIssuePopup(){
+ const dialog=document.getElementById('hotIssueDialog');
+ if(dialog?.open)dialog.close();
+}
+document.getElementById('hotIssueClose').addEventListener('click',closeHotIssuePopup);
+document.getElementById('hotIssueDismiss').addEventListener('click',closeHotIssuePopup);
+document.getElementById('hotIssueSkipToday').addEventListener('click',()=>{
+ try{localStorage.setItem(HOT_POPUP_SKIP_KEY,hotIssueKstDate())}catch{}
+ closeHotIssuePopup();
+});
+document.getElementById('hotIssueMore').addEventListener('click',closeHotIssuePopup);
+
 let newsMode = '최근소식';
 const NEWS_TABS=['최근소식','핫이슈','서울 정비사업'];
 function newsRows(){
  const q=(document.getElementById('nq')?.value||'').trim().toLowerCase();
- // Preserve all news/blog/cafe records in one chronological feed.
- // Hot issues are explicitly selected by a verified 'hotIssue: true' field.
+ // News, blogs and public cafe posts stay together in recent news.
+ // Hot issues use the separate user-managed HOT_ISSUES dataset only.
+ if(newsMode==='핫이슈')return hotIssueRows(q);
  const records=newsMode==='서울 정비사업'
    ? DATA.seoul.map(x=>({...x,kind:'뉴스',area:'서울 정비사업',originSection:'seoul'}))
-   : newsMode==='핫이슈'
-     ? [...DATA.news.map(x=>({...x,originSection:'news'})),...DATA.seoul.map(x=>({...x,kind:'뉴스',area:'서울 정비사업',originSection:'seoul'}))].filter(x=>x.hotIssue===true)
-     : DATA.news.map(x=>({...x,originSection:'news'}));
+   : DATA.news.map(x=>({...x,originSection:'news'}));
  const seen=new Set();
  const items=records.filter(x=>{
    if(!x.url||seen.has(x.url))return false;
@@ -345,6 +391,7 @@ function priceDetail(){let rows=['3','2'].map(z=>{let s=snapshot(z),p=DATA.price
 const routes = {
   news: ['북아현·서대문 최근소식', newsDetail, 'news'],
   seoul: ['서울 정비사업', newsDetail, 'seoul'],
+  hot: ['핫이슈', newsDetail],
   blogs: ['블로그', blogDetail, 'blogs'],
   prices: ['시세와 주변 실거래', priceDetail],
   chat: ['아현뚜방 브리핑', chatDetail, 'chat']
@@ -365,6 +412,7 @@ function renderRoute() {
   document.body.classList.toggle('view-blogger', Boolean(selectedBlogger));
   if (route) {
     if (page === 'seoul') newsMode = '서울 정비사업';
+    else if (page === 'hot') newsMode = '핫이슈';
     else if (page === 'news') newsMode = '최근소식';
     $('detailContent').replaceChildren();
     $('detailTitle').textContent = route[0];
@@ -383,6 +431,7 @@ function renderRoute() {
     $('detailContent').replaceChildren();
     refreshNewIds();
     homeTiles();
+    showHotIssuePopup();
   }
   window.scrollTo(0, 0);
 }
@@ -403,7 +452,7 @@ document.addEventListener('click', event => {
   if (filter) {
     if (!NEWS_TABS.includes(filter.dataset.newsMode)) return;
     newsMode = filter.dataset.newsMode;
-    markSectionViewed(newsMode === '서울 정비사업' ? 'seoul' : 'news');
+    if(newsMode!=='핫이슈')markSectionViewed(newsMode === '서울 정비사업' ? 'seoul' : 'news');
     document.querySelectorAll('[data-news-mode]').forEach(button => {
       const active = button.dataset.newsMode === newsMode;
       button.classList.toggle('selected', active);
