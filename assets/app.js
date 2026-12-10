@@ -233,10 +233,11 @@ function hotIssueRows(q=''){
  return items.map(item=>{
    const full=typeof item.body==='string'?item.body.trim():'';
    const body=full?'<div class="hot-issue-body">'+full.split(/\n\n+/).map(chunk=>'<p>'+esc(chunk)+'</p>').join('')+'</div>':'';
-   const url=typeof item.url==='string' && item.url.startsWith('https://')?'<a class="hot-issue-original" href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">관련 원문 보기 ↗</a>':'';
+   const image=typeof item.image==='string' && item.image.startsWith('https://')?'<figure class="hot-issue-attachment"><a href="'+esc(item.image)+'" target="_blank" rel="noopener noreferrer" aria-label="첨부 안내문 원본 이미지 보기"><img src="'+esc(item.image)+'" alt="'+esc(item.imageAlt||'첨부 안내문')+'" loading="lazy" decoding="async" width="1086" height="1536"></a><figcaption>첨부 안내문 · 이미지를 누르면 원본으로 열립니다.</figcaption></figure>':'';
+   const url=typeof item.url==='string' && item.url.startsWith('https://') && item.url!==item.image?'<a class="hot-issue-original" href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">관련 원문 보기 ↗</a>':'';
    return '<article class="news-card hot-issue-card"><div class="news-meta"><span class="news-tag">HOT ISSUE</span><time>'+esc(item.date.replaceAll('-','.'))+'</time></div><h3 class="news-headline">'+esc(item.title)+'</h3>'+
     (item.summary?'<p>'+esc(item.summary)+'</p>':'')+
-    (body||url?'<details class="hot-issue-details"><summary>글 자세히 보기</summary>'+body+url+'</details>':'')+'</article>';
+    (body||image||url?'<details class="hot-issue-details"><summary>첨부자료 자세히 보기</summary>'+body+image+url+'</details>':'')+'</article>';
  }).join('');
 }
 function hotIssueKstDate(){
@@ -462,6 +463,7 @@ document.addEventListener('click', event => {
   }
 });
 const briefingContainer = $('detailContent');
+briefingContainer.addEventListener('error',e=>{if(e.target.matches?.('.hot-issue-attachment img'))e.target.closest('.hot-issue-attachment')?.setAttribute('hidden','')},true);
 briefingContainer.addEventListener('error',e=>{if(e.target.matches?.('.blog-collage img')){const tile=e.target.closest('.blog-collage-cell');const collage=e.target.closest('.blog-collage');tile?.remove();const remaining=collage?.querySelectorAll('.blog-collage-cell').length||0;if(collage){if(remaining===0)collage.hidden=true;else collage.className='blog-collage blog-collage-n'+remaining}}},true);
 let briefingNavigation = 0;
 briefingContainer.addEventListener('click', event => {
