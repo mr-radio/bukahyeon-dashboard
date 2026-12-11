@@ -387,3 +387,12 @@ body.view-home .wrap {height: 100svh; min-height: 0;}
 .detail .hot-issue-attachment a{display:block;border:1px solid #dbe5dd;border-radius:9px;overflow:hidden;background:#f2f6f3}
 .detail .hot-issue-attachment img{display:block;width:100%;height:auto;object-fit:contain}
 .detail .hot-issue-attachment figcaption{font-size:11px;color:var(--muted);padding:6px 2px;line-height:1.5}
+
+/* Compact hot issue popup and full-card tap target. */
+.hot-popup-x{display:grid;place-items:center;width:30px;height:30px;flex:0 0 30px;padding:0;font-size:20px;font-weight:400;border-radius:50%}
+.hot-popup-x:focus-visible{outline:2px solid #378365;outline-offset:1px}
+.hot-popup-actions{flex-direction:row;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:8px}
+.hot-popup-skip{align-self:center;white-space:nowrap;flex:0 0 auto;font-size:11px}
+.hot-popup-main-actions{flex:0 0 auto;gap:0}
+.hot-popup-main-actions a{white-space:nowrap;padding-inline:11px}
+.detail .hot-issue-card:has(.hot-issue-details:not([open])){cursor:pointer}
