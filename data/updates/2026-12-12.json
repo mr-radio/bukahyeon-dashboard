@@ -63,11 +63,11 @@
     }
   },
   "githubSaved": true,
-  "deploymentVerified": false,
+  "deploymentVerified": true,
   "dataCommit": "9420b3811ff420d72afa926b8ee34d906b9d7423",
   "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/",
   "mobileVerified": true,
   "publicScreenVerified": true,
-  "verificationNote": "390px 주요 화면의 12월 11일 브리핑 및 12월 12일 시세 확인. 추가 서울 정비사업 기사 배포 대기.",
+  "verificationNote": "공개 페이지에서 추가 서울 정비사업 기사 포함 최신 HTML 확인, 390px 주요 화면 및 시세 표시 확인.",
   "resume": "최근소식·서울 정비사업 추가 검색; 공개 배포 검증"
 }
