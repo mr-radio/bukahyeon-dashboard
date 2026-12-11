@@ -265,7 +265,7 @@ function closeHotIssuePopup(){
  if(dialog?.open)dialog.close();
 }
 document.getElementById('hotIssueClose').addEventListener('click',closeHotIssuePopup);
-document.getElementById('hotIssueDismiss').addEventListener('click',closeHotIssuePopup);
+document.getElementById('hotIssueDismiss')?.addEventListener('click',closeHotIssuePopup);
 document.getElementById('hotIssueSkipToday').addEventListener('click',()=>{
  try{localStorage.setItem(HOT_POPUP_SKIP_KEY,hotIssueKstDate())}catch{}
  closeHotIssuePopup();
@@ -465,6 +465,12 @@ document.addEventListener('click', event => {
 const briefingContainer = $('detailContent');
 briefingContainer.addEventListener('error',e=>{if(e.target.matches?.('.hot-issue-attachment img'))e.target.closest('.hot-issue-attachment')?.setAttribute('hidden','')},true);
 briefingContainer.addEventListener('error',e=>{if(e.target.matches?.('.blog-collage img')){const tile=e.target.closest('.blog-collage-cell');const collage=e.target.closest('.blog-collage');tile?.remove();const remaining=collage?.querySelectorAll('.blog-collage-cell').length||0;if(collage){if(remaining===0)collage.hidden=true;else collage.className='blog-collage blog-collage-n'+remaining}}},true);
+briefingContainer.addEventListener('click', event => {
+  const card = event.target.closest('.hot-issue-card');
+  if (!card || event.target.closest('a, button, summary, details')) return;
+  const details = card.querySelector('.hot-issue-details');
+  if (details && !details.open) details.open = true;
+});
 let briefingNavigation = 0;
 briefingContainer.addEventListener('click', event => {
   const summary = event.target.closest('summary');
