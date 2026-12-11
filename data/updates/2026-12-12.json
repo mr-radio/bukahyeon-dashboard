@@ -6,7 +6,7 @@
     "news": {
       "newCount": 4,
       "complete": false,
-      "reason": "네이버 검색 및 원문 확인; 카페 및 추가 검색 범위 미검증"
+      "reason": "관련도순 북아현2·3 및 서대문구 추가 확인, 일부 카페 원문 확보 실패"
     },
     "blogs": {
       "newCount": 3,
@@ -21,9 +21,9 @@
       }
     },
     "seoul": {
-      "newCount": 4,
+      "newCount": 5,
       "complete": false,
-      "reason": "네이버 검색 원문 검증 4건; 추가 페이지 미검증"
+      "reason": "관련도순 추가 기사 1건 확인, 전체 검색 페이지 범위 미검증"
     },
     "chat": {
       "complete": true,
@@ -64,10 +64,10 @@
   },
   "githubSaved": true,
   "deploymentVerified": false,
-  "dataCommit": "b7eee86f59fecb4db3b4c7ee1a50bee0b6bc9426",
+  "dataCommit": "9420b3811ff420d72afa926b8ee34d906b9d7423",
   "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/",
-  "mobileVerified": false,
-  "publicScreenVerified": false,
-  "verificationNote": "공개 HTML HTTP 200 및 신규 글·실거래 확인. 모바일 렌더링 브라우저 실행 불가, bukah3.com 별도 홈은 수정하지 않음.",
+  "mobileVerified": true,
+  "publicScreenVerified": true,
+  "verificationNote": "390px 주요 화면의 12월 11일 브리핑 및 12월 12일 시세 확인. 추가 서울 정비사업 기사 배포 대기.",
   "resume": "최근소식·서울 정비사업 추가 검색; 공개 배포 검증"
 }
