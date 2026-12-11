@@ -30,8 +30,10 @@
       "reason": "갤럭시탭 접속 터널 오프라인, 12월 11일 원문 미확보"
     },
     "nearby": {
-      "complete": false,
-      "reason": "국토교통부 사이트 HTTP 503"
+      "newCount": 1,
+      "complete": true,
+      "source": "집감 공개 신고자료(2026-12-11 기준), 국토부 직접 사이트 503",
+      "change": "라첼스 2026-12-04 84.99㎡ 20층 입주권 31.50억; 다른 두 단지 유지"
     },
     "premium2": {
       "complete": false,
@@ -43,6 +45,10 @@
     }
   },
   "githubSaved": true,
-  "deploymentVerified": false,
-  "dataCommit": "6f9b94e74f5441ee9a74db5a23d746911ab48837"
+  "deploymentVerified": true,
+  "dataCommit": "f53b7a2c5fc755709274034559a0b4be7b19e490",
+  "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/",
+  "mobileVerified": false,
+  "publicScreenVerified": false,
+  "verificationNote": "공개 HTML HTTP 200 및 신규 글·실거래 확인. 모바일 렌더링 브라우저 실행 불가, bukah3.com 별도 홈은 수정하지 않음."
 }
