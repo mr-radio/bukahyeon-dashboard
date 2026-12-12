@@ -139,21 +139,16 @@ function changeHtml(zone) {
   const sign = change.diff > 0 ? '+' : '';
   return `<span class="delta ${direction}">지난주 대비<b>${sign}${money(change.diff)} (${sign}${change.percent.toFixed(1)}%)</b></span>`;
 }
-// Daily chart: carry forward missing dates after the first observation.
+// Daily chart: plot recorded survey dates on a calendar axis.
 function trendChart(zone, compact = false) {
   const history=premiumHistory(zone);
   if(!history.length)return '<div class="trend-empty">일별 조사 기록이 없습니다.</div>';
   const MS=86400000, days=compact?14:30;
   const endMs=Date.parse(history.at(-1).date+'T00:00:00Z');
   const startMs=endMs-(days-1)*MS;
-  // Carry forward the latest observed value for missing calendar dates, for chart display only.
-  const observed=new Map(history.map(p=>[Date.parse(p.date+'T00:00:00Z'),p.value]));
-  let value;
-  const sample=[];
-  for(let ms=Date.parse(history[0].date+'T00:00:00Z');ms<=endMs;ms+=MS){
-    if(observed.has(ms))value=observed.get(ms);
-    if(ms>=startMs&&Number.isFinite(value))sample.push({date:new Date(ms).toISOString().slice(0,10),value,ms});
-  }
+  const sample = history
+    .map(point => ({ ...point, ms: Date.parse(point.date + 'T00:00:00Z') }))
+    .filter(point => point.ms >= startMs && Number.isFinite(point.value));
   const W=510,H=compact?102:194,L=compact?18:28,R=compact?18:24,T=compact?13:18,B=compact?13:30;
   const values=sample.map(p=>p.value), min=Math.min(...values), max=Math.max(...values);
   const margin=min===max?.35:Math.max(.08,(max-min)*.22),lo=min-margin,hi=max+margin;
@@ -177,7 +172,7 @@ function trendChart(zone, compact = false) {
   return `<svg class="${compact?'compact-spark':'trend-svg'}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${zone}구역 최근 ${days}일 일별 프리미엄 추이, 표시 ${sample.length}일">
     <line x1="${L}" y1="${H-B}" x2="${W-R}" y2="${H-B}" stroke="#d6e4da"/>${ticks}${lines}${marks}</svg>
     <div class="trend-meta"><span>${first}</span><span>${last}</span></div>
-    ${compact?'':`<p class="daily-chart-note">표시 ${sample.length}일 · 미조사일은 직전 수치를 적용합니다.${sample.length<2?' 기록이 더 쌓이면 일별 변화를 비교할 수 있습니다.':''}</p>`}`;
+    ${compact?'':`<p class="daily-chart-note">실제 조사 ${sample.length}일 · 미조사일은 비워 둡니다.${sample.length<2?' 기록이 더 쌓이면 일별 변화를 비교할 수 있습니다.':''}</p>`}`;
 }
 
 // Make use of empty space in existing card frames, without stretching the grid.
@@ -387,7 +382,7 @@ async function shareChatDay(date) {
 }
 function detailTrendChart(z){return '<div class="trend-wrap">'+trendChart(z,false)+'</div>';}
 
-function priceDetail(){let rows=['3','2'].map(z=>{let s=snapshot(z),p=DATA.price[z],latest=latestPremium(z);return `<section class="panel"><h3>북아현${z}구역 · 매물 프리미엄(P)</h3><div class="stats3"><div class="metric"><small>최저 P</small><strong>${money(s.min)}</strong></div><div class="metric accent"><small>평균 프리미엄</small><strong>${money(latest.value)}</strong></div><div class="metric"><small>최대 P</small><strong>${money(s.max)}</strong></div></div><div class="compare">${changeHtml(z)} · 최근 기록일 ${latest.date}</div><p class="source-date">조사 ${esc(PREMIUM_BASE_DATE.replaceAll('-', '.'))} · 등록 표본 ${s.count}건${premiumCollectionDelayed() ? ` · ${esc(PREMIUM_COLLECTION_STATUS.attemptDate.slice(5).replace('-', '.'))} 재수집 지연, 기존 자료 유지` : ''}</p><p class="daily-chart-note">${esc(p.collectionNote || "평형과 권리관계가 서로 다른 매물의 혼합 표본입니다. 전체 시장의 평균과 다를 수 있습니다.")}</p><div class="detail-trend"><h4>일별 평균 P 추이 · 최근 30일</h4>${detailTrendChart(z)}</div><p>${link(p.url,'네이버 부동산 매물 원문 ↗')}</p></section>`}).join('');let near=`<section class="panel"><h3>주변 아파트 최근 확인 실거래 · 전용 84㎡대</h3>${DATA.near.map(x=>`<div class="resultrow"><small>${esc(x.name)}</small><strong class="nearprice">${money(x.price)}</strong><div class="blurb">${esc(x.size)} · 계약 ${esc(x.date)} · ${esc(x.floor)} · ${esc(x.tradeType || (x.name.includes('라첼스')?'입주권 여부 별도 확인':'매매 실거래'))}</div>${link(x.url,'실거래 출처 ↗')}</div>`).join('')}<div class="footer">경희궁자이는 2단지, 마포래미안푸르지오는 2단지 기준입니다. 라첼스는 출처에 분양권으로 표시된 거래이며 기존 주택 매매와 조건이 다릅니다. 신고·해제 반영에는 시차가 있을 수 있습니다.</div></section>`;return rows+near}
+function priceDetail(){let rows=['3','2'].map(z=>{let s=snapshot(z),p=DATA.price[z],latest=latestPremium(z);return `<section class="panel"><h3>북아현${z}구역 · 매물 프리미엄(P)</h3><div class="stats3"><div class="metric"><small>최저 P</small><strong>${money(s.min)}</strong></div><div class="metric accent"><small>평균 프리미엄</small><strong>${money(latest.value)}</strong></div><div class="metric"><small>최대 P</small><strong>${money(s.max)}</strong></div></div><div class="compare">${changeHtml(z)} · 최근 기록일 ${latest.date}</div><p class="source-date">조사 ${esc(PREMIUM_BASE_DATE.replaceAll('-', '.'))} · 등록 표본 ${s.count}건${premiumCollectionDelayed() ? ` · ${esc(PREMIUM_COLLECTION_STATUS.attemptDate.slice(5).replace('-', '.'))} 재수집 지연, 기존 자료 유지` : ''}</p><p class="daily-chart-note">${esc(p.collectionNote || "평형과 권리관계가 서로 다른 매물의 혼합 표본입니다. 전체 시장의 평균과 다를 수 있습니다.")}</p><div class="detail-trend"><h4>일별 평균 P 추이 · 최근 30일</h4>${detailTrendChart(z)}</div><p>${link(p.url,'네이버 부동산 매물 원문 ↗')}</p></section>`}).join('');let near=`<section class="panel"><h3>주변 아파트 최근 확인 실거래 · 전용 84㎡대</h3>${DATA.near.map(x=>`<div class="resultrow"><small>${esc(x.name)}</small><strong class="nearprice">${money(x.price)}</strong><div class="blurb">${esc(x.size)} · 계약 ${esc(x.date)} · ${esc(x.floor)} · ${esc(x.tradeType || (x.name.includes('라첼스')?'입주권 여부 별도 확인':'매매 실거래'))}</div>${link(x.url,'실거래 출처 ↗')}</div>`).join('')}<div class="footer">경희궁자이는 2단지, 마포래미안푸르지오는 2단지 기준입니다. 라첼스의 거래 유형은 각 거래의 출처 표기를 따릅니다. 신고·해제 반영에는 시차가 있을 수 있습니다.</div></section>`;return rows+near}
 
 const routes = {
   news: ['북아현·서대문 최근소식', newsDetail, 'news'],
