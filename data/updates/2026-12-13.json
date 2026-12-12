@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Asia/Seoul",
+  "asOf": "2026-12-12T22:44:54.618Z",
+  "items": {
+    "news": {
+      "newCount": 1,
+      "complete": false,
+      "reason": "네이버 최신순·관련도순 대조. 일부 카페 본문 및 일부 검색어 추가 페이지 미확인",
+      "files": [
+        "index.html"
+      ],
+      "resume": "공개 카페 원문과 추가 검색 페이지",
+      "asOf": "2026-12-12T22:44:54.618Z"
+    },
+    "blogs": {
+      "newCount": 2,
+      "complete": true,
+      "counts": {
+        "ahyeonddu": 0,
+        "philipcommunications": 0,
+        "yoonyoung17": 1,
+        "miryeo2032": 0,
+        "heros0694": 0,
+        "joyland7499": 1
+      },
+      "files": [
+        "index.html"
+      ],
+      "asOf": "2026-12-12T22:44:54.618Z"
+    },
+    "seoul": {
+      "newCount": 4,
+      "complete": true,
+      "files": [
+        "index.html"
+      ],
+      "asOf": "2026-12-12T22:44:54.618Z"
+    },
+    "chat": {
+      "date": "2026-12-12",
+      "newCount": 1,
+      "complete": true,
+      "lastMessage": "23:37 KST",
+      "files": [
+        "index.html",
+        "data/chat/2026-12-12.json"
+      ],
+      "asOf": "2026-12-12T22:44:54.618Z"
+    },
+    "nearby": {
+      "newCount": 0,
+      "complete": true,
+      "source": "집감 12월 12일 신고 기준",
+      "files": [
+        "index.html"
+      ],
+      "asOf": "2026-12-12T22:44:54.618Z"
+    },
+    "premium2": {
+      "newCount": 1,
+      "complete": true,
+      "scope": "partial",
+      "sampleCount": 27,
+      "average": 13.606666666666667,
+      "files": [
+        "index.html",
+        "assets/app.js",
+        "sw.js",
+        "data/premium/2026-12-13-2.json"
+      ],
+      "asOf": "2026-12-12T22:44:54.618Z"
+    },
+    "premium3": {
+      "newCount": 1,
+      "complete": true,
+      "scope": "partial",
+      "sampleCount": 25,
+      "average": 10.645999999999999,
+      "files": [
+        "index.html",
+        "assets/app.js",
+        "sw.js",
+        "data/premium/2026-12-13-3.json"
+      ],
+      "asOf": "2026-12-12T22:44:54.618Z"
+    }
+  },
+  "githubSaved": true,
+  "deploymentVerified": false,
+  "publicScreenVerified": false,
+  "dataCommit": "22f5e21ef165ffe5331cc54454f761fa23d54d72"
+}
