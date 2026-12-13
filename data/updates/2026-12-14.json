@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Seoul",
+  "asOf": "2026-12-13T21:17:28.747Z",
+  "items": {
+    "news": {
+      "newCount": 1,
+      "complete": false,
+      "reason": "네이버 뉴스 최신순·관련도순 확인. 일부 카페 게시물 원문 미검증.",
+      "files": [
+        "index.html"
+      ],
+      "asOf": "2026-12-13T21:17:28.747Z"
+    },
+    "blogs": {
+      "newCount": 2,
+      "complete": true,
+      "counts": {
+        "philipcommunications": 2
+      },
+      "files": [
+        "index.html"
+      ],
+      "asOf": "2026-12-13T21:17:28.747Z"
+    },
+    "seoul": {
+      "newCount": 4,
+      "complete": true,
+      "files": [
+        "index.html"
+      ],
+      "asOf": "2026-12-13T21:17:28.747Z"
+    },
+    "chat": {
+      "newCount": 1,
+      "date": "2026-12-13",
+      "lastMessage": "23:55 KST",
+      "complete": true,
+      "files": [
+        "index.html",
+        "data/chat/2026-12-13.json"
+      ],
+      "asOf": "2026-12-13T21:17:28.747Z"
+    },
+    "nearby": {
+      "newCount": 0,
+      "complete": true,
+      "source": "집감 12월 13일까지의 신고 공개 자료",
+      "files": [
+        "index.html"
+      ],
+      "asOf": "2026-12-13T21:17:28.747Z"
+    },
+    "premium2": {
+      "newCount": 1,
+      "complete": true,
+      "scope": "partial",
+      "sampleCount": 25,
+      "average": 13.5552,
+      "files": [
+        "index.html",
+        "data/premium/2026-12-14-2.json"
+      ],
+      "asOf": "2026-12-13T21:17:28.747Z"
+    },
+    "premium3": {
+      "newCount": 1,
+      "complete": true,
+      "scope": "partial",
+      "sampleCount": 22,
+      "average": 10.561363636363636,
+      "files": [
+        "index.html",
+        "data/premium/2026-12-14-3.json"
+      ],
+      "asOf": "2026-12-13T21:17:28.747Z"
+    }
+  },
+  "githubSaved": true,
+  "deploymentVerified": false,
+  "publicScreenVerified": false,
+  "dataCommit": "f40c7ba77fe84621697fb095f81e5901556bf8db",
+  "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/"
+}
