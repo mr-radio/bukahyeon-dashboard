@@ -4,9 +4,9 @@
   "asOf": "2026-12-13T21:17:28.747Z",
   "items": {
     "news": {
-      "newCount": 1,
+      "newCount": 5,
       "complete": false,
-      "reason": "네이버 뉴스 최신순·관련도순 확인. 일부 카페 게시물 원문 미검증.",
+      "reason": "네이버 뉴스·블로그·카페 검색. 공개 원문을 확인한 기사 1건과 블로그 4건 등록. 회원 전용 카페 원문 접근 제한.",
       "files": [
         "index.html"
       ],
@@ -79,6 +79,6 @@
   "githubSaved": true,
   "deploymentVerified": false,
   "publicScreenVerified": false,
-  "dataCommit": "f40c7ba77fe84621697fb095f81e5901556bf8db",
+  "dataCommit": "92c42dc15e29d26907970d23968887a7ab5a5d66",
   "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/"
 }
