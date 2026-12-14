@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Seoul",
+  "asOf": "2026-12-14T21:19:57.352Z",
+  "items": {
+    "news": {
+      "newCount": 5,
+      "complete": false,
+      "asOf": "2026-12-14T21:19:57.352Z",
+      "files": [
+        "index.html"
+      ],
+      "reason": "네이버 검색에서 찾은 일부 카페 글은 직접 접속과 모바일 화면에서 본문을 확인하지 못했습니다.",
+      "resumeAt": "네이버 카페 원문 접근 확인",
+      "dataCommit": "9c0031312cf10b7501fd2b74908b49cbd2d47163"
+    },
+    "blogs": {
+      "newCount": 3,
+      "complete": true,
+      "asOf": "2026-12-14T21:19:57.352Z",
+      "files": [
+        "index.html"
+      ],
+      "counts": {
+        "joyland7499": 3
+      },
+      "sourcesChecked": 6,
+      "dataCommit": "85a43141ca105504e282c5a7a655678b14c8680d"
+    },
+    "seoul": {
+      "newCount": 4,
+      "complete": true,
+      "asOf": "2026-12-14T21:19:57.352Z",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "e006155bdfc7da7b1ae678e8e6c54b45d2d06a8f"
+    },
+    "chat": {
+      "newCount": 1,
+      "complete": true,
+      "asOf": "2026-12-14T21:19:57.352Z",
+      "files": [
+        "index.html",
+        "data/chat/2026-12-14.json"
+      ],
+      "date": "2026-12-14",
+      "lastMessage": "21:56 KST",
+      "dataCommit": "a575c6b25a4dfa0ef07976c64189dc457ef1fa9b"
+    },
+    "nearby": {
+      "newCount": 0,
+      "complete": true,
+      "asOf": "2026-12-14T21:19:57.352Z",
+      "files": [
+        "index.html"
+      ],
+      "source": "집감에 공개된 12월 14일까지의 신고 자료",
+      "checkedComplexes": 3,
+      "dataCommit": "659c817d227cf7f2a2c5fe842b969ef1b67827a2"
+    },
+    "premium3": {
+      "newCount": 1,
+      "complete": true,
+      "asOf": "2026-12-14T21:19:57.352Z",
+      "files": [
+        "index.html",
+        "data/premium/2026-12-15-3.json"
+      ],
+      "scope": "partial",
+      "sampleCount": 27,
+      "average": 10.64074074074074,
+      "min": 9.2,
+      "max": 12,
+      "totalAdvertised": 36,
+      "individualListingsChecked": 33
+    },
+    "premium2": {
+      "newCount": 1,
+      "complete": true,
+      "asOf": "2026-12-14T21:19:57.352Z",
+      "files": [
+        "index.html",
+        "data/premium/2026-12-15-2.json"
+      ],
+      "scope": "partial",
+      "sampleCount": 25,
+      "average": 13.507200000000001,
+      "min": 12,
+      "max": 17,
+      "totalAdvertised": 47,
+      "individualListingsChecked": 33
+    }
+  },
+  "githubSaved": true,
+  "deploymentVerified": false,
+  "publicScreenVerified": false,
+  "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/"
+}
