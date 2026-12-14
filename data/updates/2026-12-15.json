@@ -51,7 +51,24 @@
       "date": "2026-12-14",
       "lastMessage": "21:56 KST",
       "dataCommit": "a575c6b25a4dfa0ef07976c64189dc457ef1fa9b",
-      "publicScreenVerified": true
+      "publicScreenVerified": true,
+      "revisions": [
+        {
+          "date": "2026-12-14",
+          "newCount": 0,
+          "updatedCount": 1,
+          "complete": true,
+          "asOf": "2026-12-14T23:18:43.058Z",
+          "files": [
+            "index.html",
+            "data/chat/2026-12-14.json"
+          ],
+          "dataCommit": "d1db410fa87b76a3ec49990b0aec1f14c4a43704",
+          "deploymentVerified": true,
+          "publicScreenVerified": true,
+          "workflowURL": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/49417787675"
+        }
+      ]
     },
     "nearby": {
       "newCount": 0,
