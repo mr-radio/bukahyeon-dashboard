@@ -12,7 +12,8 @@
       ],
       "dataCommit": "373b372fa792b8f9200b2a8a1158191fb671fc84",
       "reason": "일부 네이버 카페 결과의 게시글 본문을 직접 접속 및 브라우저에서 확인하지 못했습니다.",
-      "resumeAt": "네이버 카페 공개 원문 확인"
+      "resumeAt": "네이버 카페 공개 원문 확인",
+      "publicScreenVerified": true
     },
     "blogs": {
       "newCount": 2,
@@ -26,7 +27,8 @@
       "counts": {
         "heros0694": 1,
         "joyland7499": 1
-      }
+      },
+      "publicScreenVerified": true
     },
     "seoul": {
       "newCount": 3,
@@ -35,7 +37,8 @@
       "files": [
         "index.html"
       ],
-      "dataCommit": "c6bfddb38abfbe73ca6889310d6ae0466737a918"
+      "dataCommit": "c6bfddb38abfbe73ca6889310d6ae0466737a918",
+      "publicScreenVerified": true
     },
     "chat": {
       "newCount": 1,
@@ -47,7 +50,8 @@
       ],
       "dataCommit": "40d9c4169a3f73ddbc7472c5a3bdeabbadebdd53",
       "date": "2026-12-17",
-      "lastMessage": "23:32 KST"
+      "lastMessage": "23:32 KST",
+      "publicScreenVerified": true
     },
     "nearby": {
       "newCount": 0,
@@ -58,7 +62,8 @@
       ],
       "dataCommit": "fce79a5c7bdf0af385981cb7cc62d92b2ad914ab",
       "checkedComplexes": 3,
-      "source": "집감 12월 17일까지의 신고 공개 자료"
+      "source": "집감 12월 17일까지의 신고 공개 자료",
+      "publicScreenVerified": true
     },
     "premium3": {
       "newCount": 1,
@@ -74,7 +79,9 @@
       "max": 12,
       "average": 10.558620689655173,
       "totalAdvertised": 47,
-      "individualListingsChecked": 35
+      "individualListingsChecked": 35,
+      "dataCommit": "5501f85f487f20c781632a2d7f8f1791a6156a36",
+      "publicScreenVerified": true
     },
     "premium2": {
       "newCount": 1,
@@ -90,11 +97,26 @@
       "max": 17,
       "average": 13.533846153846156,
       "totalAdvertised": 45,
-      "individualListingsChecked": 34
+      "individualListingsChecked": 34,
+      "dataCommit": "5501f85f487f20c781632a2d7f8f1791a6156a36",
+      "publicScreenVerified": true
     }
   },
   "githubSaved": true,
-  "deploymentVerified": false,
-  "publicScreenVerified": false,
-  "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/"
+  "deploymentVerified": true,
+  "publicScreenVerified": true,
+  "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/",
+  "dataCommit": "5501f85f487f20c781632a2d7f8f1791a6156a36",
+  "verifiedAt": "2026-12-18T06:17:50.545+09:00",
+  "verification": {
+    "viewport": "390×844",
+    "workflowURL": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/50159623869",
+    "checked": [
+      "홈 그래프와 상세 그래프의 새 점 및 연결선",
+      "최근소식·서울 정비사업",
+      "지정 블로그 전용 목록·요약·이미지",
+      "12월 17일 브리핑과 홈 복귀",
+      "주변 아파트 실거래"
+    ]
+  }
 }
