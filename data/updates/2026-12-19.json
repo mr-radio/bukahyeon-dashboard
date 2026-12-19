@@ -105,6 +105,33 @@
       "average": 13.533846153846154,
       "totalAdvertised": 44,
       "individualListingsChecked": 34
+    },
+    "hotIssue": {
+      "newCount": 1,
+      "complete": true,
+      "asOf": "2026-12-19T15:23:00+09:00",
+      "files": [
+        "index.html",
+        "assets/app.js",
+        "sw.js",
+        "assets/hot-issues/2026-12-19/01.webp",
+        "assets/hot-issues/2026-12-19/02.webp",
+        "assets/hot-issues/2026-12-19/03.webp",
+        "assets/hot-issues/2026-12-19/04.webp",
+        "assets/hot-issues/2026-12-19/05.webp",
+        "assets/hot-issues/2026-12-19/06.webp",
+        "assets/hot-issues/2026-12-19/07.webp",
+        "assets/hot-issues/2026-12-19/08.webp",
+        "assets/hot-issues/2026-12-19/09.webp",
+        "assets/hot-issues/2026-12-19/10.webp",
+        "assets/hot-issues/2026-12-19/11.webp",
+        "assets/hot-issues/2026-12-19/12.webp"
+      ],
+      "source": "사용자 제공 서대문구 도심개발과 2026-12-19 설명회 자료 01~12",
+      "attachmentCount": 12,
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "resumeAt": "GitHub Pages 배포 및 핫이슈 모바일 화면 확인"
     }
   },
   "githubSaved": true,

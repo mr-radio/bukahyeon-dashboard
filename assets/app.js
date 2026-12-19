@@ -228,11 +228,13 @@ function hotIssueRows(q=''){
  return items.map(item=>{
    const full=typeof item.body==='string'?item.body.trim():'';
    const body=full?'<div class="hot-issue-body">'+full.split(/\n\n+/).map(chunk=>'<p>'+esc(chunk)+'</p>').join('')+'</div>':'';
+   const attachments=Array.isArray(item.images)?item.images.filter(img=>img && typeof img.src==='string' && /^assets\/hot-issues\/[\w-]+\/\d+\.webp$/.test(img.src)):[];
+   const gallery=attachments.map(img=>'<figure class="hot-issue-attachment"><a href="'+esc(img.src)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc((img.alt||'첨부자료')+' 원본 이미지 보기')+'"><img src="'+esc(img.src)+'" alt="'+esc(img.alt||'첨부자료')+'" loading="lazy" decoding="async" width="1536" height="864"></a><figcaption>'+esc(img.alt||'첨부자료')+'</figcaption></figure>').join('');
    const image=typeof item.image==='string' && item.image.startsWith('https://')?'<figure class="hot-issue-attachment"><a href="'+esc(item.image)+'" target="_blank" rel="noopener noreferrer" aria-label="첨부 안내문 원본 이미지 보기"><img src="'+esc(item.image)+'" alt="'+esc(item.imageAlt||'첨부 안내문')+'" loading="lazy" decoding="async" width="1086" height="1536"></a><figcaption>첨부 안내문 · 이미지를 누르면 원본으로 열립니다.</figcaption></figure>':'';
    const url=typeof item.url==='string' && item.url.startsWith('https://') && item.url!==item.image?'<a class="hot-issue-original" href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">관련 원문 보기 ↗</a>':'';
    return '<article class="news-card hot-issue-card"><div class="news-meta"><span class="news-tag">HOT ISSUE</span><time>'+esc(item.date.replaceAll('-','.'))+'</time></div><h3 class="news-headline">'+esc(item.title)+'</h3>'+
     (item.summary?'<p>'+esc(item.summary)+'</p>':'')+
-    (body||image||url?'<details class="hot-issue-details"><summary>첨부자료 자세히 보기</summary>'+body+image+url+'</details>':'')+'</article>';
+    (body||image||gallery||url?'<details class="hot-issue-details"><summary>첨부자료 자세히 보기</summary>'+body+image+gallery+url+'</details>':'')+'</article>';
  }).join('');
 }
 function hotIssueKstDate(){
