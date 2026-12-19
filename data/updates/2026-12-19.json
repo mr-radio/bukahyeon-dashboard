@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Asia/Seoul",
+  "asOf": "2026-12-19T10:45:29.194+09:00",
+  "items": {
+    "news": {
+      "newCount": 2,
+      "complete": false,
+      "asOf": "2026-12-19T10:45:29.194+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "74397384541450a5d8e5406e3326f9dd3ebdf105",
+      "publicScreenVerified": true,
+      "reason": "일부 네이버 카페 검색 결과에서 로그인·접근 제한으로 원문 본문을 확인하지 못했습니다.",
+      "resumeAt": "네이버 카페 검색으로 찾은 미확인 게시글의 공개 원문 확인"
+    },
+    "blogs": {
+      "newCount": 4,
+      "complete": true,
+      "asOf": "2026-12-19T10:45:29.194+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "321cc28a980db9016ceec4d52b5a7da6b4c9d4f1",
+      "publicScreenVerified": true,
+      "sourcesChecked": 6,
+      "counts": {
+        "ahyeonddu": 0,
+        "philipcommunications": 0,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 0,
+        "joyland7499": 4
+      }
+    },
+    "seoul": {
+      "newCount": 3,
+      "complete": true,
+      "asOf": "2026-12-19T10:45:29.194+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "80fd0979dc748c64dc7990b01c5e861bbd7aa7f4",
+      "publicScreenVerified": true
+    },
+    "chat": {
+      "newCount": 1,
+      "complete": true,
+      "asOf": "2026-12-19T10:45:29.194+09:00",
+      "files": [
+        "index.html",
+        "data/chat/2026-12-18.json"
+      ],
+      "dataCommit": "873be6fd5fcc36c918e1ce2aa5a87efc8352b5f3",
+      "publicScreenVerified": true,
+      "date": "2026-12-18",
+      "coverageEnd": "2026-12-18T23:59:59+09:00",
+      "lastMessage": "22:37 KST"
+    },
+    "nearby": {
+      "newCount": 0,
+      "complete": true,
+      "asOf": "2026-12-19T10:45:29.194+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "571d35ab0edcbae4b57be16c8d0813105e538cda",
+      "publicScreenVerified": true,
+      "checkedComplexes": 3,
+      "source": "집감, 12월 19일까지의 공개 신고자료"
+    },
+    "premium3": {
+      "newCount": 1,
+      "complete": true,
+      "asOf": "2026-12-19T10:45:29.194+09:00",
+      "files": [
+        "index.html",
+        "data/premium/2026-12-19-3.json"
+      ],
+      "dataCommit": "6384413b131228e0ccb851d8e3ba34840e6b9c4c",
+      "publicScreenVerified": true,
+      "scope": "partial",
+      "sampleCount": 29,
+      "min": 9.2,
+      "max": 12,
+      "average": 10.558620689655173,
+      "totalAdvertised": 47,
+      "individualListingsChecked": 35
+    },
+    "premium2": {
+      "newCount": 1,
+      "complete": true,
+      "asOf": "2026-12-19T10:45:29.194+09:00",
+      "files": [
+        "index.html",
+        "data/premium/2026-12-19-2.json"
+      ],
+      "dataCommit": "6384413b131228e0ccb851d8e3ba34840e6b9c4c",
+      "publicScreenVerified": true,
+      "scope": "partial",
+      "sampleCount": 26,
+      "min": 12,
+      "max": 17,
+      "average": 13.533846153846154,
+      "totalAdvertised": 44,
+      "individualListingsChecked": 34
+    }
+  },
+  "githubSaved": true,
+  "deploymentVerified": true,
+  "publicScreenVerified": true,
+  "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/",
+  "dataCommit": "6384413b131228e0ccb851d8e3ba34840e6b9c4c",
+  "verifiedAt": "2026-12-19T10:46:22.259+09:00",
+  "verification": {
+    "viewport": "390×844",
+    "workflowURL": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/50427218465",
+    "checked": [
+      "홈 14일·상세 30일 프리미엄 추이와 최신 연결선",
+      "최근소식과 서울 정비사업",
+      "지정 블로그 전용 목록·요약·이미지",
+      "12월 18일 브리핑 직접 링크와 홈 복귀",
+      "주변 아파트 실거래",
+      "PWA 서비스 워커와 브리핑·프리미엄 데이터 공개 응답"
+    ]
+  }
+}
