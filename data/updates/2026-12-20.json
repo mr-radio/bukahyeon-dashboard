@@ -12,9 +12,10 @@
       ],
       "dataCommit": "4d5784c9cd258c4980ed410ffa0b8e7cf9a34188",
       "githubSaved": true,
-      "publicScreenVerified": false,
+      "publicScreenVerified": true,
       "reason": "네이버 뉴스·블로그·카페 검색을 수행했으나 일부 카페 게시물의 원문 확인 및 관련도순 전체 점검 미완료. 원문 확인된 신규 2건만 등록.",
-      "resumeAt": "네이버 공개 카페 원문 및 관련도순 보완 검색"
+      "resumeAt": "네이버 공개 카페 원문 및 관련도순 보완 검색",
+      "deploymentVerified": true
     },
     "blogs": {
       "newCount": 3,
@@ -25,7 +26,7 @@
       ],
       "dataCommit": "9220685f8bd5aefd9d618a58778bffa19ec55eff",
       "githubSaved": true,
-      "publicScreenVerified": false,
+      "publicScreenVerified": true,
       "sourcesChecked": 6,
       "counts": {
         "ahyeonddu": 1,
@@ -34,7 +35,8 @@
         "miryeo2032": 0,
         "heros0694": 0,
         "joyland7499": 2
-      }
+      },
+      "deploymentVerified": true
     },
     "seoul": {
       "newCount": 3,
@@ -45,7 +47,8 @@
       ],
       "dataCommit": "d902e3aed078729ef9281f08d36654edf345d9c9",
       "githubSaved": true,
-      "publicScreenVerified": false
+      "publicScreenVerified": true,
+      "deploymentVerified": true
     },
     "chat": {
       "newCount": 1,
@@ -57,12 +60,13 @@
       ],
       "dataCommit": "54301663bff3adcc1031e81d9ce6eabcb292bb97",
       "githubSaved": true,
-      "publicScreenVerified": false,
+      "publicScreenVerified": true,
       "date": "2026-12-19",
       "coverageEnd": "2026-12-19T23:59:59+09:00",
       "lastMessage": "23:55 KST",
       "sourceExportAt": "2026-12-20T08:12:42+09:00",
-      "dataMatchVerified": true
+      "dataMatchVerified": true,
+      "deploymentVerified": true
     },
     "nearby": {
       "newCount": 0,
@@ -73,10 +77,11 @@
       ],
       "dataCommit": "729f9ea701bfd2d9e850cf5c859c2424d4791ade",
       "githubSaved": true,
-      "publicScreenVerified": false,
+      "publicScreenVerified": true,
       "checkedComplexes": 3,
       "source": "집감, 12월 20일까지의 공개 신고자료",
-      "result": "전용 84㎡대 기존 확인 거래 변경 없음"
+      "result": "전용 84㎡대 기존 확인 거래 변경 없음",
+      "deploymentVerified": true
     },
     "premium3": {
       "newCount": 1,
@@ -88,7 +93,7 @@
       ],
       "dataCommit": "3f1bcfdf3c9d24526704064c25efd39c00d209cd",
       "githubSaved": true,
-      "publicScreenVerified": false,
+      "publicScreenVerified": true,
       "scope": "partial",
       "sampleCount": 29,
       "min": 9.2,
@@ -97,7 +102,8 @@
       "totalAdvertised": 47,
       "individualListingsChecked": 35,
       "reason": "전체 47개 중 35개 확인; 브라우저 목록 추가 로딩 실패. 확인 범위의 집계 완료.",
-      "resumeAt": "미확인 12개 광고의 개별 목록·상세 확인"
+      "resumeAt": "미확인 12개 광고의 개별 목록·상세 확인",
+      "deploymentVerified": true
     },
     "premium2": {
       "newCount": 1,
@@ -109,7 +115,7 @@
       ],
       "dataCommit": "e64312fe4b57b0042b3f91281b9e1a5e14065f7d",
       "githubSaved": true,
-      "publicScreenVerified": false,
+      "publicScreenVerified": true,
       "scope": "partial",
       "sampleCount": 26,
       "min": 12,
@@ -122,17 +128,29 @@
         "2664562508"
       ],
       "reason": "전체 45개 중 공개 개별 34개 확인. 묶음·미확인 광고 제외. 확인 범위 집계 완료.",
-      "resumeAt": "미확인 11개 광고의 개별 목록·상세 확인"
+      "resumeAt": "미확인 11개 광고의 개별 목록·상세 확인",
+      "deploymentVerified": true
     }
   },
   "githubSaved": true,
-  "deploymentVerified": false,
-  "publicScreenVerified": false,
+  "deploymentVerified": true,
+  "publicScreenVerified": true,
   "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/",
   "dataCommit": "e64312fe4b57b0042b3f91281b9e1a5e14065f7d",
   "verification": {
     "viewport": "390×844",
-    "workflowStatus": "최종 데이터 커밋의 Actions 실행 정보 미조회; 공개 화면 최종값 반영 대기"
+    "workflowStatus": "최종 데이터 커밋의 Actions 실행 정보는 조회되지 않음. 공개 GitHub Pages에서 최종 데이터·화면 및 브리핑/프리미엄 JSON 응답 200 확인.",
+    "checked": [
+      "홈 카드 4개와 12월 20일 14일 추이·두 구역 평균·전주 대비",
+      "최근소식 신규 2건 및 서울 정비사업 신규 3건 표시",
+      "아현뚜·부동산랜드북아현 전용 최신 5개 목록, 아현뚜 신규 요약 및 콜라주 4장 로딩",
+      "12월 19일 브리핑 목록과 직접 링크, 브리핑 JSON 일치",
+      "시세 상세의 30일 추이·조사일·표본·최저·최대·주변 아파트 실거래",
+      "모바일 390px 가로 넘침 없음·홈 복귀·서비스워커 등록 및 매니페스트 존재",
+      "핫이슈 기존 데이터 및 팝업 보존"
+    ],
+    "limitations": "실제 모바일 기기 앱 설치와 공유 전송은 실행하지 않음. 업데이트 기록 파일의 공개 URL은 검증 시 배포 대기(404)였으나 GitHub 저장 확인."
   },
-  "resumeAt": "최종 데이터 커밋 공개 반영 확인 및 각 화면 검증"
+  "resumeAt": "최근소식 공개 카페 원문·관련도 보완 검색 및 프리미엄 미확인 광고 재조사",
+  "verifiedAt": "2026-12-20T08:30:58.162+09:00"
 }
