@@ -129,9 +129,23 @@
       ],
       "source": "사용자 제공 서대문구 도심개발과 2026-12-19 설명회 자료 01~12",
       "attachmentCount": 12,
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
-      "resumeAt": "GitHub Pages 배포 및 핫이슈 모바일 화면 확인"
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "dataCommit": "b44b408be65a3e449e9c5534b690a53e42801434",
+      "githubSaved": true,
+      "verifiedAt": "2026-12-19T15:25:35+09:00",
+      "verification": {
+        "viewport": "390×844",
+        "url": "https://mr-radio.github.io/bukahyeon-dashboard/#hot",
+        "checked": [
+          "홈 최신 핫이슈 팝업 및 자세히 보기 이동",
+          "핫이슈 카드 2건(기존 공지 보존)",
+          "01~12 자료 원본 1536×864 이미지 정상 로딩",
+          "3개 최근소식 탭 및 홈 4개 카드",
+          "모바일 가로 넘침 없음"
+        ],
+        "workflowStatus": "GitHub Actions 실행 상세는 조회되지 않았으나 공개 페이지에 해당 변경의 앱 버전·게시물·12장 이미지가 반영됨"
+      }
     }
   },
   "githubSaved": true,
