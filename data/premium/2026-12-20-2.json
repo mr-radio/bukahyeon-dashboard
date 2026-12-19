@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-20",
+  "zone": 2,
+  "source": "https://naver.me/5c87plL3",
+  "totalAdvertised": 45,
+  "individualListingsChecked": 34,
+  "scope": "partial",
+  "sampleCount": 26,
+  "min": 12,
+  "max": 17,
+  "average": 13.506923076923076,
+  "records": [
+    {
+      "id": "2668720431",
+      "desc": "북2입주권,59 분담금1.77억추정, 피16.48억원",
+      "price": "19억 3,000",
+      "area": "83㎡ (연면적135)",
+      "floor": "B1/B2층",
+      "date": "2026.12.17",
+      "premium": 16.48,
+      "url": "https://fin.land.naver.com/articles/2668720431",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2668755557",
+      "desc": "북2 84타입배정 . 급매 P12.7억, 초투12억대",
+      "price": "17억 5,400",
+      "area": "1㎡",
+      "date": "2026.12.17",
+      "premium": 12.7,
+      "url": "https://fin.land.naver.com/articles/2668755557",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2665955342",
+      "desc": "84제곱 배정 최저피 12.6억 이주비 전액 대출 시 초투 약 12.2억",
+      "price": "16억 5,000",
+      "area": "113.1㎡",
+      "date": "2026.12.04",
+      "premium": 12.6,
+      "url": "https://fin.land.naver.com/articles/2665955342",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2665951414",
+      "desc": "59배정 최저 피 12억 이주비 전액 대출 시 초투 약 12.1억",
+      "price": "14억",
+      "area": "102.5㎡",
+      "date": "2026.12.04",
+      "premium": 12,
+      "url": "https://fin.land.naver.com/articles/2665951414",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2666687189",
+      "desc": "공동주택매물 최저 피 12억 이주비전액대출시 초투 약11.7억",
+      "price": "14억 5,000",
+      "area": "76㎡",
+      "date": "2026.12.08",
+      "premium": 12,
+      "url": "https://fin.land.naver.com/articles/2666687189",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2666826639",
+      "desc": "착한 프리미엄13억 .투자금 대출시 17.2억",
+      "price": "20억",
+      "area": "110.32㎡ (연면적304.16)",
+      "floor": "B1/4층",
+      "date": "2026.12.08",
+      "premium": 13,
+      "url": "https://fin.land.naver.com/articles/2666826639",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2668920054",
+      "desc": "급매 P12.8억 초투 12.3억 84타입 배정 이주비대출 승계가능",
+      "price": "17억 6,500",
+      "area": "51.91㎡",
+      "date": "2026.12.18",
+      "premium": 12.8,
+      "url": "https://fin.land.naver.com/articles/2668920054",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2668214529",
+      "desc": "84제곱 배정 피 14.5억 이주비 전액대출 시 실투 14억",
+      "price": "15억",
+      "area": "82.81㎡",
+      "date": "2026.12.15",
+      "premium": 14.5,
+      "url": "https://fin.land.naver.com/articles/2668214529",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2667980297",
+      "desc": "84제곱 배정 피 12.5억 이주비 전액 대출 시 초투 12억",
+      "price": "17억 2,000",
+      "area": "1451.6㎡",
+      "date": "2026.12.14",
+      "premium": 12.5,
+      "url": "https://fin.land.naver.com/articles/2667980297",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2665521799",
+      "desc": "북2 역세권. 피17억, 114타입배정",
+      "price": "22억 5,200",
+      "area": "1㎡",
+      "floor": "3/B1층",
+      "date": "2026.12.02",
+      "premium": 17,
+      "url": "https://fin.land.naver.com/articles/2665521799",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2665505830",
+      "desc": "84배정 피 12.8억 이주비 전액 대출시 초투 12.3억",
+      "price": "17억 1,000",
+      "area": "1762.4㎡ (연면적5538.89)",
+      "floor": "8/9층",
+      "date": "2026.12.02",
+      "premium": 12.8,
+      "url": "https://fin.land.naver.com/articles/2665505830",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2666223960",
+      "desc": "전.속 북2 피12.7억 84가능",
+      "price": "17억 4,000",
+      "area": "73㎡",
+      "date": "2026.12.05",
+      "premium": 12.7,
+      "url": "https://fin.land.naver.com/articles/2666223960",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2666689922",
+      "desc": "피 12.8억 전용84제곱 배정 이주비 대출 시 초투 약12.5억",
+      "price": "16억",
+      "area": "165㎡",
+      "date": "2026.12.08",
+      "premium": 12.8,
+      "url": "https://fin.land.naver.com/articles/2666689922",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2666590439",
+      "desc": "급매, 북아현2구역, 84배정, 피12.7억, 초투12.57억",
+      "price": "14억",
+      "area": "12.69㎡",
+      "date": "2026.12.08",
+      "premium": 12.7,
+      "url": "https://fin.land.naver.com/articles/2666590439",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2664453047",
+      "desc": "101제곱 배정 피 14억 이주비 전액 대출 시 초투 약13.5억",
+      "price": "19억 9,500",
+      "area": "60㎡",
+      "date": "2026.11.27",
+      "premium": 14,
+      "url": "https://fin.land.naver.com/articles/2664453047",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2664553157",
+      "desc": "북2 급매 P13억 84타입배정",
+      "price": "17억 8,400",
+      "area": "1㎡",
+      "date": "2026.11.27",
+      "premium": 13,
+      "url": "https://fin.land.naver.com/articles/2664553157",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2664504092",
+      "desc": "114제곱 배정 피 13.5억,이주비 전액 대출시 실투 12.85억",
+      "price": "20억",
+      "area": "132㎡",
+      "date": "2026.11.27",
+      "premium": 13.5,
+      "url": "https://fin.land.naver.com/articles/2664504092",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2664347492",
+      "desc": "북2.P15억.84타입 배정",
+      "price": "20억 3,000",
+      "area": "1㎡",
+      "date": "2026.11.26",
+      "premium": 15,
+      "url": "https://fin.land.naver.com/articles/2664347492",
+      "verifiedVia": "detail"
+    },
+    {
+      "id": "2665536364",
+      "price": "19억",
+      "area": "119㎡",
+      "date": "2026.12.03",
+      "desc": "84배정 피 14억, 초기투자 약 15.5억",
+      "premium": 14,
+      "url": "https://fin.land.naver.com/articles/2665536364",
+      "verifiedVia": "detail"
+    },
+    {
+      "id": "2663652188",
+      "price": "19억 5,000",
+      "area": "1㎡",
+      "date": "2026.11.23",
+      "desc": "북2 59타입배정,P15.9억 . 초투18억",
+      "premium": 15.9,
+      "url": "https://fin.land.naver.com/articles/2663652188",
+      "verifiedVia": "detail"
+    },
+    {
+      "id": "2663071945",
+      "price": "17억 8,000",
+      "area": "83㎡",
+      "date": "2026.11.20",
+      "desc": "급매, 북아현2구역, 84배정, 피14억, 초투13.6억",
+      "premium": 14,
+      "url": "https://fin.land.naver.com/articles/2663071945",
+      "verifiedVia": "detail"
+    },
+    {
+      "id": "2663456931",
+      "price": "16억 4,000",
+      "area": "16.72㎡",
+      "date": "2026.11.23",
+      "desc": "급매, 북아현2구역, 84배정, 피15억, 초투14.9억",
+      "premium": 15,
+      "url": "https://fin.land.naver.com/articles/2663456931",
+      "verifiedVia": "detail"
+    },
+    {
+      "id": "2664349001",
+      "price": "17억 1,000",
+      "area": "3411.5㎡ (연면적14185.78)",
+      "floor": "7/10층",
+      "date": "2026.11.27",
+      "desc": "북아현2구역 84배정 프리미엄 13억1000만 초투 12억7000만",
+      "premium": 13.1,
+      "url": "https://fin.land.naver.com/articles/2664349001",
+      "verifiedVia": "detail"
+    },
+    {
+      "id": "2664348720",
+      "price": "20억 4,800",
+      "area": "3411.5㎡ (연면적14185.78)",
+      "floor": "1/10층",
+      "date": "2026.11.27",
+      "desc": "북2구역 피 12억3000만 84,상가배정물건 초투11억5000만",
+      "premium": 12.3,
+      "url": "https://fin.land.naver.com/articles/2664348720",
+      "verifiedVia": "detail"
+    },
+    {
+      "id": "2669095502",
+      "desc": "급매, 북아현2구역 84배정, 피12.5억,초투12억",
+      "price": "17억 4,000",
+      "area": "32.84㎡",
+      "date": "2026.12.19",
+      "premium": 12.5,
+      "url": "https://fin.land.naver.com/articles/2669095502",
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2669097118",
+      "desc": "초급매, 북아현2구역 84배정, 피12.3억, 초투12.2억",
+      "price": "13억 7,000",
+      "area": "123.6㎡",
+      "date": "2026.12.19",
+      "premium": 12.3,
+      "url": "https://fin.land.naver.com/articles/2669097118",
+      "verifiedVia": "list"
+    }
+  ],
+  "excludedPossibleDuplicates": [
+    "2666964667",
+    "2666965542"
+  ],
+  "note": "오늘 네이버 목록 내 개별 매물 27건 및 기존 매물 상세 9건 재확인(7건 공개, 2건 노출종료). 중복 가능 2건과 프리미엄 미명시 및 묶음 제외. 신규 P 명시 2건 포함. 전체 45건 중 일부 조사.",
+  "checkedAt": "2026-12-20T08:29:02.219+09:00",
+  "expiredListings": [
+    "2667379164",
+    "2664562508"
+  ]
+}
