@@ -1,21 +1,45 @@
 {
   "date": "2026-12-20",
   "timezone": "Asia/Seoul",
-  "asOf": "2026-12-20T08:29:58.804+09:00",
+  "asOf": "2026-12-20T08:53:18.725+09:00",
   "items": {
     "news": {
-      "newCount": 2,
+      "newCount": 10,
       "complete": false,
-      "asOf": "2026-12-20T08:29:58.804+09:00",
+      "asOf": "2026-12-20T08:53:18.725+09:00",
       "files": [
         "index.html"
       ],
-      "dataCommit": "4d5784c9cd258c4980ed410ffa0b8e7cf9a34188",
+      "dataCommit": "f14e3bd3fcd3268c00852ac30ab60d17c506c4c3",
       "githubSaved": true,
-      "publicScreenVerified": true,
-      "reason": "네이버 뉴스·블로그·카페 검색을 수행했으나 일부 카페 게시물의 원문 확인 및 관련도순 전체 점검 미완료. 원문 확인된 신규 2건만 등록.",
-      "resumeAt": "네이버 공개 카페 원문 및 관련도순 보완 검색",
-      "deploymentVerified": true
+      "publicScreenVerified": false,
+      "reason": "네이버 뉴스·블로그·공개 카페의 키워드 검색을 최신순과 관련도순으로 보완. 확인된 뉴스 2건·블로그 6건 추가, 카페는 일부 후보의 직접 원문 접근 및 본문 렌더링 실패로 제외.",
+      "resumeAt": "네이버 공개 카페 본문 접근 가능 시 원문·게시일 확인 후 중복 제거 및 추가 등록",
+      "deploymentVerified": false,
+      "additionalCount": 8,
+      "followup": {
+        "newCount": 8,
+        "counts": {
+          "news": 2,
+          "blog": 6,
+          "cafe": 0
+        },
+        "originalsVerified": 8,
+        "blogLatestSearchTerms": 8,
+        "blogRelevanceSearchTerms": 4,
+        "cafeLatestAndRelevanceSearchTerms": 5,
+        "addedURLs": [
+          "https://blog.naver.com/ahyeonddu/224522889051",
+          "https://blog.naver.com/chisabbance/224522947262",
+          "https://blog.naver.com/macronest/224523112929",
+          "https://blog.naver.com/jipsuda/224523257280",
+          "https://blog.naver.com/diary3169/224520374742",
+          "https://blog.naver.com/105959gg/224518576064",
+          "https://view.asiae.co.kr/article/2026121613454451908",
+          "https://www.mk.co.kr/article/12234674"
+        ],
+        "previousEntriesPreserved": true
+      }
     },
     "blogs": {
       "newCount": 3,
@@ -133,10 +157,10 @@
     }
   },
   "githubSaved": true,
-  "deploymentVerified": true,
-  "publicScreenVerified": true,
+  "deploymentVerified": false,
+  "publicScreenVerified": false,
   "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/",
-  "dataCommit": "e64312fe4b57b0042b3f91281b9e1a5e14065f7d",
+  "dataCommit": "f14e3bd3fcd3268c00852ac30ab60d17c506c4c3",
   "verification": {
     "viewport": "390×844",
     "workflowStatus": "최종 데이터 커밋의 Actions 실행 정보는 조회되지 않음. 공개 GitHub Pages에서 최종 데이터·화면 및 브리핑/프리미엄 JSON 응답 200 확인.",
@@ -149,8 +173,14 @@
       "모바일 390px 가로 넘침 없음·홈 복귀·서비스워커 등록 및 매니페스트 존재",
       "핫이슈 기존 데이터 및 팝업 보존"
     ],
-    "limitations": "실제 모바일 기기 앱 설치와 공유 전송은 실행하지 않음. 업데이트 기록 파일의 공개 URL은 검증 시 배포 대기(404)였으나 GitHub 저장 확인."
+    "limitations": "실제 모바일 기기 앱 설치와 공유 전송은 실행하지 않음. 업데이트 기록 파일의 공개 URL은 검증 시 배포 대기(404)였으나 GitHub 저장 확인.",
+    "followup": {
+      "githubContentVerified": true,
+      "unchangedOtherData": true,
+      "workflowStatus": "[]",
+      "publicScreenVerified": false
+    }
   },
-  "resumeAt": "최근소식 공개 카페 원문·관련도 보완 검색 및 프리미엄 미확인 광고 재조사",
+  "resumeAt": "최근소식 카페 원문 확인 및 프리미엄 미확인 광고 재조사",
   "verifiedAt": "2026-12-20T08:30:58.162+09:00"
 }
