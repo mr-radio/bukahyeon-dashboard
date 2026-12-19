@@ -12,10 +12,10 @@
       ],
       "dataCommit": "f14e3bd3fcd3268c00852ac30ab60d17c506c4c3",
       "githubSaved": true,
-      "publicScreenVerified": false,
+      "publicScreenVerified": true,
       "reason": "네이버 뉴스·블로그·공개 카페의 키워드 검색을 최신순과 관련도순으로 보완. 확인된 뉴스 2건·블로그 6건 추가, 카페는 일부 후보의 직접 원문 접근 및 본문 렌더링 실패로 제외.",
       "resumeAt": "네이버 공개 카페 본문 접근 가능 시 원문·게시일 확인 후 중복 제거 및 추가 등록",
-      "deploymentVerified": false,
+      "deploymentVerified": true,
       "additionalCount": 8,
       "followup": {
         "newCount": 8,
@@ -39,7 +39,8 @@
           "https://www.mk.co.kr/article/12234674"
         ],
         "previousEntriesPreserved": true
-      }
+      },
+      "verifiedAt": "2026-12-20T08:54:21.621+09:00"
     },
     "blogs": {
       "newCount": 3,
@@ -157,8 +158,8 @@
     }
   },
   "githubSaved": true,
-  "deploymentVerified": false,
-  "publicScreenVerified": false,
+  "deploymentVerified": true,
+  "publicScreenVerified": true,
   "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/",
   "dataCommit": "f14e3bd3fcd3268c00852ac30ab60d17c506c4c3",
   "verification": {
@@ -177,10 +178,18 @@
     "followup": {
       "githubContentVerified": true,
       "unchangedOtherData": true,
-      "workflowStatus": "[]",
-      "publicScreenVerified": false
+      "workflowStatus": "Actions 실행 정보는 조회되지 않았으나 공개 페이지에 추가 자료 8건 전부 반영 확인",
+      "publicScreenVerified": true,
+      "viewport": "390×844",
+      "newsTotal": 172,
+      "newDataVisible": 8,
+      "originalLinksVerified": 8,
+      "allThreeTabsVisible": true,
+      "homeReturned": true,
+      "noHorizontalOverflow": true,
+      "verifiedAt": "2026-12-20T08:54:21.621+09:00"
     }
   },
   "resumeAt": "최근소식 카페 원문 확인 및 프리미엄 미확인 광고 재조사",
-  "verifiedAt": "2026-12-20T08:30:58.162+09:00"
+  "verifiedAt": "2026-12-20T08:54:21.621+09:00"
 }
