@@ -222,8 +222,9 @@ function homeTiles() {
 // Manually published hot issues only. Never promote news posts automatically.
 const approvedHotIssues=()=>HOT_ISSUES.filter(item=>item && item.title && /^\d{4}-\d{2}-\d{2}$/.test(item.date||''))
   .slice().sort((a,b)=>b.date.localeCompare(a.date));
-function hotIssueRows(q=''){
- const items=approvedHotIssues().filter(item=>!q||[item.title,item.summary||'',item.body||'',item.date].join(' ').toLowerCase().includes(q));
+function hotIssueRows(q='',selectedId=''){
+ const items=approvedHotIssues().filter(item=>(!selectedId||item.id===selectedId)&&(!q||[item.title,item.summary||'',item.body||'',item.date].join(' ').toLowerCase().includes(q)));
+ if(selectedId&&!items.length)return '<div class="news-empty">해당 핫이슈를 찾을 수 없습니다.</div>';
  if(!items.length)return '<div class="news-empty">'+esc(q?'검색 결과가 없습니다.':'아직 등록된 핫이슈가 없습니다.')+'</div>';
  return items.map(item=>{
    const full=typeof item.body==='string'?item.body.trim():'';
@@ -232,10 +233,34 @@ function hotIssueRows(q=''){
    const gallery=attachments.map(img=>'<figure class="hot-issue-attachment"><a href="'+esc(img.src)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc((img.alt||'첨부자료')+' 원본 이미지 보기')+'"><img src="'+esc(img.src)+'" alt="'+esc(img.alt||'첨부자료')+'" loading="lazy" decoding="async" width="1536" height="864"></a><figcaption>'+esc(img.alt||'첨부자료')+'</figcaption></figure>').join('');
    const image=typeof item.image==='string' && item.image.startsWith('https://')?'<figure class="hot-issue-attachment"><a href="'+esc(item.image)+'" target="_blank" rel="noopener noreferrer" aria-label="첨부 안내문 원본 이미지 보기"><img src="'+esc(item.image)+'" alt="'+esc(item.imageAlt||'첨부 안내문')+'" loading="lazy" decoding="async" width="1086" height="1536"></a><figcaption>첨부 안내문 · 이미지를 누르면 원본으로 열립니다.</figcaption></figure>':'';
    const url=typeof item.url==='string' && item.url.startsWith('https://') && item.url!==item.image?'<a class="hot-issue-original" href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">관련 원문 보기 ↗</a>':'';
-   return '<article class="news-card hot-issue-card"><div class="news-meta"><span class="news-tag">HOT ISSUE</span><time>'+esc(item.date.replaceAll('-','.'))+'</time></div><h3 class="news-headline">'+esc(item.title)+'</h3>'+
+   return '<article class="news-card hot-issue-card"><div class="news-meta"><span class="news-tag">HOT ISSUE</span><time>'+esc(item.date.replaceAll('-','.'))+'</time>'+hotIssueShareButton(item)+'</div><h3 class="news-headline">'+esc(item.title)+'</h3>'+
     (item.summary?'<p>'+esc(item.summary)+'</p>':'')+
-    (body||image||gallery||url?'<details class="hot-issue-details"><summary>첨부자료 자세히 보기</summary>'+body+image+gallery+url+'</details>':'')+'</article>';
+    (body||image||gallery||url?'<details class="hot-issue-details"'+(selectedId?' open':'')+'><summary>첨부자료 자세히 보기</summary>'+body+image+gallery+url+'</details>':'')+'</article>';
  }).join('');
+}
+function hotIssueShareButton(item){
+ return '<button type="button" class="hot-issue-share-button" data-hot-share="'+esc(item.id)+'" title="핫이슈 공유" aria-label="'+esc(item.title+' 공유')+'">'+chatShareIcon+'<span>공유</span></button>';
+}
+function hotIssueDetail(id){
+ return '<div class="hot-issue-route-actions"><a href="#hot">← 핫이슈 전체 목록</a></div><div class="news-cards">'+hotIssueRows('',id)+'</div>';
+}
+function shareHotIssue(id){
+ const post=approvedHotIssues().find(item=>item.id===id);if(!post)return;
+ const link=new URL('./',location.href);link.hash='hot/'+post.id;
+ const dialog=$('pwaDialog'),body=$('pwaBody'),status=$('pwaStatus');
+ $('pwaTitle').textContent='핫이슈 공유';
+ status.textContent='';
+ body.innerHTML='<p><strong>'+esc(post.title)+'</strong></p><input class="pwa-link" id="hotShareUrl" readonly aria-label="핫이슈 공유 주소" value="'+esc(link.href)+'"><div class="pwa-buttons"><button type="button" id="hotShareCopy">주소 복사</button>'+(navigator.share?'<button type="button" id="hotShareNative">카카오톡 등 공유</button>':'')+'</div>';
+ if(!dialog.open)dialog.showModal();
+ const field=$('hotShareUrl');
+ $('hotShareCopy').addEventListener('click',async()=>{
+   try{await navigator.clipboard.writeText(link.href);status.textContent='주소를 복사했습니다.';}
+   catch{field.focus();field.select();status.textContent='선택된 주소를 직접 복사해 주세요.';}
+ });
+ $('hotShareNative')?.addEventListener('click',async()=>{
+   try{await navigator.share({title:post.title,text:post.title,url:link.href});}
+   catch(error){if(error.name!=='AbortError')status.textContent='주소 복사로 공유해 주세요.';}
+ });
 }
 function hotIssueKstDate(){
  return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
@@ -399,8 +424,10 @@ function renderRoute() {
   const chatDay = /^chat\/(\d{4}-\d{2}-\d{2})$/.exec(page);
   const blogMatch=/^blog\/([a-z0-9_-]+)$/.exec(page);
   const selectedBlogger=blogMatch?DATA.bloggers.find(b=>b.id===blogMatch[1]):null;
-  const route = selectedBlogger ? [selectedBlogger.name,()=>bloggerDetail(selectedBlogger)] : chatDay ? ['아현뚜방 브리핑', () => chatDayDetail(chatDay[1])] : Object.hasOwn(routes, page) ? routes[page] : null;
-  document.title = selectedBlogger ? selectedBlogger.name+' | 북아현3구역 블로그' : chatDay ? '아현뚜방 브리핑 · '+chatDay[1]+' | 북아현3구역' : '북아현3구역 브리핑 | 재개발 시세·소식 대시보드';
+  const hotMatch=/^hot\/([a-z0-9_-]+)$/.exec(page);
+  const selectedHot=hotMatch?approvedHotIssues().find(item=>item.id===hotMatch[1]):null;
+  const route = selectedBlogger ? [selectedBlogger.name,()=>bloggerDetail(selectedBlogger)] : chatDay ? ['아현뚜방 브리핑', () => chatDayDetail(chatDay[1])] : hotMatch ? ['핫이슈',()=>hotIssueDetail(hotMatch[1])] : Object.hasOwn(routes, page) ? routes[page] : null;
+  document.title = selectedBlogger ? selectedBlogger.name+' | 북아현3구역 블로그' : chatDay ? '아현뚜방 브리핑 · '+chatDay[1]+' | 북아현3구역' : selectedHot ? selectedHot.title+' | 북아현3구역 핫이슈' : '북아현3구역 브리핑 | 재개발 시세·소식 대시보드';
   document.body.classList.toggle('view-home', !route);
   $('dashboard').hidden = Boolean(route);
   $('detail').hidden = !route;
@@ -434,6 +461,8 @@ function renderRoute() {
   window.scrollTo(0, 0);
 }
 document.addEventListener('click', event => {
+  const hotShare=event.target.closest('[data-hot-share]');
+  if(hotShare){shareHotIssue(hotShare.dataset.hotShare);return}
   const blogShare=event.target.closest('[data-blog-share]');
   if(blogShare){shareBlogger(blogShare.dataset.blogShare);return}
   const share = event.target.closest('[data-chat-share]');

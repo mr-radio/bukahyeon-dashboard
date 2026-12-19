@@ -146,6 +146,20 @@
         ],
         "workflowStatus": "GitHub Actions 실행 상세는 조회되지 않았으나 공개 페이지에 해당 변경의 앱 버전·게시물·12장 이미지가 반영됨"
       }
+    },
+    "hotIssueShare": {
+      "newCount": 0,
+      "complete": true,
+      "asOf": "2026-12-19T15:28:32+09:00",
+      "files": [
+        "index.html",
+        "assets/app.js",
+        "assets/styles.css",
+        "sw.js"
+      ],
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "resumeAt": "핫이슈 각 카드의 공유 버튼 및 전용 주소 확인"
     }
   },
   "githubSaved": true,
