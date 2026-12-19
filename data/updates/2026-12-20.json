@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-20",
+  "timezone": "Asia/Seoul",
+  "asOf": "2026-12-20T08:29:58.804+09:00",
+  "items": {
+    "news": {
+      "newCount": 2,
+      "complete": false,
+      "asOf": "2026-12-20T08:29:58.804+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "4d5784c9cd258c4980ed410ffa0b8e7cf9a34188",
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "reason": "네이버 뉴스·블로그·카페 검색을 수행했으나 일부 카페 게시물의 원문 확인 및 관련도순 전체 점검 미완료. 원문 확인된 신규 2건만 등록.",
+      "resumeAt": "네이버 공개 카페 원문 및 관련도순 보완 검색"
+    },
+    "blogs": {
+      "newCount": 3,
+      "complete": true,
+      "asOf": "2026-12-20T08:29:58.804+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "9220685f8bd5aefd9d618a58778bffa19ec55eff",
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "sourcesChecked": 6,
+      "counts": {
+        "ahyeonddu": 1,
+        "philipcommunications": 0,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 0,
+        "joyland7499": 2
+      }
+    },
+    "seoul": {
+      "newCount": 3,
+      "complete": true,
+      "asOf": "2026-12-20T08:29:58.804+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "d902e3aed078729ef9281f08d36654edf345d9c9",
+      "githubSaved": true,
+      "publicScreenVerified": false
+    },
+    "chat": {
+      "newCount": 1,
+      "complete": true,
+      "asOf": "2026-12-20T08:29:58.804+09:00",
+      "files": [
+        "index.html",
+        "data/chat/2026-12-19.json"
+      ],
+      "dataCommit": "54301663bff3adcc1031e81d9ce6eabcb292bb97",
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "date": "2026-12-19",
+      "coverageEnd": "2026-12-19T23:59:59+09:00",
+      "lastMessage": "23:55 KST",
+      "sourceExportAt": "2026-12-20T08:12:42+09:00",
+      "dataMatchVerified": true
+    },
+    "nearby": {
+      "newCount": 0,
+      "complete": true,
+      "asOf": "2026-12-20T08:29:58.804+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "729f9ea701bfd2d9e850cf5c859c2424d4791ade",
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "checkedComplexes": 3,
+      "source": "집감, 12월 20일까지의 공개 신고자료",
+      "result": "전용 84㎡대 기존 확인 거래 변경 없음"
+    },
+    "premium3": {
+      "newCount": 1,
+      "complete": true,
+      "asOf": "2026-12-20T08:29:58.804+09:00",
+      "files": [
+        "index.html",
+        "data/premium/2026-12-20-3.json"
+      ],
+      "dataCommit": "3f1bcfdf3c9d24526704064c25efd39c00d209cd",
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "scope": "partial",
+      "sampleCount": 29,
+      "min": 9.2,
+      "max": 12,
+      "average": 10.558620689655173,
+      "totalAdvertised": 47,
+      "individualListingsChecked": 35,
+      "reason": "전체 47개 중 35개 확인; 브라우저 목록 추가 로딩 실패. 확인 범위의 집계 완료.",
+      "resumeAt": "미확인 12개 광고의 개별 목록·상세 확인"
+    },
+    "premium2": {
+      "newCount": 1,
+      "complete": true,
+      "asOf": "2026-12-20T08:29:58.804+09:00",
+      "files": [
+        "index.html",
+        "data/premium/2026-12-20-2.json"
+      ],
+      "dataCommit": "e64312fe4b57b0042b3f91281b9e1a5e14065f7d",
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "scope": "partial",
+      "sampleCount": 26,
+      "min": 12,
+      "max": 17,
+      "average": 13.506923076923076,
+      "totalAdvertised": 45,
+      "individualListingsChecked": 34,
+      "expiredListings": [
+        "2667379164",
+        "2664562508"
+      ],
+      "reason": "전체 45개 중 공개 개별 34개 확인. 묶음·미확인 광고 제외. 확인 범위 집계 완료.",
+      "resumeAt": "미확인 11개 광고의 개별 목록·상세 확인"
+    }
+  },
+  "githubSaved": true,
+  "deploymentVerified": false,
+  "publicScreenVerified": false,
+  "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/",
+  "dataCommit": "e64312fe4b57b0042b3f91281b9e1a5e14065f7d",
+  "verification": {
+    "viewport": "390×844",
+    "workflowStatus": "최종 데이터 커밋의 Actions 실행 정보 미조회; 공개 화면 최종값 반영 대기"
+  },
+  "resumeAt": "최종 데이터 커밋 공개 반영 확인 및 각 화면 검증"
+}
