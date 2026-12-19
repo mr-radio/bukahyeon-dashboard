@@ -157,9 +157,21 @@
         "assets/styles.css",
         "sw.js"
       ],
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
-      "resumeAt": "핫이슈 각 카드의 공유 버튼 및 전용 주소 확인"
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "dataCommit": "b7b6f8c7686b1fb411dc6ebbdebc931b3f0a48b5",
+      "githubSaved": true,
+      "verifiedAt": "2026-12-19T15:30:20+09:00",
+      "verification": {
+        "viewport": "390×844",
+        "checked": [
+          "핫이슈 목록 2건의 개별 공유 버튼 및 공유 대화상자",
+          "공유 주소 복사 및 클립보드 내용 일치",
+          "두 전용 링크에서 해당 게시물만 열림, 첨부 상세 자동 펼침",
+          "공유 링크에서 팝업 미표시, 전체 목록 복귀, 가로 넘침 없음"
+        ],
+        "nativeShare": "지원 브라우저에서 시스템 공유 버튼 제공; 카카오톡 앱 실제 전송은 미검증"
+      }
     }
   },
   "githubSaved": true,
