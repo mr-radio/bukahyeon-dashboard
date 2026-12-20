@@ -12,8 +12,8 @@
       ],
       "dataCommit": "9eba76a3b95026d00d02ebaa2b58d6eb01d3b0ab",
       "githubSaved": true,
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "counts": {
         "news": 1,
         "blog": 5,
@@ -29,7 +29,8 @@
         "https://www.metroseoul.co.kr/article/20261220500008"
       ],
       "reason": "네이버 뉴스·블로그·공개카페 최신순 및 관련도순 검색. 카페 일부 후보 로그인 제한·원문 미노출로 제외.",
-      "resumeAt": "네이버 공개 카페 원문 확인 후 중복 제거·등록"
+      "resumeAt": "네이버 공개 카페 원문 확인 후 중복 제거·등록",
+      "verifiedAt": "2026-12-21T06:24:46.640+09:00"
     },
     "blogs": {
       "newCount": 1,
@@ -40,8 +41,8 @@
       ],
       "dataCommit": "33d6cb4d044c2b0a3edcd52887ecd66683b6b2f7",
       "githubSaved": true,
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "sourcesChecked": 6,
       "counts": {
         "ahyeonddu": 0,
@@ -50,7 +51,8 @@
         "miryeo2032": 0,
         "heros0694": 0,
         "joyland7499": 0
-      }
+      },
+      "verifiedAt": "2026-12-21T06:24:46.640+09:00"
     },
     "seoul": {
       "newCount": 4,
@@ -61,15 +63,16 @@
       ],
       "dataCommit": "abe8974f6c471ccfbe6ffea826ef1cec192a9555",
       "githubSaved": true,
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "originalsVerified": 4,
       "addedURLs": [
         "https://www.news1.kr/realestate/general/6392159",
         "https://www.etoday.co.kr/news/view/2661699",
         "https://biz.chosun.com/real_estate/real_estate_general/2026/12/21/ME4RLXCDZNEDBBWRU2NK5LCXR4/",
         "https://www.mt.co.kr/estate/2026/12/21/2026122014065770610"
-      ]
+      ],
+      "verifiedAt": "2026-12-21T06:24:46.640+09:00"
     },
     "chat": {
       "newCount": 1,
@@ -81,15 +84,16 @@
       ],
       "dataCommit": "a9c43da58f93cdc9da6ad4c90890059f968cc4fc",
       "githubSaved": true,
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "date": "2026-12-20",
       "coverageEnd": "2026-12-20T23:59:59+09:00",
       "lastMessage": "23:14 KST",
       "sourceExportAt": "2026-12-21T06:14:56+09:00",
       "sourceCharacters": 46301,
       "topics": 11,
-      "dataMatchVerified": true
+      "dataMatchVerified": true,
+      "verifiedAt": "2026-12-21T06:24:46.640+09:00"
     },
     "nearby": {
       "newCount": 0,
@@ -100,11 +104,12 @@
       ],
       "dataCommit": "a01dd10d146585dd2b21140a8a5d024a8b602b79",
       "githubSaved": true,
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "checkedComplexes": 3,
       "source": "집감, 12월 20일까지 공개 신고자료",
-      "result": "전용 84㎡대 기존 확인 거래 변경 없음"
+      "result": "전용 84㎡대 기존 확인 거래 변경 없음",
+      "verifiedAt": "2026-12-21T06:24:46.640+09:00"
     },
     "premium3": {
       "newCount": 1,
@@ -116,8 +121,8 @@
       ],
       "dataCommit": "9d1e443c840431f5d347feb4922cf2a877e82132",
       "githubSaved": true,
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "scope": "full",
       "sampleCount": 40,
       "min": 9.2,
@@ -125,7 +130,8 @@
       "average": 10.6625,
       "totalAdvertised": 46,
       "individualListingsChecked": 46,
-      "reason": "46개 전체 공개 목록 및 미명시 광고 상세 확인. 실물 주소 비공개로 중복 완전 검증 불가."
+      "reason": "46개 전체 공개 목록 및 미명시 광고 상세 확인. 실물 주소 비공개로 중복 완전 검증 불가.",
+      "verifiedAt": "2026-12-21T06:24:46.640+09:00"
     },
     "premium2": {
       "newCount": 1,
@@ -137,8 +143,8 @@
       ],
       "dataCommit": "7d9ae30df6fb2d728c48399faba0229949f94758",
       "githubSaved": true,
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "scope": "partial",
       "sampleCount": 32,
       "min": 12,
@@ -147,18 +153,33 @@
       "totalAdvertised": 44,
       "individualListingsChecked": 41,
       "reason": "44개 중 개별 41건 확인. 묶음 3건은 개별 링크 미노출 및 Playwright 404로 제외. 확인 범위의 집계 완료.",
-      "resumeAt": "묶음 3건 개별 광고 공개 시 재확인"
+      "resumeAt": "묶음 3건 개별 광고 공개 시 재확인",
+      "verifiedAt": "2026-12-21T06:24:46.640+09:00"
     }
   },
   "githubSaved": true,
   "githubContentVerified": true,
-  "publicScreenVerified": false,
-  "deploymentVerified": false,
+  "publicScreenVerified": true,
+  "deploymentVerified": true,
   "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/",
   "dataCommit": "7d9ae30df6fb2d728c48399faba0229949f94758",
   "verification": {
-    "status": "pending",
+    "status": "verified",
+    "viewport": "390×844",
     "chatAndPremiumDataMatch": true,
-    "previousNewsAndSeoulEntriesPreserved": true
-  }
+    "previousNewsAndSeoulEntriesPreserved": true,
+    "checked": [
+      "홈 카드 4개, 두 구역 12월 21일 평균과 전주 대비, 14일 추이",
+      "최근소식 6건 신규·원문 링크 및 3개 탭",
+      "서울 정비사업 신규 4건",
+      "신진수의 시선 전용 최신 5개 목록과 새 글 펼침·콜라주 이미지 4장 모두 로딩",
+      "+16 이미지 수 표시",
+      "아현뚜방 12월 20일 직접 페이지 및 JSON 동일 확인",
+      "시세 상세 30일 추이, 표본 40·32건, 주변 실거래",
+      "모바일 가로 넘침 없음, 홈 복귀, 핫이슈 팝업 기존 내용 보존, 매니페스트 및 등록된 서비스워커",
+      "공개 브리핑·두 구역 프리미엄·업데이트 JSON HTTP 200"
+    ],
+    "limitations": "2구역 묶음 3건 미확인, 공개 카페 원문 접근 제한. 실제 기기 PWA 설치·공유 전송은 수행하지 않음. 공개 페이지에서 최종 데이터·화면 확인; Actions 실행 상태는 별도 조회하지 않음."
+  },
+  "verifiedAt": "2026-12-21T06:24:46.640+09:00"
 }
