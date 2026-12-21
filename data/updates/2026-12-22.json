@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-22",
+  "timezone": "Asia/Seoul",
+  "asOf": "2026-12-22T06:28:16.036+09:00",
+  "items": {
+    "news": {
+      "newCount": 6,
+      "complete": false,
+      "asOf": "2026-12-22T06:28:16.036+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "56ffcfafb67aa48e5978370665703b6b8c76904d",
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "counts": {
+        "news": 3,
+        "blog": 3,
+        "cafe": 0
+      },
+      "originalsVerified": 6,
+      "addedURLs": [
+        "https://www.news1.kr/realestate/general/6394274",
+        "https://www.gukjenews.com/news/articleView.html?idxno=3789015",
+        "https://www.financialpost.co.kr/news/articleView.html?idxno=307954",
+        "https://blog.naver.com/onioniworks/224525069060",
+        "https://blog.naver.com/durldywjrldydkanrjte/224525263722",
+        "https://blog.naver.com/ahyeonddu/224525714396"
+      ],
+      "reason": "네이버 키워드 최신·관련도순 뉴스·블로그·카페 확인. 공개카페 원문 네비게이션만 노출, 모바일 Playwright 오류 및 본문 미노출로 후보 제외.",
+      "resumeAt": "공개 카페 원문 확인 후 중복 제거 및 등록"
+    },
+    "blogs": {
+      "newCount": 5,
+      "complete": true,
+      "asOf": "2026-12-22T06:28:16.036+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "56ffcfafb67aa48e5978370665703b6b8c76904d",
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "sourcesChecked": 6,
+      "counts": {
+        "ahyeonddu": 1,
+        "philipcommunications": 0,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 1,
+        "joyland7499": 3
+      }
+    },
+    "seoul": {
+      "newCount": 9,
+      "complete": true,
+      "asOf": "2026-12-22T06:28:16.036+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "61deba6af61910587c27d2bbe5e3ff53c060ca15",
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "originalsVerified": 9,
+      "addedURLs": [
+        "https://biz.chosun.com/real_estate/real_estate_general/2026/12/22/EJSYA4KSXFG7HGCQYRAUUNHUXI/",
+        "https://www.edaily.co.kr/News/Read?newsId=01659686645681144&mediaCodeNo=257",
+        "https://www.newsis.com/view/NISX20261221_0003917922",
+        "http://www.newstown.co.kr/news/articleView.html?idxno=726373",
+        "https://www.hankyung.com/article/202612213596i",
+        "https://www.ajunews.com/view/20261221165512041",
+        "https://www.yna.co.kr/view/AKR20261220013000004?input=1195m",
+        "https://realty.chosun.com/site/data/html_dir/2026/12/21/2026122102505.html",
+        "https://www.newsis.com/view/NISX20261221_0003917856"
+      ]
+    },
+    "chat": {
+      "newCount": 1,
+      "complete": true,
+      "asOf": "2026-12-22T06:28:16.036+09:00",
+      "files": [
+        "index.html",
+        "data/chat/2026-12-21.json"
+      ],
+      "dataCommit": "b18b608da018d950c9e119898a6486c5ddfd56ff",
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "date": "2026-12-21",
+      "coverageEnd": "2026-12-21T23:59:59+09:00",
+      "lastMessage": "23:50 KST",
+      "sourceExportAt": "2026-12-22T06:10:20+09:00",
+      "sourceCharacters": 23143,
+      "topics": 11,
+      "dataMatchVerified": true
+    },
+    "nearby": {
+      "newCount": 0,
+      "complete": true,
+      "asOf": "2026-12-22T06:28:16.036+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "ce2e9bc9d6be0abe4f84511783dbbc0ed57bda7a",
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "checkedComplexes": 3,
+      "source": "집감, 12월 21일까지 공개 신고자료",
+      "result": "전용 84㎡대 기존 확인 거래 변경 없음"
+    },
+    "premium3": {
+      "newCount": 1,
+      "complete": true,
+      "asOf": "2026-12-22T06:28:16.036+09:00",
+      "files": [
+        "index.html",
+        "data/premium/2026-12-22-3.json"
+      ],
+      "dataCommit": "4f58af729b91bfde316104c74868e7e16224e786",
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "scope": "full",
+      "sampleCount": 39,
+      "min": 9.2,
+      "max": 12,
+      "average": 10.62051282051282,
+      "totalAdvertised": 45,
+      "individualListingsChecked": 45,
+      "reason": "45개 공개 목록 전체 확인, 목록에 수치 없는 개별 상세 9건 추가 확인. 매물 ID·면적·층·매매가 대조. 실물 주소 비공개로 모든 중복을 완전히 검증할 수는 없음."
+    },
+    "premium2": {
+      "newCount": 1,
+      "complete": true,
+      "asOf": "2026-12-22T06:28:16.036+09:00",
+      "files": [
+        "index.html",
+        "data/premium/2026-12-22-2.json"
+      ],
+      "dataCommit": "e9db8c1cc4b599b0c5b578c27a54f3f8abbf9ade",
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "scope": "partial",
+      "sampleCount": 31,
+      "min": 12,
+      "max": 17,
+      "average": 13.350645161290323,
+      "totalAdvertised": 40,
+      "individualListingsChecked": 37,
+      "reason": "모바일 초기 30행에서 데스크톱 40행으로 추가 확인, 개별 매물 37건 확인. 묶음 3행 개별 링크 미노출; Firecrawl 상호작용 시간초과 및 Playwright 404로 미확인. 중복 가능·미명시 제외. 광고 호가 기준, 실물 주소 비공개로 완전한 중복 검증 불가.",
+      "resumeAt": "묶음 3행 개별 매물 원문 공개 시 재조사"
+    }
+  },
+  "githubSaved": true,
+  "githubContentVerified": true,
+  "publicScreenVerified": false,
+  "deploymentVerified": false,
+  "deploymentURL": "https://mr-radio.github.io/bukahyeon-dashboard/",
+  "dataCommit": "e9db8c1cc4b599b0c5b578c27a54f3f8abbf9ade",
+  "verification": {
+    "status": "pending",
+    "chatAndPremiumDataMatch": true,
+    "previousNewsAndSeoulEntriesPreserved": true,
+    "previousBlogPostsPreserved": true,
+    "limitations": "2구역 묶음 3행 미확인, 공개카페 원문 접근 제한. 공개 화면·배포 검증 대기."
+  }
+}
