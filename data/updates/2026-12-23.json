@@ -5,8 +5,8 @@
   "items": {
     "news": {
       "asOf": "2026-12-23T06:21:18.615+09:00",
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "newCount": 6,
       "complete": false,
       "counts": {
@@ -32,8 +32,8 @@
     },
     "blogs": {
       "asOf": "2026-12-23T06:21:18.615+09:00",
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "newCount": 6,
       "complete": true,
       "counts": {
@@ -49,8 +49,8 @@
     },
     "seoul": {
       "asOf": "2026-12-23T06:21:18.615+09:00",
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "newCount": 7,
       "complete": true,
       "githubSaved": true,
@@ -70,8 +70,8 @@
     },
     "chat": {
       "asOf": "2026-12-23T06:21:18.615+09:00",
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "newCount": 1,
       "complete": true,
       "date": "2026-12-22",
@@ -86,8 +86,8 @@
     },
     "nearby": {
       "asOf": "2026-12-23T06:21:18.615+09:00",
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "newCount": 0,
       "complete": true,
       "githubSaved": true,
@@ -134,8 +134,8 @@
     },
     "premium3": {
       "asOf": "2026-12-23T06:20:05.286+09:00",
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "newCount": 1,
       "complete": true,
       "dataCommit": "414d412d8338dc48c64ac64f29441544c90a992c",
@@ -156,8 +156,8 @@
     },
     "premium2": {
       "asOf": "2026-12-23T06:21:05.248+09:00",
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "newCount": 1,
       "complete": false,
       "dataCommit": "7884dc2d4a374bfd887a6e67de3f7e0292b5cc0b",
@@ -177,5 +177,7 @@
       "resumeAt": "묶음 매물 개별 확인"
     }
   },
-  "deploymentVerified": false
+  "deploymentVerified": true,
+  "verifiedAt": "2026-12-23T06:22:27.052+09:00",
+  "verification": "GitHub Pages 390×844 홈 4카드, 최근소식 190·서울 135, 블로그·브리핑·시세 및 그래프, 공개 JSON 대조"
 }
