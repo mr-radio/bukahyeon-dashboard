@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-23",
+  "timezone": "Asia/Seoul",
+  "asOf": "2026-12-23T06:21:18.615+09:00",
+  "items": {
+    "news": {
+      "asOf": "2026-12-23T06:21:18.615+09:00",
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "newCount": 6,
+      "complete": false,
+      "counts": {
+        "news": 2,
+        "blog": 4,
+        "cafe": 0
+      },
+      "githubSaved": true,
+      "dataCommit": "b680b7521d0185b27f5f4aa1483d17d11564ad44",
+      "files": [
+        "index.html"
+      ],
+      "addedURLs": [
+        "https://m.blog.naver.com/yoonyoung17/224527278306",
+        "https://m.blog.naver.com/yoonyoung17/224527254565",
+        "https://www.mt.co.kr/policy/2026/12/23/2026122114192814388",
+        "https://www.sentv.co.kr/article/view/sentv202612220072",
+        "https://m.blog.naver.com/domirae0219/224527004987",
+        "https://m.blog.naver.com/rinbit/224526981923"
+      ],
+      "reason": "네이버 카페 원문은 메뉴만 노출, 모바일 오류",
+      "resumeAt": "카페 원문 재확인"
+    },
+    "blogs": {
+      "asOf": "2026-12-23T06:21:18.615+09:00",
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "newCount": 6,
+      "complete": true,
+      "counts": {
+        "joyland7499": 4,
+        "yoonyoung17": 2
+      },
+      "githubSaved": true,
+      "dataCommit": "2a833f165a0bb10e4e466fc2646e65e40fb74bf4",
+      "files": [
+        "index.html"
+      ],
+      "reason": "6개 블로그 직접 확인, 신규 원문 6건 확인(1건 모바일 원문 대체)."
+    },
+    "seoul": {
+      "asOf": "2026-12-23T06:21:18.615+09:00",
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "newCount": 7,
+      "complete": true,
+      "githubSaved": true,
+      "dataCommit": "b9503ab17cd385520f49c57e7a94d06191ec43d1",
+      "files": [
+        "index.html"
+      ],
+      "addedURLs": [
+        "https://www.news1.kr/realestate/general/6395512",
+        "https://www.etoday.co.kr/news/view/2663990",
+        "https://www.newspim.com/news/view/20261222001006",
+        "https://www.newspim.com/news/view/20261222000723",
+        "https://realty.chosun.com/site/data/html_dir/2026/12/22/2026122202619.html",
+        "https://biz.chosun.com/real_estate/real_estate_general/2026/12/23/5VQJIWMZ65EUNFAF3FEP7J7KCQ/",
+        "https://www.yna.co.kr/view/AKR20261222014500004?input=1195m"
+      ]
+    },
+    "chat": {
+      "asOf": "2026-12-23T06:21:18.615+09:00",
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "newCount": 1,
+      "complete": true,
+      "date": "2026-12-22",
+      "githubSaved": true,
+      "dataCommit": "f18295ca392d859362c51aaaaf9d034ad46a3e6a",
+      "files": [
+        "data/chat/2026-12-22.json",
+        "index.html"
+      ],
+      "sourceEnd": "2026-12-22 21:29 KST",
+      "sourceSavedAt": "2026-12-23 06:07 KST"
+    },
+    "nearby": {
+      "asOf": "2026-12-23T06:21:18.615+09:00",
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "newCount": 0,
+      "complete": true,
+      "githubSaved": true,
+      "dataCommit": "21e0b59d168cb56c985984cc5390a0d3f841796b",
+      "files": [
+        "index.html"
+      ],
+      "sourceDate": "2026-12-22",
+      "trades": [
+        {
+          "name": "경희궁자이 2단지",
+          "price": 27.5,
+          "size": "84.61㎡",
+          "date": "2026-11-02",
+          "floor": "21층",
+          "url": "https://www.jipgam.kr/seoul/apt/11110-2445",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-23",
+          "collectionNote": "12월 23일 확인(자료 기준 12월 22일 공개 신고자료). 전용 84㎡대 최신 확인 거래 변경 없음."
+        },
+        {
+          "name": "마포래미안푸르지오 2단지",
+          "price": 26.65,
+          "size": "84.60㎡",
+          "date": "2026-09-29",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/11440-5406",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-23",
+          "collectionNote": "12월 23일 확인(자료 기준 12월 22일 공개 신고자료). 전용 84㎡대 최신 확인 거래 변경 없음."
+        },
+        {
+          "name": "마포자이힐스테이트 라첼스",
+          "price": 31.5,
+          "size": "84.99㎡",
+          "date": "2026-12-04",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html",
+          "tradeType": "입주권",
+          "checkedAt": "2026-12-23",
+          "collectionNote": "12월 23일 확인(자료 기준 12월 22일 공개 신고자료). 전용 84㎡대 최신 확인 거래 변경 없음."
+        }
+      ]
+    },
+    "premium3": {
+      "asOf": "2026-12-23T06:20:05.286+09:00",
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "newCount": 1,
+      "complete": true,
+      "dataCommit": "414d412d8338dc48c64ac64f29441544c90a992c",
+      "files": [
+        "data/premium/2026-12-23-3.json",
+        "index.html"
+      ],
+      "githubSaved": true,
+      "average": 10.6,
+      "min": 9.2,
+      "max": 12,
+      "sampleCount": 40,
+      "totalAdvertised": 46,
+      "scope": "full",
+      "weekChange": 0.010714285714282568,
+      "reason": "네이버 공개 목록 46건 및 설명에 금액이 없는 9건의 상세 확인. 명시 금액 40건 집계. 미명시 6건 제외(중복 가능 1건 포함).",
+      "resumeAt": null
+    },
+    "premium2": {
+      "asOf": "2026-12-23T06:21:05.248+09:00",
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "newCount": 1,
+      "complete": false,
+      "dataCommit": "7884dc2d4a374bfd887a6e67de3f7e0292b5cc0b",
+      "files": [
+        "data/premium/2026-12-23-2.json",
+        "index.html"
+      ],
+      "githubSaved": true,
+      "average": 13.298928571428572,
+      "min": 12,
+      "max": 17,
+      "sampleCount": 28,
+      "totalAdvertised": 35,
+      "scope": "partial",
+      "weekChange": -0.24645604395604437,
+      "reason": "(부분 조사) 네이버 표시 35건 중 개별 33건 확인. 금액 미명시 4건 및 중복 가능 1건 제외, 28건 집계. 묶음 2건은 개별 상세 페이지 오류로 제외.",
+      "resumeAt": "묶음 매물 개별 확인"
+    }
+  },
+  "deploymentVerified": false
+}
