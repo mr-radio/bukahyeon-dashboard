@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Seoul",
+  "asOf": "2026-12-24T06:21:00.836+09:00",
+  "items": {
+    "news": {
+      "newCount": 6,
+      "counts": {
+        "news": 1,
+        "blog": 5,
+        "cafe": 0
+      },
+      "complete": false,
+      "asOf": "2026-12-24T06:13:10.660+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "a1da5a415a7018c4da14f33a9a489275398d0b91",
+      "githubSaved": true,
+      "addedURLs": [
+        "https://m.blog.naver.com/kinhazk2/224528382172",
+        "https://m.blog.naver.com/dosijeongbinews/224528381252",
+        "https://m.blog.naver.com/todayburi/224528107660",
+        "https://m.blog.naver.com/aptlens/224528535258",
+        "https://www.m-i.kr/news/articleView.html?idxno=2034736",
+        "https://m.blog.naver.com/joyland7499/224527446175"
+      ],
+      "reason": "네이버 카페 원문 Firecrawl 메뉴만 노출, Playwright 모바일 본문 공백. 원문 미확인 글 제외.",
+      "resumeAt": "카페 원문 재확인",
+      "publicScreenVerified": false,
+      "deploymentVerified": false
+    },
+    "blogs": {
+      "newCount": 1,
+      "counts": {
+        "ahyeonddu": 0,
+        "philipcommunications": 0,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 0,
+        "joyland7499": 1
+      },
+      "complete": true,
+      "asOf": "2026-12-24T06:13:51.499+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "a1da5a415a7018c4da14f33a9a489275398d0b91",
+      "githubSaved": true,
+      "reason": "6개 지정 블로그 목록 직접 확인, 신규 1건 원문 및 본문 이미지 확인",
+      "publicScreenVerified": false,
+      "deploymentVerified": false
+    },
+    "seoul": {
+      "newCount": 10,
+      "complete": true,
+      "asOf": "2026-12-24T06:15:31.751+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "317b83abad482481a57ed3e5f0ae6bfd6ecb58c9",
+      "githubSaved": true,
+      "addedURLs": [
+        "https://www.newspim.com/news/view/20261223001145",
+        "https://go.seoul.co.kr/news/newsView.php?id=20261224021002",
+        "https://www.news1.kr/realestate/general/6395887",
+        "https://www.news1.kr/realestate/general/6395930",
+        "https://biz.heraldcorp.com/article/10979078",
+        "https://www.sedaily.com/article/20130423",
+        "https://www.mt.co.kr/estate/2026/12/23/2026122309415911837",
+        "https://www.ajunews.com/view/20261223153223896",
+        "https://www.kpinews.kr/newsView/1065596318803144",
+        "https://www.arunews.com/news/articleView.html?idxno=71192"
+      ],
+      "publicScreenVerified": false,
+      "deploymentVerified": false
+    },
+    "chat": {
+      "newCount": 1,
+      "complete": true,
+      "date": "2026-12-23",
+      "sourceEnd": "2026-12-23 22:20 KST",
+      "sourceSavedAt": "2026-12-24 06:07 KST",
+      "asOf": "2026-12-24T06:17:23.478+09:00",
+      "files": [
+        "data/chat/2026-12-23.json",
+        "index.html"
+      ],
+      "dataCommit": "fee57bdcea4fcfb4de5c19776dd8cf7a5bc345af",
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "deploymentVerified": false
+    },
+    "nearby": {
+      "newCount": 0,
+      "complete": true,
+      "asOf": "2026-12-24T06:17:44.845+09:00",
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": "a1cfa7fb8b98fe5c7160a5370d3be27e392a2e49",
+      "githubSaved": true,
+      "sourceDate": "2026-12-24",
+      "trades": [
+        {
+          "name": "경희궁자이 2단지",
+          "price": 27.5,
+          "size": "84.61㎡",
+          "date": "2026-11-02",
+          "floor": "21층",
+          "url": "https://www.jipgam.kr/seoul/apt/11110-2445",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-24",
+          "collectionNote": "12월 24일 확인(자료 기준 12월 24일 공개 신고자료). 전용 84㎡대 최신 확인 거래 변경 없음."
+        },
+        {
+          "name": "마포래미안푸르지오 2단지",
+          "price": 26.65,
+          "size": "84.60㎡",
+          "date": "2026-09-29",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/11440-5406",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-24",
+          "collectionNote": "12월 24일 확인(자료 기준 12월 24일 공개 신고자료). 전용 84㎡대 최신 확인 거래 변경 없음."
+        },
+        {
+          "name": "마포자이힐스테이트 라첼스",
+          "price": 31.5,
+          "size": "84.99㎡",
+          "date": "2026-12-04",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html",
+          "tradeType": "입주권",
+          "checkedAt": "2026-12-24",
+          "collectionNote": "12월 24일 확인(자료 기준 12월 24일 공개 신고자료). 전용 84㎡대 최신 확인 거래 변경 없음."
+        }
+      ],
+      "publicScreenVerified": false,
+      "deploymentVerified": false
+    },
+    "premium3": {
+      "newCount": 1,
+      "complete": true,
+      "asOf": "2026-12-24T06:18:55.273+09:00",
+      "files": [
+        "data/premium/2026-12-24-3.json",
+        "index.html"
+      ],
+      "dataCommit": "181248b016a95ea270ee720b733b27406cc18522",
+      "githubSaved": true,
+      "average": 10.6,
+      "min": 9.2,
+      "max": 12,
+      "sampleCount": 40,
+      "totalAdvertised": 46,
+      "scope": "full",
+      "weekChange": 0.01379310344827367,
+      "reason": "네이버 공개 매물 46건 목록과 금액 미표시 9건의 상세를 당일 재확인. 명시 프리미엄 40건 집계, 미명시 6건 제외(중복 가능 1건 포함).",
+      "resumeAt": null,
+      "publicScreenVerified": false,
+      "deploymentVerified": false
+    },
+    "premium2": {
+      "newCount": 1,
+      "complete": false,
+      "asOf": "2026-12-24T06:20:44.837+09:00",
+      "files": [
+        "data/premium/2026-12-24-2.json",
+        "index.html"
+      ],
+      "dataCommit": "4e72707f8a131a70071e97be424396b21b3256ca",
+      "githubSaved": true,
+      "average": 13.184642857142858,
+      "min": 12,
+      "max": 17,
+      "sampleCount": 28,
+      "totalAdvertised": 35,
+      "scope": "partial",
+      "weekChange": -0.4225571428571424,
+      "reason": "(부분 조사) 네이버 공개 목록 35건 중 개별 33건 재확인. 명시 금액 28건 집계. 미명시 4건과 중복 가능 1건 제외. 묶음 2건은 모바일·데스크톱 목록에 개별 ID 미노출 및 Playwright 페이지 오류로 제외.",
+      "resumeAt": "묶음 매물 개별 확인",
+      "publicScreenVerified": false,
+      "deploymentVerified": false
+    }
+  },
+  "deploymentVerified": false,
+  "verification": "GitHub 재조회 및 데이터 대조 완료. 공개 페이지 확인 대기."
+}
