@@ -27,8 +27,8 @@
       ],
       "reason": "네이버 카페 원문 Firecrawl 메뉴만 노출, Playwright 모바일 본문 공백. 원문 미확인 글 제외.",
       "resumeAt": "카페 원문 재확인",
-      "publicScreenVerified": false,
-      "deploymentVerified": false
+      "publicScreenVerified": true,
+      "deploymentVerified": true
     },
     "blogs": {
       "newCount": 1,
@@ -48,8 +48,8 @@
       "dataCommit": "a1da5a415a7018c4da14f33a9a489275398d0b91",
       "githubSaved": true,
       "reason": "6개 지정 블로그 목록 직접 확인, 신규 1건 원문 및 본문 이미지 확인",
-      "publicScreenVerified": false,
-      "deploymentVerified": false
+      "publicScreenVerified": true,
+      "deploymentVerified": true
     },
     "seoul": {
       "newCount": 10,
@@ -72,8 +72,8 @@
         "https://www.kpinews.kr/newsView/1065596318803144",
         "https://www.arunews.com/news/articleView.html?idxno=71192"
       ],
-      "publicScreenVerified": false,
-      "deploymentVerified": false
+      "publicScreenVerified": true,
+      "deploymentVerified": true
     },
     "chat": {
       "newCount": 1,
@@ -88,8 +88,8 @@
       ],
       "dataCommit": "fee57bdcea4fcfb4de5c19776dd8cf7a5bc345af",
       "githubSaved": true,
-      "publicScreenVerified": false,
-      "deploymentVerified": false
+      "publicScreenVerified": true,
+      "deploymentVerified": true
     },
     "nearby": {
       "newCount": 0,
@@ -136,8 +136,8 @@
           "collectionNote": "12월 24일 확인(자료 기준 12월 24일 공개 신고자료). 전용 84㎡대 최신 확인 거래 변경 없음."
         }
       ],
-      "publicScreenVerified": false,
-      "deploymentVerified": false
+      "publicScreenVerified": true,
+      "deploymentVerified": true
     },
     "premium3": {
       "newCount": 1,
@@ -158,8 +158,8 @@
       "weekChange": 0.01379310344827367,
       "reason": "네이버 공개 매물 46건 목록과 금액 미표시 9건의 상세를 당일 재확인. 명시 프리미엄 40건 집계, 미명시 6건 제외(중복 가능 1건 포함).",
       "resumeAt": null,
-      "publicScreenVerified": false,
-      "deploymentVerified": false
+      "publicScreenVerified": true,
+      "deploymentVerified": true
     },
     "premium2": {
       "newCount": 1,
@@ -180,10 +180,11 @@
       "weekChange": -0.4225571428571424,
       "reason": "(부분 조사) 네이버 공개 목록 35건 중 개별 33건 재확인. 명시 금액 28건 집계. 미명시 4건과 중복 가능 1건 제외. 묶음 2건은 모바일·데스크톱 목록에 개별 ID 미노출 및 Playwright 페이지 오류로 제외.",
       "resumeAt": "묶음 매물 개별 확인",
-      "publicScreenVerified": false,
-      "deploymentVerified": false
+      "publicScreenVerified": true,
+      "deploymentVerified": true
     }
   },
-  "deploymentVerified": false,
-  "verification": "GitHub 재조회 및 데이터 대조 완료. 공개 페이지 확인 대기."
+  "deploymentVerified": true,
+  "verification": "GitHub main에서 index.html 및 chat·premium JSON 재조회 일치 확인. GitHub Pages 공개 390×844 홈 4카드(가로 넘침 없음), 최근소식 196건, 서울 정비사업 145건, 블로그 신규 원문 이미지 정상 로딩 및 요약 펼침, 12/23 브리핑 직접 주소, 시세 평균·7일 대비·14/30일 그래프, 주변 실거래 12/24 확인일, PWA 서비스워커, 공개 JSON 응답 200 및 데이터 일치 확인.",
+  "verifiedAt": "2026-12-24T06:22:57.163+09:00"
 }
