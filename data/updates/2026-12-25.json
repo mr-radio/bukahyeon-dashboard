@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Seoul",
+  "asOf": "2026-12-24T22:45:49.786Z",
+  "items": {
+    "news": {
+      "asOf": "2026-12-24T22:45:49.786Z",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "newCount": 4,
+      "counts": {
+        "news": 0,
+        "blog": 3,
+        "cafe": 1
+      },
+      "complete": false,
+      "dataCommit": "13ec36daf36adc40417088dbf708c40b2e1e288d",
+      "addedURLs": [
+        "https://m.blog.naver.com/minpaa854/224522771912",
+        "https://m.blog.naver.com/vujadaddy/224529642956",
+        "https://m.blog.naver.com/joyland7499/224529399699",
+        "https://m.cafe.naver.com/bukahyun1/37329"
+      ],
+      "reason": "네이버 뉴스·블로그 최신 검색 및 공개 카페 원문 확인. 일부 카페 글은 로그인 필요하여 제외, 검색어 관련도순 변형 전체 조사 미완료.",
+      "resumeAt": "미확인 공개 카페 및 관련도순 변형 검색"
+    },
+    "blogs": {
+      "asOf": "2026-12-24T22:45:49.786Z",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "newCount": 2,
+      "complete": true,
+      "counts": {
+        "ahyeonddu": 0,
+        "philipcommunications": 0,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 0,
+        "joyland7499": 2
+      },
+      "dataCommit": "e042b35c9b30690b2b03f400f199443b6d31ed19",
+      "reason": "지정 6개 직접 확인, 2개 신규 본문 확인. Q&A 본문 이미지 2개, 추천 매물은 이미지 성격 불확실해 미사용."
+    },
+    "seoul": {
+      "asOf": "2026-12-24T22:45:49.786Z",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "newCount": 6,
+      "complete": true,
+      "dataCommit": "f227994838bd06676702df104a81d3e3877859de",
+      "addedURLs": [
+        "https://n.news.naver.com/mnews/article/056/0012320219?sid=102",
+        "https://n.news.naver.com/mnews/article/081/0003712240?sid=102",
+        "https://news.mtn.co.kr/article/2026122414412455424",
+        "https://realty.chosun.com/site/data/html_dir/2026/12/24/2026122401659.html",
+        "https://n.news.naver.com/mnews/article/081/0003712171?sid=102",
+        "https://www.dailyt.co.kr/article/view/dlt202612240025"
+      ],
+      "reason": "네이버 뉴스 검색 결과 원문 확인 및 기존 사건 중복 제외"
+    },
+    "chat": {
+      "asOf": "2026-12-24T22:45:49.786Z",
+      "files": [
+        "data/chat/2026-12-24.json",
+        "index.html"
+      ],
+      "githubSaved": true,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "newCount": 1,
+      "complete": true,
+      "date": "2026-12-24",
+      "sourceEnd": "2026-12-25 00:17 KST (24일 23:53까지 반영)",
+      "sourceSavedAt": "2026-12-25 00:20 KST",
+      "dataCommit": "9a4235c6eef6f018d6a84b044c6a1b4990ca2c80"
+    },
+    "nearby": {
+      "asOf": "2026-12-24T22:45:49.786Z",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "newCount": 0,
+      "complete": true,
+      "sourceDate": "2026-12-24",
+      "trades": [
+        {
+          "name": "경희궁자이 2단지",
+          "price": 27.5,
+          "size": "84.61㎡",
+          "date": "2026-11-02",
+          "floor": "21층",
+          "url": "https://www.jipgam.kr/seoul/apt/11110-2445",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-25",
+          "collectionNote": "12월 25일 확인(자료 기준 12월 24일까지 공개 신고자료). 전용 84㎡대 최신 확인 거래 변경 없음."
+        },
+        {
+          "name": "마포래미안푸르지오 2단지",
+          "price": 26.65,
+          "size": "84.60㎡",
+          "date": "2026-09-29",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/11440-5406",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-25",
+          "collectionNote": "12월 25일 확인(자료 기준 12월 24일까지 공개 신고자료). 전용 84㎡대 최신 확인 거래 변경 없음."
+        },
+        {
+          "name": "마포자이힐스테이트 라첼스",
+          "price": 31.5,
+          "size": "84.99㎡",
+          "date": "2026-12-04",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html",
+          "tradeType": "입주권",
+          "checkedAt": "2026-12-25",
+          "collectionNote": "12월 25일 확인(자료 기준 12월 24일까지 공개 신고자료). 전용 84㎡대 최신 확인 거래 변경 없음."
+        }
+      ],
+      "dataCommit": "e2526acd23f48b1f9b4c0c06d57607b70f15ff19"
+    },
+    "premium3": {
+      "asOf": "2026-12-24T22:45:49.786Z",
+      "files": [
+        "index.html",
+        "data/premium/2026-12-25-3.json"
+      ],
+      "githubSaved": true,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "newCount": 1,
+      "complete": false,
+      "dataCommit": "0ece116daa63e911c5aa3272c0109a245a6263e5",
+      "average": 10.597560975609756,
+      "min": 9.2,
+      "max": 12,
+      "sampleCount": 41,
+      "totalAdvertised": 47,
+      "scope": "partial",
+      "weekChange": 0.038940285954582876,
+      "reason": "(부분 조사) 네이버 공개 매물 47건 전수 목록 확인, 개별 상세 1건 접근 실패. 명시 프리미엄 41건 집계, 금액 미명시 4건·중복 가능 1건·상세 미확인 1건 제외.",
+      "resumeAt": "2666556860 상세 원문 확인"
+    },
+    "premium2": {
+      "asOf": "2026-12-24T22:45:49.786Z",
+      "files": [
+        "index.html",
+        "data/premium/2026-12-25-2.json"
+      ],
+      "githubSaved": true,
+      "publicScreenVerified": false,
+      "deploymentVerified": false,
+      "newCount": 1,
+      "complete": false,
+      "dataCommit": "5477a54ab51027032e51c6d34b2bbdc56a91bced",
+      "average": 13.161034482758621,
+      "min": 12,
+      "max": 17,
+      "sampleCount": 29,
+      "totalAdvertised": 36,
+      "scope": "partial",
+      "weekChange": -0.37281167108753444,
+      "reason": "(부분 조사) 네이버 공개 목록 36건 중 개별 34건 확인(금액 미표시 상세 9건 원문 확인). 명시 프리미엄 29건 집계, 미명시 4건·중복 가능 1건 제외. 묶음 2건은 개별 ID 미노출로 미집계.",
+      "resumeAt": "묶음 2건 개별 매물 확인"
+    }
+  },
+  "deploymentVerified": false,
+  "verification": "GitHub main index.html 및 브리핑/프리미엄 JSON 일치 확인. 공개 390×844 홈 4카드 및 최근소식 200건·서울정비 151건, 블로그·브리핑·3구역 시세, 주변 실거래 확인. 2구역 신규 자료 배포 대기 중. 방문 집계 스크립트 및 Abacus 요청 차단.",
+  "verifiedAt": "2026-12-24T22:45:49.786Z"
+}
