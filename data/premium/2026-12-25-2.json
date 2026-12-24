@@ -1,0 +1,442 @@
+{
+  "date": "2026-12-25",
+  "zone": 2,
+  "source": "https://naver.me/5c87plL3",
+  "totalAdvertised": 36,
+  "individualListingsChecked": 34,
+  "scope": "partial",
+  "sampleCount": 29,
+  "min": 12,
+  "max": 17,
+  "average": 13.161034482758621,
+  "records": [
+    {
+      "id": "2669800610",
+      "title": "북아현제2구역 기타",
+      "price": "16억 6,000",
+      "area": "32.81㎡",
+      "date": "2026.12.23",
+      "desc": "북2\\. 저렴한 피 12억5천.",
+      "url": "https://fin.land.naver.com/articles/2669800610",
+      "premium": 12.5,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2668720431",
+      "title": "북아현제2구역 단독",
+      "price": "19억 3,000",
+      "area": "83㎡ (연면적135)",
+      "floor": "B1/B2층",
+      "date": "2026.12.17",
+      "desc": "북2입주권,59 분담금1.77억추정, 피16.48억원",
+      "url": "https://fin.land.naver.com/articles/2668720431",
+      "premium": 16.48,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2669840027",
+      "title": "북아현제2구역 단독",
+      "price": "16억 5,000",
+      "area": "32.84㎡",
+      "date": "2026.12.23",
+      "desc": "급매 북2 피12.5억 84배정",
+      "url": "https://fin.land.naver.com/articles/2669840027",
+      "premium": 12.5,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2669427932",
+      "title": "북아현제2구역 단독",
+      "price": "18억",
+      "area": "132㎡",
+      "date": "2026.12.21",
+      "desc": "114제곱 배정 피 12.5억,이주비 전액 대출시 실투 11.85억",
+      "url": "https://fin.land.naver.com/articles/2669427932",
+      "premium": 12.5,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2668755557",
+      "title": "북아현제2구역 다세대",
+      "price": "17억 5,400",
+      "area": "1㎡",
+      "date": "2026.12.17",
+      "desc": "북2 84타입배정 . 급매 P12.7억, 초투12억대",
+      "url": "https://fin.land.naver.com/articles/2668755557",
+      "premium": 12.7,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2670154509",
+      "title": "북아현제2구역 기타",
+      "price": "16억 4,000",
+      "area": "32.82㎡",
+      "date": "2026.12.24",
+      "desc": "급매, 북아현2구역 84배정, 피12.5억,초투12.1",
+      "url": "https://fin.land.naver.com/articles/2670154509",
+      "premium": 12.5,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2669708666",
+      "title": "북아현제2구역 단독",
+      "price": "16억",
+      "area": "60㎡",
+      "date": "2026.12.22",
+      "desc": "84제곱 배정 피 12.5억 이주비 전액 대출 시 초투 약12.1억",
+      "url": "https://fin.land.naver.com/articles/2669708666",
+      "premium": 12.5,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2669463841",
+      "title": "북아현제2구역 단독",
+      "price": "17억",
+      "area": "85㎡",
+      "date": "2026.12.21",
+      "desc": "북2 84입주권투자 급매물",
+      "url": "https://fin.land.naver.com/articles/2669463841",
+      "premium": 12.3,
+      "verifiedVia": "detail",
+      "premiumEvidence": "프리미엄 12.3억"
+    },
+    {
+      "id": "2669462846",
+      "title": "북아현제2구역 단독",
+      "price": "18억 9,900",
+      "area": "82㎡",
+      "date": "2026.12.21",
+      "desc": "대형급매 랜드 일번추천매물",
+      "url": "https://fin.land.naver.com/articles/2669462846",
+      "premium": 12.5,
+      "verifiedVia": "detail",
+      "premiumEvidence": "프리미엄 12.5억"
+    },
+    {
+      "id": "2665955342",
+      "title": "북아현제2구역 단독",
+      "price": "16억 5,000",
+      "area": "113.1㎡",
+      "date": "2026.12.04",
+      "desc": "84제곱 배정 최저피 12.6억 이주비 전액 대출 시 초투 약 12.2억",
+      "url": "https://fin.land.naver.com/articles/2665955342",
+      "premium": 12.6,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2665951414",
+      "title": "북아현제2구역 단독",
+      "price": "14억",
+      "area": "102.5㎡",
+      "date": "2026.12.04",
+      "desc": "59배정 최저 피 12억 이주비 전액 대출 시 초투 약 12.1억",
+      "url": "https://fin.land.naver.com/articles/2665951414",
+      "premium": 12,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2669429996",
+      "title": "북아현제2구역 단독",
+      "price": "19억",
+      "area": "119㎡",
+      "date": "2026.12.21",
+      "desc": "84배정 피 14억, 초기투자 약 15.5억",
+      "url": "https://fin.land.naver.com/articles/2669429996",
+      "premium": 14,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2666826639",
+      "title": "북아현제2구역 기타",
+      "price": "20억",
+      "area": "110.32㎡ (연면적304.16)",
+      "floor": "B1/4층",
+      "date": "2026.12.08",
+      "desc": "착한 프리미엄13억 .투자금 대출시 17.2억",
+      "url": "https://fin.land.naver.com/articles/2666826639",
+      "premium": 13,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2666825732",
+      "title": "북아현제2구역 기타",
+      "price": "17억 5,000",
+      "area": "32.81㎡ (연면적14185)",
+      "floor": "3/10층",
+      "date": "2026.12.09",
+      "desc": "북아현2정비촉진구역 114M2 배정.",
+      "url": "https://fin.land.naver.com/articles/2666825732",
+      "premium": 13.59,
+      "verifiedVia": "detail",
+      "premiumEvidence": "프리미엄 13.59억"
+    },
+    {
+      "id": "2668214529",
+      "title": "북아현제2구역 단독",
+      "price": "15억",
+      "area": "82.81㎡",
+      "date": "2026.12.15",
+      "desc": "84제곱 배정 피 14.5억 이주비 전액대출 시 실투 14억",
+      "url": "https://fin.land.naver.com/articles/2668214529",
+      "premium": 14.5,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2668216355",
+      "title": "북아현제2구역 다세대",
+      "price": "17억 4,000",
+      "area": "86㎡",
+      "date": "2026.12.15",
+      "desc": "84배정 피 12.5억 이주비 전액 대출 시 초투 약 12억",
+      "url": "https://fin.land.naver.com/articles/2668216355",
+      "premium": 12.5,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2667980297",
+      "title": "북아현제2구역 단독",
+      "price": "17억 2,000",
+      "area": "1451.6㎡",
+      "date": "2026.12.14",
+      "desc": "84제곱 배정 피 12.3억 이주비 전액 대출 시 초투 11억 후반",
+      "url": "https://fin.land.naver.com/articles/2667980297",
+      "premium": 12.3,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2665521799",
+      "title": "북아현제2구역 단독",
+      "price": "22억 5,200",
+      "area": "1㎡",
+      "floor": "3/B1층",
+      "date": "2026.12.02",
+      "desc": "북2 역세권. 피17억, 114타입배정",
+      "url": "https://fin.land.naver.com/articles/2665521799",
+      "premium": 17,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2666967864",
+      "title": "북아현제2구역 기타",
+      "price": "17억 2,600",
+      "area": "116㎡ (연면적202.04)",
+      "floor": "-/2층",
+      "date": "2026.12.09",
+      "desc": "최저 초기투자금 좋은 입주권매매",
+      "url": "https://fin.land.naver.com/articles/2666967864",
+      "premium": 12.5,
+      "verifiedVia": "detail",
+      "premiumEvidence": "프리미엄 12.5억"
+    },
+    {
+      "id": "2666223960",
+      "title": "북아현제2구역 기타",
+      "price": "17억 4,000",
+      "area": "73㎡",
+      "date": "2026.12.05",
+      "desc": "전.속 북2 피12.7억 84가능",
+      "url": "https://fin.land.naver.com/articles/2666223960",
+      "premium": 12.7,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2665505830",
+      "title": "북아현제2구역 기타",
+      "price": "17억 1,000",
+      "area": "1762.4㎡ (연면적5538.89)",
+      "floor": "8/9층",
+      "date": "2026.12.02",
+      "desc": "84배정 피 12.5억 이주비 전액 대출시 초투 12억",
+      "url": "https://fin.land.naver.com/articles/2665505830",
+      "premium": 12.5,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2666689922",
+      "title": "북아현제2구역 다세대",
+      "price": "16억",
+      "area": "165㎡",
+      "date": "2026.12.08",
+      "desc": "피 12.8억 전용84제곱 배정 이주비 대출 시 초투 약12.5억",
+      "url": "https://fin.land.naver.com/articles/2666689922",
+      "premium": 12.8,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2664553157",
+      "title": "북아현제2구역 기타",
+      "price": "17억 8,400",
+      "area": "1㎡",
+      "date": "2026.11.27",
+      "desc": "북2 급매 P13억 84타입배정",
+      "url": "https://fin.land.naver.com/articles/2664553157",
+      "premium": 13,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2664347492",
+      "title": "북아현제2구역 단독",
+      "price": "20억 3,000",
+      "area": "1㎡",
+      "date": "2026.11.26",
+      "desc": "북2.P15억.84타입 배정",
+      "url": "https://fin.land.naver.com/articles/2664347492",
+      "premium": 15,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2664144964",
+      "title": "북아현제2구역 다세대",
+      "price": "13억 7,000",
+      "area": "58.51㎡",
+      "floor": "1/5층",
+      "date": "2026.11.26",
+      "desc": " 북아현2구역, P14억원, 84㎡신청, 급매",
+      "url": "https://fin.land.naver.com/articles/2664144964",
+      "premium": 14,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2666085599",
+      "title": "북아현제2구역 기타",
+      "price": "16억",
+      "area": "52.2㎡ (연면적23.14)",
+      "floor": "1/1층",
+      "date": "2026.12.05",
+      "desc": "",
+      "url": "https://fin.land.naver.com/articles/2666085599",
+      "premium": 12.8,
+      "verifiedVia": "detail",
+      "premiumEvidence": "프리미엄 12.8억"
+    },
+    {
+      "id": "2664348720",
+      "title": "북아현제2구역 기타",
+      "price": "20억 4,800",
+      "area": "3411.5㎡ (연면적14185.78)",
+      "floor": "1/10층",
+      "date": "2026.11.27",
+      "desc": "북2구역 피 12억3000만 84,상가배정물건 초투11억5000만",
+      "url": "https://fin.land.naver.com/articles/2664348720",
+      "premium": 12.3,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2664504007",
+      "title": "북아현제2구역 다세대",
+      "price": "15억 8,500",
+      "area": "1㎡",
+      "date": "2026.11.27",
+      "desc": "북2\\. 59타입배정 . P13억",
+      "url": "https://fin.land.naver.com/articles/2664504007",
+      "premium": 13,
+      "verifiedVia": "list"
+    },
+    {
+      "id": "2664349001",
+      "title": "북아현제2구역 기타",
+      "price": "17억 1,000",
+      "area": "3411.5㎡ (연면적14185.78)",
+      "floor": "7/10층",
+      "date": "2026.11.27",
+      "desc": "북아현2구역 84배정 프리미엄 13억1000만 초투 12억7000만",
+      "url": "https://fin.land.naver.com/articles/2664349001",
+      "premium": 13.1,
+      "verifiedVia": "list"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "2669742822",
+      "title": "북아현제2구역 단독",
+      "price": "13억",
+      "area": "53㎡",
+      "date": "2026.12.22",
+      "desc": "관리처분인가 구역",
+      "url": "https://fin.land.naver.com/articles/2669742822",
+      "reason": "명시 금액 미확인"
+    },
+    {
+      "id": "2665820350",
+      "title": "북아현제2구역 기타",
+      "price": "13억",
+      "area": "58.51㎡ (연면적1699)",
+      "floor": "-/5층",
+      "date": "2026.12.04",
+      "desc": "이주 공고예정중 84배정",
+      "url": "https://fin.land.naver.com/articles/2665820350",
+      "reason": "명시 금액 미확인"
+    },
+    {
+      "id": "2666968979",
+      "title": "북아현제2구역 기타",
+      "price": "15억 3,000",
+      "area": "3411.5㎡ (연면적14185.78)",
+      "floor": "2/4층",
+      "date": "2026.12.09",
+      "desc": "최소 투자금으로 북아현 2구역 투자 가능",
+      "url": "https://fin.land.naver.com/articles/2666968979",
+      "reason": "명시 금액 미확인"
+    },
+    {
+      "id": "2666512346",
+      "title": "북아현제2구역 다세대",
+      "price": "17억 6,000",
+      "area": "327.6㎡ (연면적651.92)",
+      "floor": "-/5층",
+      "date": "2026.12.07",
+      "desc": "급매물 84신청 초투12억초반",
+      "url": "https://fin.land.naver.com/articles/2666512346",
+      "reason": "명시 금액 미확인"
+    },
+    {
+      "id": "2665787648",
+      "title": "북아현제2구역 단독",
+      "price": "16억 5,000",
+      "area": "136㎡",
+      "date": "2026.12.03",
+      "desc": "최저 피 12.6억 이주비 전액 대출시 초투 약12.2억 84제곱 배정",
+      "url": "https://fin.land.naver.com/articles/2665787648",
+      "reason": "중복 가능 (유사 매매가·프리미엄·초기투자금·84배정 설명)"
+    }
+  ],
+  "excludedPossibleDuplicates": [
+    "2665787648"
+  ],
+  "groups": [
+    {
+      "title": "북아현제2구역 다세대",
+      "price": "14억 6,000",
+      "area": "21.31㎡",
+      "date": "2026.12.24",
+      "reason": "중개사 2곳 묶음, 개별 ID 미노출"
+    },
+    {
+      "title": "북아현제2구역 다세대",
+      "price": "16억 7,000 ~ 17억 2,000",
+      "area": "3411.5㎡ (연면적14185.78)",
+      "floor": "3/10층",
+      "date": "2026.11.30",
+      "reason": "중개사 2곳 묶음, 개별 ID 미노출"
+    }
+  ],
+  "unresolvedGroups": [
+    {
+      "title": "북아현제2구역 다세대",
+      "price": "14억 6,000",
+      "area": "21.31㎡",
+      "date": "2026.12.24",
+      "reason": "중개사 2곳 묶음, 개별 ID 미노출"
+    },
+    {
+      "title": "북아현제2구역 다세대",
+      "price": "16억 7,000 ~ 17억 2,000",
+      "area": "3411.5㎡ (연면적14185.78)",
+      "floor": "3/10층",
+      "date": "2026.11.30",
+      "reason": "중개사 2곳 묶음, 개별 ID 미노출"
+    }
+  ],
+  "note": "(부분 조사) 네이버 공개 목록 36건 중 개별 34건 확인(금액 미표시 상세 9건 원문 확인). 명시 프리미엄 29건 집계, 미명시 4건·중복 가능 1건 제외. 묶음 2건은 개별 ID 미노출로 미집계.",
+  "checkedAt": "2026-12-24T22:44:52.838Z"
+}
