@@ -163,8 +163,8 @@
         "data/premium/2026-12-25-2.json"
       ],
       "githubSaved": true,
-      "publicScreenVerified": false,
-      "deploymentVerified": false,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
       "newCount": 1,
       "complete": false,
       "dataCommit": "5477a54ab51027032e51c6d34b2bbdc56a91bced",
@@ -179,7 +179,7 @@
       "resumeAt": "묶음 2건 개별 매물 확인"
     }
   },
-  "deploymentVerified": false,
-  "verification": "GitHub main index.html 및 브리핑/프리미엄 JSON 일치 확인. 공개 390×844 홈 4카드 및 최근소식 200건·서울정비 151건, 블로그·브리핑·3구역 시세, 주변 실거래 확인. 2구역 신규 자료 배포 대기 중. 방문 집계 스크립트 및 Abacus 요청 차단.",
-  "verifiedAt": "2026-12-24T22:45:49.786Z"
+  "deploymentVerified": true,
+  "verification": "GitHub main index.html과 브리핑·프리미엄 JSON 일치 재확인. GitHub Pages 공개 HTTP 200, 390×844 홈 4카드 및 최근소식 200건·서울정비 151건, 지정 블로그 2건·24일 브리핑·3구역 41건 및 2구역 29건 시세, 14/30일 그래프·전주 대비·주변 실거래 및 공개 JSON 응답 200 확인. 방문 집계 스크립트 및 Abacus 요청 차단. 업데이트 기록 자체 공개 반영은 별도 배포 대기.",
+  "verifiedAt": "2026-12-24T22:46:11.492Z"
 }
