@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-26",
+  "timezone": "Asia/Seoul",
+  "asOf": "2026-12-25T23:58:36.717Z",
+  "items": {
+    "news": {
+      "asOf": "2026-12-25T23:58:36.717Z",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "newCount": 3,
+      "counts": {
+        "news": 0,
+        "blog": 3,
+        "cafe": 0
+      },
+      "complete": false,
+      "dataCommit": "3a33d702815bd262a421904e68cb489d05393bc6",
+      "addedURLs": [
+        "https://m.blog.naver.com/kinikini62/224531076251",
+        "https://m.blog.naver.com/longmusic/224530798913",
+        "https://m.blog.naver.com/heros0694/224530317902"
+      ],
+      "reason": "네이버 뉴스·블로그 최신순과 관련도순 검색, 공개 카페 검색. 카페 원문 2건 로그인 필요로 제외; 일부 관련도순 변형 미완료.",
+      "resumeAt": "접근 가능한 공개 카페 원문과 남은 관련도순 검색어 변형"
+    },
+    "blogs": {
+      "asOf": "2026-12-25T23:58:36.717Z",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "newCount": 2,
+      "complete": true,
+      "counts": {
+        "ahyeonddu": 0,
+        "philipcommunications": 0,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 1,
+        "joyland7499": 1
+      },
+      "dataCommit": "3a33d702815bd262a421904e68cb489d05393bc6",
+      "reason": "지정 6개 블로그 직접 확인, 신규 2건 본문·이미지 확인 및 기존 보존."
+    },
+    "seoul": {
+      "asOf": "2026-12-25T23:58:36.717Z",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "newCount": 7,
+      "complete": true,
+      "dataCommit": "aaa3192f59cbf5f2991c79879ed3809376c6ef90",
+      "addedURLs": [
+        "https://biz.chosun.com/real_estate/real_estate_general/2026/12/26/SKCARUPKGNHDFO3DTIYJA2PHMI/",
+        "https://www.newsis.com/view/NISX20261224_0003923559",
+        "https://www.segye.com/newsView/20261225503155",
+        "https://www.hankyung.com/article/2026122522641",
+        "https://biz.heraldcorp.com/article/10980042",
+        "https://www.theguru.co.kr/news/article.html?no=111533",
+        "https://www.moneystorm.kr/news/articleView.html?idxno=10041"
+      ],
+      "reason": "네이버 뉴스 검색에서 원문 확인한 주요 서울 정비사업 기사 추가 및 중복 제거."
+    },
+    "chat": {
+      "asOf": "2026-12-25T23:58:36.717Z",
+      "files": [
+        "data/chat/2026-12-25.json",
+        "index.html"
+      ],
+      "githubSaved": true,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "newCount": 1,
+      "complete": true,
+      "date": "2026-12-25",
+      "sourceEnd": "2026-12-25 23:33 KST",
+      "sourceSavedAt": "2026-12-26 01:09 KST",
+      "dataCommit": "e5607d844b369d37df24ad315ad0d1a383f85492",
+      "reason": "최신 내보내기 원문, 25일 대화 시작부터 EOF까지 확인; 11개 주제 4,173자 요약. 원문 사진 내용은 추정하지 않음."
+    },
+    "nearby": {
+      "asOf": "2026-12-25T23:58:36.717Z",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "newCount": 0,
+      "complete": true,
+      "sourceDate": "2026-12-26",
+      "trades": [
+        {
+          "name": "경희궁자이 2단지",
+          "price": 27.5,
+          "size": "84.61㎡",
+          "date": "2026-11-02",
+          "floor": "21층",
+          "url": "https://www.jipgam.kr/seoul/apt/11110-2445",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-26",
+          "collectionNote": "12월 26일 확인(자료 기준 12월 26일까지 공개된 신고자료). 전용 84㎡대 최신 확인 거래 변경 없음."
+        },
+        {
+          "name": "마포래미안푸르지오 2단지",
+          "price": 26.65,
+          "size": "84.60㎡",
+          "date": "2026-09-29",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/11440-5406",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-26",
+          "collectionNote": "12월 26일 확인(자료 기준 12월 26일까지 공개된 신고자료). 전용 84㎡대 최신 확인 거래 변경 없음."
+        },
+        {
+          "name": "마포자이힐스테이트 라첼스",
+          "price": 31.5,
+          "size": "84.99㎡",
+          "date": "2026-12-04",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html",
+          "tradeType": "입주권",
+          "checkedAt": "2026-12-26",
+          "collectionNote": "12월 26일 확인(자료 기준 12월 26일까지 공개된 신고자료). 전용 84㎡대 최신 확인 거래 변경 없음."
+        }
+      ],
+      "dataCommit": "618280debcd5842c850ec34eab67d04169fde8a1",
+      "reason": "3개 단지 공개 실거래 84㎡대 최신 계약·면적·층·유형과 기존 값 재확인. 신규 거래 없음."
+    },
+    "premium3": {
+      "asOf": "2026-12-25T23:58:36.717Z",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "newCount": 0,
+      "complete": false,
+      "dataCommit": "71d7a68f6dd299c1dc833d3f8a28df4da95e3061",
+      "status": "failed_preserved",
+      "surveyDate": "2026-12-25",
+      "scope": "not_updated",
+      "previousSampleCount": 41,
+      "previousAverage": 10.597560975609756,
+      "previousMin": 9.2,
+      "previousMax": 12,
+      "reason": "네이버 부동산의 AI·자동화 수단 매물 수집·재가공·제3자 제공 제한 안내 확인에 따라 신규 집계 중단. 기존 조사일 및 시세 유지.",
+      "resumeAt": "이용 허락된 데이터 또는 사용자가 직접 제공한 집계 자료로 재개. 미조사일 신규 값 없음."
+    },
+    "premium2": {
+      "asOf": "2026-12-25T23:58:36.717Z",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "publicScreenVerified": true,
+      "deploymentVerified": true,
+      "newCount": 0,
+      "complete": false,
+      "dataCommit": "71d7a68f6dd299c1dc833d3f8a28df4da95e3061",
+      "status": "failed_preserved",
+      "surveyDate": "2026-12-25",
+      "scope": "not_updated",
+      "previousSampleCount": 29,
+      "previousAverage": 13.161034482758621,
+      "previousMin": 12,
+      "previousMax": 17,
+      "reason": "네이버 부동산의 AI·자동화 수단 매물 수집·재가공·제3자 제공 제한 안내 확인에 따라 신규 집계 중단. 기존 조사일 및 시세 유지.",
+      "resumeAt": "이용 허락된 데이터 또는 사용자가 직접 제공한 집계 자료로 재개. 미조사일 신규 값 없음."
+    }
+  },
+  "deploymentVerified": true,
+  "verification": "GitHub main index.html 재조회, 데이터 파일과 25일 브리핑 일치 및 기존 프리미엄 유지 확인. 공개 대시보드에서 12월 26일 등록일, 최근소식 3건, 서울 정비사업 7건, 지정 블로그 2건, 브리핑 25일 펼치기와 공유 버튼, 3·2구역 12월 25일 시세·12월 26일 재수집 지연·30일 그래프, 주변 실거래와 PWA 설치 버튼 확인. Playwright 모바일 검증 연결 시간초과로 모바일 전용 뷰포트 검증 미완료. Cloud Browser로 실제 공개 화면 검증; 이 방문이 기존 카운터로 집계될 수 있음. GitHub Pages workflow run 조회 결과 없음; 공개 사이트 반영 확인으로 검증. 업데이트 로그 자체 배포 확인 대기.",
+  "verifiedAt": "2026-12-25T23:58:36.717Z",
+  "mobileVerified": false
+}
