@@ -58,8 +58,31 @@
         "https://m.blog.naver.com/joyland7499/224531152260"
       ],
       "reason": "6개 블로그 직접 확인(착공전의혜안 47, 재개발 38). 추가 1건 게시시각 12월 26일 09:13 KST 및 본문 지도 확인."
+    },
+    "seoul": {
+      "asOf": "2026-12-27T08:24:54+09:00",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "dataCommit": "6115ad8d66578da2a5682753b42f7b1370fe41eb",
+      "newCount": 8,
+      "complete": true,
+      "addedURLs": [
+        "https://www.newsis.com/view/NISX20261224_0003923610",
+        "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099129",
+        "https://www.fnnews.com/news/202612260649132084",
+        "https://news.mtn.co.kr/article/2026122615360812804",
+        "https://www.newsis.com/view/NISX20261224_0003923413",
+        "https://www.theguru.co.kr/news/article.html?no=111521",
+        "https://www.betanews.net/article/view/beta202612260003",
+        "https://www.hankyung.com/article/2026122383336"
+      ],
+      "reason": "네이버 뉴스에서 서울 재개발·재건축·정비사업 최신순 및 관련도순 검색. 동일 사건 중복, 기존 기사 및 북아현 보도 제외."
     }
   },
   "deploymentVerified": false,
-  "asOf": "2026-12-27T08:23:21+09:00"
+  "asOf": "2026-12-27T08:24:54+09:00"
 }
