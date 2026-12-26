@@ -83,17 +83,27 @@
       "reason": "네이버 뉴스에서 서울 재개발·재건축·정비사업 최신순 및 관련도순 검색. 동일 사건 중복, 기존 기사 및 북아현 보도 제외."
     },
     "chat": {
-      "asOf": "2026-12-27T08:25:31+09:00",
-      "files": [],
+      "asOf": "2026-12-27T08:31:01+09:00",
+      "files": [
+        "data/chat/2026-12-26.json",
+        "index.html"
+      ],
       "githubSaved": true,
       "deploymentVerified": false,
       "publicScreenVerified": false,
       "date": "2026-12-26",
+      "newCount": 1,
+      "complete": true,
+      "dataCommit": "5b1d41e037373d209c6f2ba2140be0e6eca274f7",
+      "commits": [
+        "469e0b94f0e330f8bf9e1b7bf0848f4725c02963",
+        "5b1d41e037373d209c6f2ba2140be0e6eca274f7"
+      ],
+      "sourceSavedAt": "2026-12-27T08:14:00+09:00",
+      "sourceEnd": "2026-12-27T00:48:00+09:00",
       "cutoff": "2026-12-26T23:59:59+09:00",
-      "complete": false,
-      "newCount": 0,
-      "reason": "기기 터널 연결 중단(Tunnel-client did not poll). 기본 경로와 대체 경로 모두 접근 불가. 저장된 내보내기는 11월 27일자.",
-      "resumeAt": "터널 재연결 또는 새 내보내기 확보 후 12월 26일 00:00부터 검토"
+      "lastIncluded": "2026-12-26T21:27:00+09:00",
+      "reason": "기기 연결 중단 후 첨부 내보내기 원문으로 확인 완료. 26일 07:34~21:27 대화 전체, 주요사항 4개 및 11개 주제. 날짜별 파일과 화면 데이터 일치 확인."
     },
     "nearby": {
       "asOf": "2026-12-27T08:26:07+09:00",
@@ -188,5 +198,5 @@
     }
   },
   "deploymentVerified": false,
-  "asOf": "2026-12-27T08:27:14+09:00"
+  "asOf": "2026-12-27T08:31:01+09:00"
 }
