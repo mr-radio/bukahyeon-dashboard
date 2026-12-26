@@ -164,8 +164,29 @@
       "previousMax": 12,
       "reason": "네이버페이 부동산 상세 페이지에서 자동화 수단을 통한 매물 수집·재가공·제3자 제공 제한 확인. 기존 조사값 유지.",
       "resumeAt": "집계·공개가 허용된 네이버 매물 자료나 직접 확인한 집계 확보 후 재개. 미조사일은 비움."
+    },
+    "premium2": {
+      "asOf": "2026-12-27T08:27:14+09:00",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "dataCommit": "8d9dbcea6f9401dae68ac642152efee86cd0911f",
+      "complete": false,
+      "newCount": 0,
+      "status": "failed_preserved",
+      "scope": "not_updated",
+      "surveyDate": "2026-12-25",
+      "previousSampleCount": 29,
+      "previousAverage": 13.161034482758621,
+      "previousMin": 12,
+      "previousMax": 17,
+      "reason": "같은 네이버페이 부동산 서비스의 이용 제한으로 신규 집계 보류. 기존 조사값 유지.",
+      "resumeAt": "집계·공개가 허용된 네이버 매물 자료나 직접 확인한 집계 확보 후 재개. 미조사일은 비움."
     }
   },
   "deploymentVerified": false,
-  "asOf": "2026-12-27T08:27:07+09:00"
+  "asOf": "2026-12-27T08:27:14+09:00"
 }
