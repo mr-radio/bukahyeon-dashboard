@@ -34,8 +34,32 @@
       "complete": false,
       "reason": "네이버 뉴스·블로그·카페에서 15개 검색어 최신순·관련도순으로 12/24~27 중복 구간까지 대조. 로그인 요구 카페 게시물 등 일부 원문 미확인으로 제외.",
       "resumeAt": "북아현3구역 임원 선임총회 안내와 2·3구역 주간 거래 현황 공개 원문 확인"
+    },
+    "blogs": {
+      "asOf": "2026-12-27T08:23:21+09:00",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "newCount": 1,
+      "complete": true,
+      "dataCommit": "a5a4a72c2ee21aeb59002614c31d7fb9e3b75d27",
+      "counts": {
+        "ahyeonddu": 0,
+        "philipcommunications": 0,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 0,
+        "joyland7499": 1
+      },
+      "addedURLs": [
+        "https://m.blog.naver.com/joyland7499/224531152260"
+      ],
+      "reason": "6개 블로그 직접 확인(착공전의혜안 47, 재개발 38). 추가 1건 게시시각 12월 26일 09:13 KST 및 본문 지도 확인."
     }
   },
   "deploymentVerified": false,
-  "asOf": "2026-12-27T08:21:53+09:00"
+  "asOf": "2026-12-27T08:23:21+09:00"
 }
