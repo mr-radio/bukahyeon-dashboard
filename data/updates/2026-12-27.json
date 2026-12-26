@@ -94,8 +94,57 @@
       "newCount": 0,
       "reason": "기기 터널 연결 중단(Tunnel-client did not poll). 기본 경로와 대체 경로 모두 접근 불가. 저장된 내보내기는 11월 27일자.",
       "resumeAt": "터널 재연결 또는 새 내보내기 확보 후 12월 26일 00:00부터 검토"
+    },
+    "nearby": {
+      "asOf": "2026-12-27T08:26:07+09:00",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "newCount": 0,
+      "complete": true,
+      "sourceDate": "2026-12-27",
+      "trades": [
+        {
+          "name": "경희궁자이 2단지",
+          "price": 27.5,
+          "size": "84.61㎡",
+          "date": "2026-11-02",
+          "floor": "21층",
+          "url": "https://www.jipgam.kr/seoul/apt/11110-2445",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-27",
+          "collectionNote": "12월 27일까지 신고된 전용 84㎡대 거래 확인. 기존 비교 단지의 최근 계약과 해제 여부에 변동 없음."
+        },
+        {
+          "name": "마포래미안푸르지오 2단지",
+          "price": 26.65,
+          "size": "84.60㎡",
+          "date": "2026-09-29",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/11440-5406",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-27",
+          "collectionNote": "12월 27일까지 신고된 전용 84㎡대 거래 확인. 기존 비교 단지의 최근 계약과 해제 여부에 변동 없음."
+        },
+        {
+          "name": "마포자이힐스테이트 라첼스",
+          "price": 31.5,
+          "size": "84.99㎡",
+          "date": "2026-12-04",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html",
+          "tradeType": "입주권",
+          "checkedAt": "2026-12-27",
+          "collectionNote": "12월 27일까지 신고된 전용 84㎡대 거래 확인. 기존 비교 단지의 최근 계약과 해제 여부에 변동 없음."
+        }
+      ],
+      "dataCommit": "664dc4af382492818d9afdbdf62e2192ce78d88c",
+      "reason": "기존 화면에 명시된 경희궁자이 2단지·마포래미안푸르지오 2단지와 라첼스 전용 84㎡대 기준. 집감 신고 목록상 대상 계약의 변경·해제 없음. 다른 단지는 비교 기준에서 제외."
     }
   },
   "deploymentVerified": false,
-  "asOf": "2026-12-27T08:25:31+09:00"
+  "asOf": "2026-12-27T08:26:07+09:00"
 }
