@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-27",
+  "timezone": "Asia/Seoul",
+  "items": {
+    "news": {
+      "asOf": "2026-12-27T08:21:53+09:00",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "dataCommit": "ce61e7da9e2a017d103b7802aee6472e20c03e22",
+      "commits": [
+        "0b267cdce45fab00bf4e4c70d2af6ad6e812e0cb",
+        "ce61e7da9e2a017d103b7802aee6472e20c03e22"
+      ],
+      "newCount": 8,
+      "counts": {
+        "news": 1,
+        "blog": 5,
+        "cafe": 2
+      },
+      "addedURLs": [
+        "https://www.dt.co.kr/article/12102252?ref=naver",
+        "https://m.blog.naver.com/replayaction/224531138497",
+        "https://m.blog.naver.com/vujadaddy/224531614803",
+        "https://m.blog.naver.com/longmusic/224530987597",
+        "https://m.blog.naver.com/elite-clean/224531142121",
+        "https://m.blog.naver.com/gguunbam/224531472371",
+        "https://m.cafe.naver.com/roossa/23064",
+        "https://m.cafe.naver.com/hansuri2250/8533"
+      ],
+      "complete": false,
+      "reason": "네이버 뉴스·블로그·카페에서 15개 검색어 최신순·관련도순으로 12/24~27 중복 구간까지 대조. 로그인 요구 카페 게시물 등 일부 원문 미확인으로 제외.",
+      "resumeAt": "북아현3구역 임원 선임총회 안내와 2·3구역 주간 거래 현황 공개 원문 확인"
+    }
+  },
+  "deploymentVerified": false,
+  "asOf": "2026-12-27T08:21:53+09:00"
+}
