@@ -143,8 +143,29 @@
       ],
       "dataCommit": "664dc4af382492818d9afdbdf62e2192ce78d88c",
       "reason": "기존 화면에 명시된 경희궁자이 2단지·마포래미안푸르지오 2단지와 라첼스 전용 84㎡대 기준. 집감 신고 목록상 대상 계약의 변경·해제 없음. 다른 단지는 비교 기준에서 제외."
+    },
+    "premium3": {
+      "asOf": "2026-12-27T08:27:07+09:00",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "dataCommit": "d424d540fe2bafcc922fd5e8950645ed471fd885",
+      "complete": false,
+      "newCount": 0,
+      "status": "failed_preserved",
+      "scope": "not_updated",
+      "surveyDate": "2026-12-25",
+      "previousSampleCount": 41,
+      "previousAverage": 10.597560975609756,
+      "previousMin": 9.2,
+      "previousMax": 12,
+      "reason": "네이버페이 부동산 상세 페이지에서 자동화 수단을 통한 매물 수집·재가공·제3자 제공 제한 확인. 기존 조사값 유지.",
+      "resumeAt": "집계·공개가 허용된 네이버 매물 자료나 직접 확인한 집계 확보 후 재개. 미조사일은 비움."
     }
   },
   "deploymentVerified": false,
-  "asOf": "2026-12-27T08:26:07+09:00"
+  "asOf": "2026-12-27T08:27:07+09:00"
 }
