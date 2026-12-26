@@ -81,8 +81,21 @@
         "https://www.hankyung.com/article/2026122383336"
       ],
       "reason": "네이버 뉴스에서 서울 재개발·재건축·정비사업 최신순 및 관련도순 검색. 동일 사건 중복, 기존 기사 및 북아현 보도 제외."
+    },
+    "chat": {
+      "asOf": "2026-12-27T08:25:31+09:00",
+      "files": [],
+      "githubSaved": true,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "date": "2026-12-26",
+      "cutoff": "2026-12-26T23:59:59+09:00",
+      "complete": false,
+      "newCount": 0,
+      "reason": "기기 터널 연결 중단(Tunnel-client did not poll). 기본 경로와 대체 경로 모두 접근 불가. 저장된 내보내기는 11월 27일자.",
+      "resumeAt": "터널 재연결 또는 새 내보내기 확보 후 12월 26일 00:00부터 검토"
     }
   },
   "deploymentVerified": false,
-  "asOf": "2026-12-27T08:24:54+09:00"
+  "asOf": "2026-12-27T08:25:31+09:00"
 }
