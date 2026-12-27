@@ -151,8 +151,8 @@
         "data/updates/2026-12-28.json"
       ],
       "githubSaved": true,
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "dataCommit": "0075f6e7b381555738d63ea4638656e32cb35193",
       "complete": false,
       "newCount": 0,
@@ -185,8 +185,8 @@
         "data/updates/2026-12-28.json"
       ],
       "githubSaved": true,
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "dataCommit": "d8d5714f9dc39497239eea7391e2b86c90d5660a",
       "complete": false,
       "newCount": 0,
@@ -213,13 +213,13 @@
       "noticeSource": "https://fin.land.naver.com/articles/2670224786"
     }
   },
-  "deploymentVerified": false,
-  "asOf": "2026-12-28T06:25:36+09:00",
-  "mobileVerified": false,
-  "verifiedAt": null,
-  "verifiedCommit": null,
-  "workflow": null,
-  "verification": "프리미엄 재확인 기록 반영 후 배포 확인 대기",
+  "deploymentVerified": true,
+  "asOf": "2026-12-28T06:26:58+09:00",
+  "mobileVerified": true,
+  "verifiedAt": "2026-12-28T06:26:58+09:00",
+  "verifiedCommit": "f513b79ba51f6f69c09e712698bb0a6aac003743",
+  "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52173838536",
+  "verification": "프리미엄 재확인 기록 배포 성공. 공개 HTML과 main 길이·체크섬 일치. 모바일 390px에서 홈 4개 카드, 14일 그래프, 양 구역 30일 그래프의 점·연결선 및 홈 복귀 확인. 12/25 조사일, 3구역 41건·2구역 29건 및 양쪽 12/28 재수집 지연 표시 확인. 12/26~28 신규 시세 미입력. 방문 집계 스크립트 차단, 페이지 오류 없음.",
   "previousVerification": {
     "verifiedAt": "2026-12-28T06:20:45+09:00",
     "verifiedCommit": "f17371051f0c01d3a97bd5de931f528747f52032",
