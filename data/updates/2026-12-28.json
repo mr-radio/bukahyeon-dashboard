@@ -8,8 +8,8 @@
         "index.html"
       ],
       "githubSaved": true,
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "newCount": 8,
       "counts": {
         "news": 1,
@@ -35,8 +35,8 @@
       "asOf": "2026-12-28T06:15:15+09:00",
       "files": [],
       "githubSaved": true,
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "newCount": 0,
       "complete": true,
       "counts": {
@@ -55,8 +55,8 @@
         "index.html"
       ],
       "githubSaved": true,
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "newCount": 8,
       "complete": true,
       "dataCommit": "2075702fe8f5c1b3550c8e0b241826de8183b708",
@@ -79,8 +79,8 @@
         "index.html"
       ],
       "githubSaved": true,
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "date": "2026-12-27",
       "newCount": 1,
       "complete": true,
@@ -101,8 +101,8 @@
         "index.html"
       ],
       "githubSaved": true,
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "newCount": 0,
       "complete": true,
       "sourceDate": "2026-12-27",
@@ -150,8 +150,8 @@
         "index.html"
       ],
       "githubSaved": true,
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "dataCommit": "f2c59bc78687a1b7030eb15e5abc421cef789a50",
       "complete": false,
       "newCount": 0,
@@ -171,8 +171,8 @@
         "index.html"
       ],
       "githubSaved": true,
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "dataCommit": "2858146ec9fc119aca611f3390de82c2aef10030",
       "complete": false,
       "newCount": 0,
@@ -187,6 +187,11 @@
       "resumeAt": "집계·공개가 허용된 네이버 매물 자료 또는 사용자가 제공한 직접 확인 집계 확보 후 재개. 미조사일은 비움."
     }
   },
-  "deploymentVerified": false,
-  "asOf": "2026-12-28T06:19:30+09:00"
+  "deploymentVerified": true,
+  "asOf": "2026-12-28T06:20:45+09:00",
+  "mobileVerified": true,
+  "verifiedAt": "2026-12-28T06:20:45+09:00",
+  "verifiedCommit": "f17371051f0c01d3a97bd5de931f528747f52032",
+  "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52173090281",
+  "verification": "GitHub Pages 빌드·배포 성공, 공개 HTML과 main 길이·체크섬 일치. 모바일 390px 홈 4개 카드·최근 등록일·앱 설치·최근소식 원문 검색·서울 정비사업 탭·지정 블로그 최신 5개와 공유 및 펼치기·27일 브리핑 접기/펼치기·공유·개별 주소 확인. 공개 27일 JSON과 CHAT_POSTS 일치. 실거래 3건 및 양 구역 12/25 조사값과 12/28 재수집 지연 표시, 14·30일 그래프 점·연결선 확인. 방문 집계 스크립트 차단. 항목별 complete로 조사 완료/미완료 구분."
 }
