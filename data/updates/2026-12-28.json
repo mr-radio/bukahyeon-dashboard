@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-28",
+  "timezone": "Asia/Seoul",
+  "items": {
+    "news": {
+      "asOf": "2026-12-28T06:14:24+09:00",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "newCount": 8,
+      "counts": {
+        "news": 1,
+        "blog": 7,
+        "cafe": 0
+      },
+      "complete": false,
+      "dataCommit": "50ccc11b14b9942c7d7d2e89737f588406e67e2a",
+      "addedURLs": [
+        "https://m.blog.naver.com/suimpayments/224525834826",
+        "https://www.newsis.com/view/NISX20261227_0003924794",
+        "https://m.blog.naver.com/sadsoul_choi/224532933249",
+        "https://m.blog.naver.com/todayburi/224532932614",
+        "https://m.blog.naver.com/perspective_insight/224532808833",
+        "https://m.blog.naver.com/zeus189/224530895588",
+        "https://m.blog.naver.com/development-308/224532985291",
+        "https://m.blog.naver.com/bigdream9405/224532928240"
+      ],
+      "reason": "네이버 뉴스·블로그·카페 15개 검색어 최신순·관련도순, 27~28일 게시물 및 기존 중복 구간 확인. 로그인 필요 카페 2건은 원문 확인 불가. 기존 좌원상가 인가 반복 보도 제외.",
+      "resumeAt": "공개 원문 확인 가능한 카페 주간 거래소식 및 조합 정상화 게시물 확인"
+    }
+  },
+  "deploymentVerified": false,
+  "asOf": "2026-12-28T06:14:24+09:00"
+}
