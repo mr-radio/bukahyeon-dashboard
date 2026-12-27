@@ -193,7 +193,20 @@
         },
         "reason": "매물 상세의 자동화 수단 수집 및 재가공 제한 안내를 확인하여 개별 매물 일괄 수집을 진행하지 않음. 12/25 조사일과 표본, 일별 기록 유지.",
         "resumeAt": "집계·공개가 허용된 네이버 매물 자료 또는 사용자가 제공한 직접 확인 집계 확보 후 재개. 미조사일은 비움."
-      }
+      },
+      "additionalChecks": [
+        {
+          "asOf": "2026-12-28T06:37:09+09:00",
+          "scope": "published_statistics_search_only",
+          "complete": false,
+          "newCount": 0,
+          "status": "failed_preserved",
+          "reason": "오늘의 Firecrawl·Playwright 재시도 기록을 확인한 뒤 별도 공개 프리미엄 통계를 검색했으나 fin.land.naver.com에 대한 robots.txt 접근 제한이 확인되어 신규 집계 불가. 개별 매물 일괄 조회를 반복하지 않음.",
+          "resumeAt": "집계·공개가 허용된 네이버 매물 자료 또는 사용자가 제공한 직접 확인 집계 확보 후 재개. 미조사일은 비움.",
+          "previousSurveyPreserved": true,
+          "publicScreenVerified": false
+        }
+      ]
     },
     "premium2": {
       "asOf": "2026-12-28T06:25:30+09:00",
@@ -244,7 +257,20 @@
         },
         "reason": "매물 상세의 자동화 수단 수집 및 재가공 제한 안내를 확인하여 개별 매물 일괄 수집을 진행하지 않음. 12/25 조사일과 표본, 일별 기록 유지.",
         "resumeAt": "집계·공개가 허용된 네이버 매물 자료 또는 사용자가 제공한 직접 확인 집계 확보 후 재개. 미조사일은 비움."
-      }
+      },
+      "additionalChecks": [
+        {
+          "asOf": "2026-12-28T06:37:09+09:00",
+          "scope": "published_statistics_search_only",
+          "complete": false,
+          "newCount": 0,
+          "status": "failed_preserved",
+          "reason": "오늘의 Firecrawl·Playwright 재시도 기록을 확인한 뒤 별도 공개 프리미엄 통계를 검색했으나 fin.land.naver.com에 대한 robots.txt 접근 제한이 확인되어 신규 집계 불가. 개별 매물 일괄 조회를 반복하지 않음.",
+          "resumeAt": "집계·공개가 허용된 네이버 매물 자료 또는 사용자가 제공한 직접 확인 집계 확보 후 재개. 미조사일은 비움.",
+          "previousSurveyPreserved": true,
+          "publicScreenVerified": false
+        }
+      ]
     }
   },
   "deploymentVerified": true,
