@@ -145,14 +145,15 @@
       "reason": "12월 28일 현재 집감 12월 27일까지의 공개 신고 자료. 기존 화면의 경희궁자이 2단지·마포래미안푸르지오 2단지 및 라첼스 84㎡대 최신 거래 금액·계약일·면적·층·유형 일치, 취소 없음."
     },
     "premium3": {
-      "asOf": "2026-12-28T06:19:24+09:00",
+      "asOf": "2026-12-28T06:25:06+09:00",
       "files": [
-        "index.html"
+        "index.html",
+        "data/updates/2026-12-28.json"
       ],
       "githubSaved": true,
-      "deploymentVerified": true,
-      "publicScreenVerified": true,
-      "dataCommit": "f2c59bc78687a1b7030eb15e5abc421cef789a50",
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "dataCommit": "0075f6e7b381555738d63ea4638656e32cb35193",
       "complete": false,
       "newCount": 0,
       "status": "failed_preserved",
@@ -162,8 +163,20 @@
       "previousAverage": 10.597560975609756,
       "previousMin": 9.2,
       "previousMax": 12,
-      "reason": "12월 27일 확인된 네이버페이 부동산의 자동화 수단 매물 수집·재가공 및 제3자 제공 제한으로 신규 집계를 보류했습니다. 기존 시세와 조사일 유지.",
-      "resumeAt": "집계·공개가 허용된 네이버 매물 자료 또는 사용자가 제공한 직접 확인 집계 확보 후 재개. 미조사일은 비움."
+      "reason": "12월 28일 네이버페이 부동산의 AI·자동화 수단을 통한 매물 수집·재가공 제한 안내를 재확인했습니다. 북아현3구역의 별도 공개 프리미엄 통계는 확인하지 못해 기존 조사일과 시세를 유지합니다.",
+      "resumeAt": "집계·공개가 허용된 네이버 매물 자료 또는 사용자가 제공한 직접 확인 집계 확보 후 재개. 미조사일은 비움.",
+      "priorAttempts": [
+        {
+          "asOf": "2026-12-28T06:19:24+09:00",
+          "dataCommit": "f2c59bc78687a1b7030eb15e5abc421cef789a50",
+          "status": "failed_preserved",
+          "reason": "12월 27일 확인된 네이버페이 부동산의 자동화 수단 매물 수집·재가공 및 제3자 제공 제한으로 신규 집계를 보류했습니다. 기존 시세와 조사일 유지.",
+          "deploymentVerified": true,
+          "publicScreenVerified": true
+        }
+      ],
+      "source": "https://naver.me/G6RJIqgQ",
+      "noticeSource": "https://fin.land.naver.com/articles/2670224786"
     },
     "premium2": {
       "asOf": "2026-12-28T06:19:30+09:00",
@@ -187,11 +200,17 @@
       "resumeAt": "집계·공개가 허용된 네이버 매물 자료 또는 사용자가 제공한 직접 확인 집계 확보 후 재개. 미조사일은 비움."
     }
   },
-  "deploymentVerified": true,
-  "asOf": "2026-12-28T06:20:45+09:00",
-  "mobileVerified": true,
-  "verifiedAt": "2026-12-28T06:20:45+09:00",
-  "verifiedCommit": "f17371051f0c01d3a97bd5de931f528747f52032",
-  "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52173090281",
-  "verification": "GitHub Pages 빌드·배포 성공, 공개 HTML과 main 길이·체크섬 일치. 모바일 390px 홈 4개 카드·최근 등록일·앱 설치·최근소식 원문 검색·서울 정비사업 탭·지정 블로그 최신 5개와 공유 및 펼치기·27일 브리핑 접기/펼치기·공유·개별 주소 확인. 공개 27일 JSON과 CHAT_POSTS 일치. 실거래 3건 및 양 구역 12/25 조사값과 12/28 재수집 지연 표시, 14·30일 그래프 점·연결선 확인. 방문 집계 스크립트 차단. 항목별 complete로 조사 완료/미완료 구분."
+  "deploymentVerified": false,
+  "asOf": "2026-12-28T06:25:11+09:00",
+  "mobileVerified": false,
+  "verifiedAt": null,
+  "verifiedCommit": null,
+  "workflow": null,
+  "verification": "프리미엄 재확인 기록 반영 후 배포 확인 대기",
+  "previousVerification": {
+    "verifiedAt": "2026-12-28T06:20:45+09:00",
+    "verifiedCommit": "f17371051f0c01d3a97bd5de931f528747f52032",
+    "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52173090281",
+    "verification": "GitHub Pages 빌드·배포 성공, 공개 HTML과 main 길이·체크섬 일치. 모바일 390px 홈 4개 카드·최근 등록일·앱 설치·최근소식 원문 검색·서울 정비사업 탭·지정 블로그 최신 5개와 공유 및 펼치기·27일 브리핑 접기/펼치기·공유·개별 주소 확인. 공개 27일 JSON과 CHAT_POSTS 일치. 실거래 3건 및 양 구역 12/25 조사값과 12/28 재수집 지연 표시, 14·30일 그래프 점·연결선 확인. 방문 집계 스크립트 차단. 항목별 complete로 조사 완료/미완료 구분."
+  }
 }
