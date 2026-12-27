@@ -227,11 +227,28 @@
         }
       ],
       "source": "https://naver.me/5c87plL3",
-      "noticeSource": "https://fin.land.naver.com/articles/2670224786"
+      "noticeSource": "https://fin.land.naver.com/articles/2670224786",
+      "mcpRetry": {
+        "asOf": "2026-12-28T06:32:18+09:00",
+        "scope": "access_check_only",
+        "complete": false,
+        "newCount": 0,
+        "firecrawl": "서대문구 북아현동 북아현제2구역 매물 탭 확인. 구역별 프리미엄 평균 통계는 확인하지 못함.",
+        "playwright": "모바일 단축 주소에서 이동 중 확인 실패. 매물 탭 직접 접속 시 페이지를 찾을 수 없다는 안내가 표시됨.",
+        "previousSurvey": {
+          "date": "2026-12-25",
+          "source": "data/premium/2026-12-25-2.json",
+          "list": 24,
+          "detail": 5,
+          "tool": null
+        },
+        "reason": "매물 상세의 자동화 수단 수집 및 재가공 제한 안내를 확인하여 개별 매물 일괄 수집을 진행하지 않음. 12/25 조사일과 표본, 일별 기록 유지.",
+        "resumeAt": "집계·공개가 허용된 네이버 매물 자료 또는 사용자가 제공한 직접 확인 집계 확보 후 재개. 미조사일은 비움."
+      }
     }
   },
   "deploymentVerified": true,
-  "asOf": "2026-12-28T06:31:24+09:00",
+  "asOf": "2026-12-28T06:32:18+09:00",
   "mobileVerified": true,
   "verifiedAt": "2026-12-28T06:26:58+09:00",
   "verifiedCommit": "f513b79ba51f6f69c09e712698bb0a6aac003743",
