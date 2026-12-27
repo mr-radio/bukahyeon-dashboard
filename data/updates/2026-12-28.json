@@ -48,8 +48,31 @@
         "joyland7499": 0
       },
       "reason": "6개 지정 블로그 직접 확인. categoryNo 47·38 대상 글 목록과 4개 전체글 목록 대조. 부동산랜드북아현은 동적 렌더링을 Playwright로 재확인. 신규 대상 글 없음."
+    },
+    "seoul": {
+      "asOf": "2026-12-28T06:16:40+09:00",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "newCount": 8,
+      "complete": true,
+      "dataCommit": "2075702fe8f5c1b3550c8e0b241826de8183b708",
+      "addedURLs": [
+        "https://www.mt.co.kr/estate/2026/12/28/2026122709442223295",
+        "https://www.mt.co.kr/estate/2026/12/28/2026122312161384791",
+        "https://daily.hankooki.com/news/articleView.html?idxno=1439101",
+        "https://www.seoul.co.kr/news/publicnews/seoul_local/place_seoul/2026/12/28/20261228020005?wlog_tag3=naver",
+        "https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/28/20261228020002?wlog_tag3=naver",
+        "https://www.fnnews.com/news/202612271839030635",
+        "https://www.sedaily.com/article/20131355?ref=naver",
+        "https://www.m-i.kr/news/articleView.html?idxno=2035367"
+      ],
+      "reason": "네이버 뉴스 서울 재개발·재건축·정비사업 최신순과 관련도순 조사 후 본문 확인. 동일 사건 보도 및 북아현 관련 기사 제외."
     }
   },
   "deploymentVerified": false,
-  "asOf": "2026-12-28T06:15:15+09:00"
+  "asOf": "2026-12-28T06:16:40+09:00"
 }
