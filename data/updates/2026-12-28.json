@@ -94,8 +94,57 @@
       "cutoff": "2026-12-27T23:59:59+09:00",
       "lastIncluded": "2026-12-27T23:21:00+09:00",
       "reason": "기기 최신 내보내기 파일의 저장시각과 마지막 대화 시각 확인. 27일 00:00~23:21 전체를 6,000자 단위로 확인. 주요사항 4개, 상세 11개 주제. 날짜 파일과 대시보드 데이터 일치."
+    },
+    "nearby": {
+      "asOf": "2026-12-28T06:19:05+09:00",
+      "files": [
+        "index.html"
+      ],
+      "githubSaved": true,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "newCount": 0,
+      "complete": true,
+      "sourceDate": "2026-12-27",
+      "trades": [
+        {
+          "name": "경희궁자이 2단지",
+          "price": 27.5,
+          "size": "84.61㎡",
+          "date": "2026-11-02",
+          "floor": "21층",
+          "url": "https://www.jipgam.kr/seoul/apt/11110-2445",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-28",
+          "collectionNote": "12월 28일 확인(자료 기준 12월 27일까지 공개된 신고자료). 기존 비교 단지 전용 84㎡대 최신 계약과 해제 여부에 변동 없음."
+        },
+        {
+          "name": "마포래미안푸르지오 2단지",
+          "price": 26.65,
+          "size": "84.60㎡",
+          "date": "2026-09-29",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/11440-5406",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-28",
+          "collectionNote": "12월 28일 확인(자료 기준 12월 27일까지 공개된 신고자료). 기존 비교 단지 전용 84㎡대 최신 계약과 해제 여부에 변동 없음."
+        },
+        {
+          "name": "마포자이힐스테이트 라첼스",
+          "price": 31.5,
+          "size": "84.99㎡",
+          "date": "2026-12-04",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html",
+          "tradeType": "입주권",
+          "checkedAt": "2026-12-28",
+          "collectionNote": "12월 28일 확인(자료 기준 12월 27일까지 공개된 신고자료). 기존 비교 단지 전용 84㎡대 최신 계약과 해제 여부에 변동 없음."
+        }
+      ],
+      "dataCommit": "54d52593d5bc8d2d69155d27cc3081d658c920f5",
+      "reason": "12월 28일 현재 집감 12월 27일까지의 공개 신고 자료. 기존 화면의 경희궁자이 2단지·마포래미안푸르지오 2단지 및 라첼스 84㎡대 최신 거래 금액·계약일·면적·층·유형 일치, 취소 없음."
     }
   },
   "deploymentVerified": false,
-  "asOf": "2026-12-28T06:18:41+09:00"
+  "asOf": "2026-12-28T06:19:05+09:00"
 }
