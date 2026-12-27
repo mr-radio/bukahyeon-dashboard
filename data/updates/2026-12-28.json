@@ -205,6 +205,19 @@
           "resumeAt": "집계·공개가 허용된 네이버 매물 자료 또는 사용자가 제공한 직접 확인 집계 확보 후 재개. 미조사일은 비움.",
           "previousSurveyPreserved": true,
           "publicScreenVerified": false
+        },
+        {
+          "asOf": "2026-12-28T06:40:10.176+09:00",
+          "scope": "list_access_and_published_statistics_check",
+          "complete": false,
+          "newCount": 0,
+          "status": "failed_preserved",
+          "source": "https://naver.me/G6RJIqgQ",
+          "noticeSource": "https://fin.land.naver.com/articles/2670224786",
+          "reason": "네이버페이 부동산 구역별 공개 목록과 매물 정보 자동 수집·재가공 제한 안내를 재확인했습니다. 별도 공개 자료는 11월까지의 84㎡ 호가 비교여서 12월 28일 일별 집계에 사용할 수 없습니다.",
+          "resumeAt": "공개 가능한 12월 28일 네이버 부동산 직접 조사 자료 확보 후 재개.",
+          "previousSurveyPreserved": true,
+          "publicScreenVerified": true
         }
       ]
     },
@@ -269,12 +282,25 @@
           "resumeAt": "집계·공개가 허용된 네이버 매물 자료 또는 사용자가 제공한 직접 확인 집계 확보 후 재개. 미조사일은 비움.",
           "previousSurveyPreserved": true,
           "publicScreenVerified": false
+        },
+        {
+          "asOf": "2026-12-28T06:40:10.176+09:00",
+          "scope": "list_access_and_published_statistics_check",
+          "complete": false,
+          "newCount": 0,
+          "status": "failed_preserved",
+          "source": "https://naver.me/5c87plL3",
+          "noticeSource": "https://fin.land.naver.com/articles/2670224786",
+          "reason": "네이버페이 부동산 구역별 공개 목록과 매물 정보 자동 수집·재가공 제한 안내를 재확인했습니다. 별도 공개 자료는 11월까지의 84㎡ 호가 비교여서 12월 28일 일별 집계에 사용할 수 없습니다.",
+          "resumeAt": "공개 가능한 12월 28일 네이버 부동산 직접 조사 자료 확보 후 재개.",
+          "previousSurveyPreserved": true,
+          "publicScreenVerified": true
         }
       ]
     }
   },
   "deploymentVerified": true,
-  "asOf": "2026-12-28T06:32:18+09:00",
+  "asOf": "2026-12-28T06:40:10.176+09:00",
   "mobileVerified": true,
   "verifiedAt": "2026-12-28T06:26:58+09:00",
   "verifiedCommit": "f513b79ba51f6f69c09e712698bb0a6aac003743",
