@@ -179,14 +179,15 @@
       "noticeSource": "https://fin.land.naver.com/articles/2670224786"
     },
     "premium2": {
-      "asOf": "2026-12-28T06:19:30+09:00",
+      "asOf": "2026-12-28T06:25:30+09:00",
       "files": [
-        "index.html"
+        "index.html",
+        "data/updates/2026-12-28.json"
       ],
       "githubSaved": true,
-      "deploymentVerified": true,
-      "publicScreenVerified": true,
-      "dataCommit": "2858146ec9fc119aca611f3390de82c2aef10030",
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "dataCommit": "d8d5714f9dc39497239eea7391e2b86c90d5660a",
       "complete": false,
       "newCount": 0,
       "status": "failed_preserved",
@@ -196,12 +197,24 @@
       "previousAverage": 13.161034482758621,
       "previousMin": 12,
       "previousMax": 17,
-      "reason": "12월 27일 확인된 네이버페이 부동산의 자동화 수단 매물 수집·재가공 및 제3자 제공 제한으로 신규 집계를 보류했습니다. 기존 시세와 조사일 유지.",
-      "resumeAt": "집계·공개가 허용된 네이버 매물 자료 또는 사용자가 제공한 직접 확인 집계 확보 후 재개. 미조사일은 비움."
+      "reason": "12월 28일 네이버페이 부동산의 AI·자동화 수단을 통한 매물 수집·재가공 제한 안내를 재확인했습니다. 북아현2구역의 별도 공개 프리미엄 통계는 확인하지 못해 기존 조사일과 시세를 유지합니다.",
+      "resumeAt": "집계·공개가 허용된 네이버 매물 자료 또는 사용자가 제공한 직접 확인 집계 확보 후 재개. 미조사일은 비움.",
+      "priorAttempts": [
+        {
+          "asOf": "2026-12-28T06:19:30+09:00",
+          "dataCommit": "2858146ec9fc119aca611f3390de82c2aef10030",
+          "status": "failed_preserved",
+          "reason": "12월 27일 확인된 네이버페이 부동산의 자동화 수단 매물 수집·재가공 및 제3자 제공 제한으로 신규 집계를 보류했습니다. 기존 시세와 조사일 유지.",
+          "deploymentVerified": true,
+          "publicScreenVerified": true
+        }
+      ],
+      "source": "https://naver.me/5c87plL3",
+      "noticeSource": "https://fin.land.naver.com/articles/2670224786"
     }
   },
   "deploymentVerified": false,
-  "asOf": "2026-12-28T06:25:11+09:00",
+  "asOf": "2026-12-28T06:25:36+09:00",
   "mobileVerified": false,
   "verifiedAt": null,
   "verifiedCommit": null,
