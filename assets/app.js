@@ -397,13 +397,14 @@ async function shareChatDay(date,type='briefing') {
   const message=linkOnly?'':'[아현뚜방 '+chatTypeName(type)+'] '+date+'\n'+title+'\n\n'+chatText(post,type);
   const root=new URL('./',location.href),target=new URL(root);
   target.hash=type==='satire'?'chat/satire/'+date:'chat/'+date;
+  const shareTarget=linkOnly?new URL('satire/'+date+'.html',root):target;
   const dialog=$('pwaDialog'),body=$('pwaBody'),status=$('pwaStatus');
   $('pwaTitle').textContent=chatTypeName(type)+' 공유';
   status.textContent='';
-  body.innerHTML='<p><strong>'+esc(title)+'</strong></p>'+(linkOnly?'':'<textarea class="pwa-link chat-share-text" id="chatShareBody" readonly aria-label="공유할 글" rows="7">'+esc(message)+'</textarea>')+'<input class="pwa-link" id="chatShareUrl" readonly aria-label="글 공유 주소" value="'+esc(target.href)+'"><div class="pwa-buttons chat-share-actions"><button type="button" id="chatCopyLink">주소 복사</button>'+(linkOnly?'':'<button type="button" id="chatCopyText">본문 복사</button>')+(navigator.share?'<button type="button" id="chatShareNative">공유하기</button>':'')+'</div>';
+  body.innerHTML='<p><strong>'+esc(title)+'</strong></p>'+(linkOnly?'':'<textarea class="pwa-link chat-share-text" id="chatShareBody" readonly aria-label="공유할 글" rows="7">'+esc(message)+'</textarea>')+'<input class="pwa-link" id="chatShareUrl" readonly aria-label="글 공유 주소" value="'+esc(shareTarget.href)+'"><div class="pwa-buttons chat-share-actions"><button type="button" id="chatCopyLink">주소 복사</button>'+(linkOnly?'':'<button type="button" id="chatCopyText">본문 복사</button>')+(navigator.share?'<button type="button" id="chatShareNative">공유하기</button>':'')+'</div>';
   if(!dialog.open)dialog.showModal();
   const field=$('chatShareUrl'),area=$('chatShareBody');
-  let url=target.href;
+  let url=shareTarget.href;
   const copy=async(value,element)=>{
     try{await navigator.clipboard.writeText(value);status.textContent='복사했습니다.'}
     catch{element.focus();element.select();try{status.textContent=document.execCommand('copy')?'복사했습니다.':'선택된 내용을 직접 복사해 주세요.'}catch{status.textContent='선택된 내용을 직접 복사해 주세요.'}}
@@ -414,6 +415,15 @@ async function shareChatDay(date,type='briefing') {
     try{await navigator.share(linkOnly?{url}:{title,text:message,url})}
     catch(error){if(error.name!=='AbortError')status.textContent=linkOnly?'주소를 복사해 공유해 주세요.':'주소 또는 본문을 복사해 공유해 주세요.'}
   };
+  // Satire landing pages expose per-article Open Graph metadata. If a new preview is missing, preserve the direct hash route.
+  if(linkOnly){
+    const buttons=[$('chatCopyLink'),$('chatShareNative')].filter(Boolean);
+    buttons.forEach(button=>button.disabled=true);
+    try{
+      const response=await Promise.race([fetch(shareTarget.href,{method:'HEAD',cache:'no-cache'}),new Promise(resolve=>setTimeout(()=>resolve(null),1800))]);
+      if(response&&response.status===404&&field.isConnected&&$('chatShareUrl')===field){url=target.href;field.value=url;}
+    }catch{}finally{buttons.forEach(button=>button.disabled=false);}
+  }
   // Keep existing briefing preview URLs for rich Kakao link cards, with hash fallback.
   if(type==='briefing'){
     const preview=new URL('briefing/'+date+'.html',root);
