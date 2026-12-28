@@ -291,9 +291,14 @@
       ],
       "briefingPreservedCount": 39,
       "baseCommit": "d3c86647e57a9816192d8198ee892c6406284963",
-      "validation": "공유하기 웹 공유 payload URL만 포함, 주소·본문 복사 기능 보존, CHAT_POSTS 39건 완전 동일 및 JS 구문 검증. 공개 배포 검증 대기.",
-      "deploymentVerified": false,
-      "publicScreenVerified": false
+      "validation": "JS 구문·기존 브리핑 39건 동일 검증. 공개 모바일 화면에서 Web Share API 입력을 가로채 URL만 전달되는 것 확인, 주소 복사와 본문 복사 별도 정상. 최신 브리핑 공유 주소 직접 접속 시 해당 글 열림. 미리보기 URL 없는 날짜는 해시 주소 대체 단위 테스트 통과. 실제 기기 카카오톡 전송은 미실행.",
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
+      "verifiedAt": "2026-12-29T06:52:46.817+09:00",
+      "githubSaved": true,
+      "dataCommit": "7c154dd29845b8de3f7f64d5b405f2f1d2b89eaf",
+      "mobileVerified": true,
+      "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52393167571"
     }
   ]
 }
