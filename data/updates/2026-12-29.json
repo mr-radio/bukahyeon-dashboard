@@ -313,9 +313,14 @@
       "briefingPreservedCount": 39,
       "previewPageCount": 39,
       "baseCommit": "9a28637cd4bf7f204ecc26f72f88aedfdafde651",
-      "validation": "공유 메시지에 제목·주요사항 1~2개(기존 문장 그대로 최대 150자)·URL 동시 포함. 39개 날짜별 OG 요약 페이지 및 직접 이동 경로 생성·검증. 본문 복사 유지. JS 구문 및 Python 생성 검증, 주소/본문 복사와 미리보기 대체 링크 단위 테스트 통과. 배포 검증 대기.",
-      "deploymentVerified": false,
-      "publicScreenVerified": false
+      "validation": "공개 모바일 화면 브리핑 39건 유지 및 공유 API 모의 검증: 날짜·제목·짧은 요약·URL이 하나의 텍스트로 전달, 주소 복사·전체 본문 복사 정상. 39개 공개 날짜별 페이지 모두 HTTP 성공·OG 제목/설명·해시 이동 경로 확인. 최신 공유 링크 접속 후 글 펼침 확인. 미리보기 실패 시 해시 주소 대체 단위 테스트 성공. 실제 기기 카카오톡 전송/미리보기 렌더링은 미실행.",
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
+      "verifiedAt": "2026-12-29T06:56:54.125+09:00",
+      "githubSaved": true,
+      "dataCommit": "218a17cc6db8ff382d25b412af5ee15cb5a47be8",
+      "mobileVerified": true,
+      "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52393834758"
     }
   ]
 }
