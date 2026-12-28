@@ -20,12 +20,20 @@ for p in posts:
     if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', date):
         raise ValueError(date)
     lines = p['summary'].split('\n')
-    if lines[0].strip() == '주요사항':
-        points = [re.sub(r'^\s*[•·\-]\s+', '', x) for x in lines if re.match(r'^\s*[•·\-]\s+', x)][:3]
+    if re.fullmatch(r'주요사항(?:\s*요약)?', lines[0].strip()):
+        points = []
+        for line in lines[1:]:
+            point = re.match(r'^\s*[•·\-]\s+(.+)$', line)
+            if point:
+                points.append(point.group(1).strip())
+            elif points or line.strip():
+                break
     else:
-        points = [re.sub(r'^\d+\.\s*', '', x) for x in lines if re.match(r'^\d+\.\s', x)][:3]
+        points = [re.sub(r'^\d+\.\s*', '', x).strip() for x in lines if re.match(r'^\d+\.\s', x)]
+    points = points[:3]
     title = '아현뚜방 브리핑 · ' + date + ' | ' + re.sub(r'^.*?·\s*', '', p['title'])
-    desc = ' / '.join(points)
+    two = ' / '.join(points[:2])
+    desc = two if len(two) <= 150 else points[0]
     url = BASE + 'briefing/' + date + '.html'
     target = BASE + '#chat/' + date
     e = html.escape
