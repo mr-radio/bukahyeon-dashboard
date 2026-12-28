@@ -340,7 +340,7 @@ async function shareBlogger(id){
 
 // Date-specific share URLs reuse the existing published briefing data.
 const chatShareIcon = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></svg>';
-const CHAT_OPINION_NOTE = '「조합원 대나무숲 · 개인 의견」\n아현뚜방 대화를 바탕으로 작성한 개인 논평입니다. 제기된 의혹은 확인된 사실과 구분해 읽어주세요.';
+const CHAT_OPINION_NOTE = '「조합원 대나무숲 · AI 생성 글」\n아현뚜방 대화를 바탕으로 AI가 작성한 풍자·논평입니다. 제기된 의혹은 확인된 사실과 구분해 읽어주세요.';
 const chatTypeName = type => type === 'satire' ? '조합원 대나무숲' : '브리핑';
 const chatTitle = (post, type) => type === 'satire' ? post.satire.split('\n')[0] : (post.title || '').replace(/^.*?·\s*/, '');
 const chatText = (post, type) => type === 'satire' ? post.satire.slice(post.satire.indexOf('\n')+1).trim() : post.summary;
