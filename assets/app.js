@@ -73,7 +73,7 @@ const contentIds = {
   news: DATA.news.map(item => item.url),
   seoul: DATA.seoul.map(item => item.url),
   blogs: DATA.bloggers.flatMap(blogger => bloggerPosts(blogger).map(post => post.url)),
-  chat: CHAT_POSTS.map(post => post.id)
+  chat: CHAT_POSTS.flatMap(post => [...(post.summary ? [post.id] : []), ...(post.satire ? ['satire:'+post.date] : [])])
 };
 const storedSeen = readStored(SEEN_KEY, {});
 const seenIds = Object.fromEntries(Object.entries(contentIds).map(([key, ids]) =>
@@ -202,7 +202,7 @@ function homeTiles() {
     const posts = bloggerPosts(blogger);
     return `<div class="minirow blog-row"><div class="desc"><span class="row-title" title="${esc(blogger.name)}">${posts.some(post => newIds.blogs.has(post.url)) ? newMark() : ''}${esc(blogger.name)}</span></div><span class="pill">${posts.length}건</span></div>`;
   }).join('');
-  const chatMarkup = newestFirst(CHAT_POSTS).slice(0, 5).map(post =>
+  const chatMarkup = newestFirst(CHAT_POSTS).filter(post => post.summary).slice(0, 5).map(post =>
     `<div class="minirow"><div class="desc"><small>${esc(post.date.slice(5).replace('-', '.'))} 브리핑</small><span class="row-title">${badgeIfNew('chat', post.id)}${esc(post.title.replace(/^.*?·\s*/, ''))}</span></div></div>`).join('') || '<p class="empty">등록된 요약 없음</p>';
   $('priceTile').innerHTML = `<div class="pricegrid">${['3', '2'].map(zone =>
     `<div class="pricebox ${zone === '3' ? 'primary' : ''}"><small>${zone}구역</small><strong>${money(latestPremium(zone).value)}</strong>${weeklyComparison(zone) ? changeHtml(zone) : '<span class="delta">전주 비교 자료 없음</span>'}</div>`).join('')}</div>
@@ -340,73 +340,88 @@ async function shareBlogger(id){
 
 // Date-specific share URLs reuse the existing published briefing data.
 const chatShareIcon = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></svg>';
-const chatShareButton = post => '<button type="button" class="chat-share-button" data-chat-share="'+esc(post.date)+'" title="'+esc(post.date+' 브리핑 공유')+'" aria-label="'+esc(post.date+' 브리핑 공유')+'">'+chatShareIcon+'</button>';
+const CHAT_OPINION_NOTE = '「조합원 대나무숲 · 개인 의견」\n아현뚜방 대화를 바탕으로 작성한 개인 논평입니다. 제기된 의혹은 확인된 사실과 구분해 읽어주세요.';
+const chatTypeName = type => type === 'satire' ? '조합원 대나무숲' : '브리핑';
+const chatTitle = (post, type) => type === 'satire' ? post.satire.split('\n')[0] : (post.title || '').replace(/^.*?·\s*/, '');
+const chatText = (post, type) => type === 'satire' ? post.satire.slice(post.satire.indexOf('\n')+1).trim() : post.summary;
+const chatId = (post,type) => type === 'satire' ? 'satire:'+post.date : post.id;
+const chatHas = (post,type) => Boolean(type==='satire' ? post.satire : post.summary);
+function markChatRead(post,type) {
+  if (!post || !chatHas(post,type)) return;
+  const id=chatId(post,type);
+  if(!seenIds.chat.includes(id)){seenIds.chat.push(id);saveSeen();}
+  newIds.chat?.delete(id);
+}
+function chatShareButton(post,type='briefing'){
+  return '<button type="button" class="chat-share-button" data-chat-share="'+esc(post.date)+'" data-chat-type="'+type+'" aria-label="'+esc(post.date+' '+chatTypeName(type)+' 공유')+'" title="'+esc(chatTypeName(type)+' 공유')+'">'+chatShareIcon+'</button>';
+}
 function chatBody(post) {
   return post.summary.split(/\n\n+/).map(block => {
     const [heading, ...body] = block.split('\n');
     return `<section class="brief-section ${/주요 공지 및 운영진 답변|운영진 직접 답변/.test(heading) ? 'response' : ''}"><h4>${esc(heading)}</h4><p>${linkedText(body.join('\n'))}</p></section>`;
   }).join('');
 }
-function chatDetail() {
-  return newestFirst(CHAT_POSTS).map(post => `<div class="chat-share-row"><details class="panel chat-brief">
-    <summary>${badgeIfNew('chat', post.id)}${esc(post.title)}</summary><time class="chat-date">${esc(post.date)}</time>
-    ${chatBody(post)}</details>${chatShareButton(post)}</div>`).join('') || '<p class="empty">등록된 톡방 요약이 없습니다.</p>';
+function chatArticleBody(post,type){
+  if(type==='briefing')return chatBody(post);
+  return '<div class="chat-opinion-note">'+esc(CHAT_OPINION_NOTE)+'</div><div class="chat-opinion-text">'+chatText(post,type).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')+'</div>';
 }
-function chatDayDetail(date) {
-  const post = CHAT_POSTS.find(item => item.date === date);
-  const nav = '<div class="chat-day-nav"><a href="#chat">다른 날짜 보기</a><button type="button" data-page="home">전체 대시보드 보기</button></div>';
-  if (!post) return '<p class="panel">해당 날짜의 브리핑이 없습니다.</p>'+nav;
-  return `<article class="panel chat-brief chat-day"><div class="chat-day-heading"><div><time class="chat-date" datetime="${esc(post.date)}">${esc(post.date.replaceAll('-', '.'))}</time><h3>${esc(post.title)}</h3></div>${chatShareButton(post)}</div>${chatBody(post)}</article>${nav}`;
+function chatActions(post,type,fold=false){
+  return '<div class="chat-article-actions"><button type="button" data-chat-share="'+esc(post.date)+'" data-chat-type="'+type+'">공유 · 복사</button>'+(fold?'<button type="button" data-chat-fold>접기 ↑</button>':'')+'</div>';
 }
-// Keep these previews grounded in the published briefing, including future dates.
-function chatSharePoints(post) {
-  const lines = post.summary.split('\n');
-  return (lines[0].trim() === '주요사항'
-    ? lines.filter(line => /^\s*[•·\-]\s+/.test(line)).map(line => line.replace(/^\s*[•·\-]\s+/, ''))
-    : lines.filter(line => /^\d+\.\s/.test(line)).map(line => line.replace(/^\d+\.\s*/, ''))).slice(0,3);
+function chatArticle(post,type,open=false){
+  const title=chatTitle(post,type);
+  return '<div class="chat-share-row chat-type-'+type+'"><details class="chat-brief chat-entry" data-chat-date="'+esc(post.date)+'" data-chat-type="'+type+'"'+(open?' open':'')+'><summary><span class="chat-type-label">'+chatTypeName(type)+'</span> '+badgeIfNew('chat',chatId(post,type))+esc(title)+'</summary><div class="chat-entry-body">'+chatArticleBody(post,type)+chatActions(post,type,true)+'</div></details>'+chatShareButton(post,type)+'</div>';
 }
-async function shareChatDay(date) {
-  const post = CHAT_POSTS.find(item => item.date === date);
-  if (!post) return;
-  const root = new URL('./', location.href);
-  const fallback = new URL(root.href); fallback.hash = 'chat/'+post.date;
-  const preview = new URL('briefing/'+post.date+'.html', root);
-  const title = '아현뚜방 브리핑 · '+post.date;
-  const points = chatSharePoints(post);
-  const message = title+'\n'+post.title.replace(/^.*?·\s*/, '')+'\n\n'+points.map(p => '• '+p).join('\n');
-  const dialog = $('pwaDialog'), body = $('pwaBody'), status = $('pwaStatus');
-  $('pwaTitle').textContent = post.date+' 브리핑 공유';
-  status.textContent = '공유 주소 확인 중';
-  body.innerHTML = '<p>해당 날짜의 주요 내용과 주소를 공유합니다.</p><p style="white-space:pre-line;font-size:13px">'+esc(message)+'</p><input class="pwa-link" id="chatShareUrl" readonly aria-label="날짜별 브리핑 공유 주소" value="'+esc(fallback.href)+'"><div class="pwa-buttons"><button type="button" id="chatShareText" disabled>주소 복사</button>'+(navigator.share?'<button type="button" id="chatShareNative" disabled style="display:inline-flex;align-items:center;justify-content:center;gap:6px"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" style="flex:none"><circle cx="12" cy="12" r="12" fill="#FEE500"/><path d="M12 5.8c-4.3 0-7.8 2.6-7.8 5.9 0 2.15 1.46 4.03 3.63 5.07L7 19.5l3.43-2.08c.51.08 1.03.12 1.57.12 4.3 0 7.8-2.6 7.8-5.84S16.3 5.8 12 5.8Z" fill="#3C1E1E"/></svg>카카오톡 등 공유</button>':'')+'</div>';
-  if (!dialog.open) dialog.showModal();
-  const field = $('chatShareUrl');
-  let url = fallback.href;
-  try {
-    const available = await Promise.race([fetch(preview.href, {method:'HEAD',cache:'no-cache'}).then(r => r.ok), new Promise(resolve => setTimeout(()=>resolve(false),1800))]);
-    if (available) url = preview.href;
-  } catch {}
-  if (!field.isConnected || $('chatShareUrl') !== field) return;
-  field.value = url;
-  status.textContent = '';
-  const copy = async (value) => {
-    try { await navigator.clipboard.writeText(value); status.textContent = '복사했습니다.'; }
-    catch {
-      if(value === url){field.focus();field.select();}
-      else {const area=document.createElement('textarea');area.className='pwa-link';area.readOnly=true;area.value=value;area.rows=8;body.prepend(area);area.focus();area.select();}
-      status.textContent = '선택된 내용을 직접 복사해 주세요.';
-    }
+function chatDetail(mode='all') {
+  const tabs=[['all','전체'],['briefing','브리핑'],['satire','조합원 대나무숲']];
+  const filters='<div class="chat-filter" role="group" aria-label="아현뚜방 글 분류">'+tabs.map(([id,label])=>'<button type="button" data-chat-filter="'+id+'" aria-pressed="'+(mode===id)+'">'+label+'</button>').join('')+'</div>';
+  const cards=newestFirst(CHAT_POSTS).map(post=>{
+    const types=['briefing','satire'].filter(type=>(mode==='all'||mode===type)&&chatHas(post,type));
+    if(!types.length)return '';
+    const dateLabel=post.title?.split(/\s*·\s*/)[0]||post.date.replaceAll('-','.');
+    return '<article class="chat-date-card"><time datetime="'+esc(post.date)+'">'+esc(dateLabel)+'</time>'+types.map(type=>chatArticle(post,type)).join('')+'</article>';
+  }).join('');
+  return filters+'<div class="chat-date-list">'+(cards||'<p class="empty">등록된 글이 없습니다.</p>')+'</div>';
+}
+function chatDayDetail(date,type='briefing') {
+  const post=CHAT_POSTS.find(item=>item.date===date);
+  const nav='<div class="chat-day-nav"><a href="#chat">다른 날짜 보기</a><button type="button" data-page="home">전체 대시보드 보기</button></div>';
+  if(!post||!chatHas(post,type))return '<p class="panel">해당 날짜의 글이 없습니다.</p>'+nav;
+  return '<article class="chat-date-card"><time datetime="'+esc(date)+'">'+esc(date.replaceAll('-','.'))+'</time>'+chatArticle(post,type,true)+'</article>'+nav;
+}
+async function shareChatDay(date,type='briefing') {
+  const post=CHAT_POSTS.find(item=>item.date===date);
+  if(!post||!chatHas(post,type))return;
+  const title=chatTitle(post,type);
+  const message='[아현뚜방 '+chatTypeName(type)+'] '+date+'\n'+title+'\n\n'+(type==='satire'?CHAT_OPINION_NOTE+'\n\n':'')+chatText(post,type);
+  const root=new URL('./',location.href),target=new URL(root);
+  target.hash=type==='satire'?'chat/satire/'+date:'chat/'+date;
+  const dialog=$('pwaDialog'),body=$('pwaBody'),status=$('pwaStatus');
+  $('pwaTitle').textContent=chatTypeName(type)+' 공유';
+  status.textContent='';
+  body.innerHTML='<p><strong>'+esc(title)+'</strong></p><textarea class="pwa-link chat-share-text" id="chatShareBody" readonly aria-label="공유할 글" rows="7">'+esc(message)+'</textarea><input class="pwa-link" id="chatShareUrl" readonly aria-label="글 공유 주소" value="'+esc(target.href)+'"><div class="pwa-buttons chat-share-actions"><button type="button" id="chatCopyLink">주소 복사</button><button type="button" id="chatCopyText">본문 복사</button>'+(navigator.share?'<button type="button" id="chatShareNative">공유하기</button>':'')+'</div>';
+  if(!dialog.open)dialog.showModal();
+  const field=$('chatShareUrl'),area=$('chatShareBody');
+  let url=target.href;
+  const copy=async(value,element)=>{
+    try{await navigator.clipboard.writeText(value);status.textContent='복사했습니다.'}
+    catch{element.focus();element.select();try{status.textContent=document.execCommand('copy')?'복사했습니다.':'선택된 내용을 직접 복사해 주세요.'}catch{status.textContent='선택된 내용을 직접 복사해 주세요.'}}
   };
-  const textButton = $('chatShareText'), nativeButton = $('chatShareNative');
-  textButton.disabled = false;
-  textButton.addEventListener('click', ()=>copy(message+'\n\n'+url));
-  if (nativeButton) {
-    nativeButton.disabled = false;
-    nativeButton.addEventListener('click', async () => {
-      try { await navigator.share({text:message,url}); }
-      catch(error) { if (error.name !== 'AbortError') status.textContent = '주소 복사로 공유해 주세요.'; }
-    });
+  $('chatCopyLink').onclick=()=>copy(url,field);
+  $('chatCopyText').onclick=()=>copy(message,area);
+  if($('chatShareNative'))$('chatShareNative').onclick=async()=>{
+    try{await navigator.share({title,text:message,url})}
+    catch(error){if(error.name!=='AbortError')status.textContent='주소 또는 본문을 복사해 공유해 주세요.'}
+  };
+  // Keep existing briefing preview URLs for rich Kakao link cards, with hash fallback.
+  if(type==='briefing'){
+    const preview=new URL('briefing/'+date+'.html',root);
+    try{const available=await Promise.race([fetch(preview.href,{method:'HEAD',cache:'no-cache'}).then(r=>r.ok),new Promise(resolve=>setTimeout(()=>resolve(false),1800))]);
+      if(available&&field.isConnected&&$('chatShareUrl')===field){url=preview.href;field.value=url;}
+    }catch{}
   }
 }
+
 function detailTrendChart(z){return '<div class="trend-wrap">'+trendChart(z,false)+'</div>';}
 
 function priceDetail(){let rows=['3','2'].map(z=>{let s=snapshot(z),p=DATA.price[z],latest=latestPremium(z);return `<section class="panel"><h3>북아현${z}구역 · 매물 프리미엄(P)</h3><div class="stats3"><div class="metric"><small>최저 P</small><strong>${money(s.min)}</strong></div><div class="metric accent"><small>평균 프리미엄</small><strong>${money(latest.value)}</strong></div><div class="metric"><small>최대 P</small><strong>${money(s.max)}</strong></div></div><div class="compare">${changeHtml(z)} · 최근 기록일 ${latest.date}</div><p class="source-date">조사 ${esc(PREMIUM_BASE_DATE.replaceAll('-', '.'))} · 등록 표본 ${s.count}건${premiumCollectionDelayed() ? ` · ${esc(PREMIUM_COLLECTION_STATUS.attemptDate.slice(5).replace('-', '.'))} 재수집 지연, 기존 자료 유지` : ''}</p><p class="daily-chart-note">${esc(p.collectionNote || "평형과 권리관계가 서로 다른 매물의 혼합 표본입니다. 전체 시장의 평균과 다를 수 있습니다.")}</p><div class="detail-trend"><h4>일별 평균 P 추이 · 최근 30일</h4>${detailTrendChart(z)}</div><p>${link(p.url,'네이버 부동산 매물 원문 ↗')}</p></section>`}).join('');let near=`<section class="panel"><h3>주변 아파트 최근 확인 실거래 · 전용 84㎡대</h3>${DATA.near.map(x=>`<div class="resultrow"><small>${esc(x.name)}</small><strong class="nearprice">${money(x.price)}</strong><div class="blurb">${esc(x.size)} · 계약 ${esc(x.date)} · ${esc(x.floor)} · ${esc(x.tradeType || (x.name.includes('라첼스')?'입주권 여부 별도 확인':'매매 실거래'))}</div>${link(x.url,'실거래 출처 ↗')}</div>`).join('')}<div class="footer">경희궁자이는 2단지, 마포래미안푸르지오는 2단지 기준입니다. 라첼스의 거래 유형은 각 거래의 출처 표기를 따릅니다. 신고·해제 반영에는 시차가 있을 수 있습니다.</div></section>`;return rows+near}
@@ -417,23 +432,24 @@ const routes = {
   hot: ['핫이슈', newsDetail],
   blogs: ['블로그', blogDetail, 'blogs'],
   prices: ['시세와 주변 실거래', priceDetail],
-  chat: ['아현뚜방 브리핑', chatDetail, 'chat']
+  chat: ['아현뚜방', chatDetail]
 };
 function renderRoute() {
   const page = location.hash.slice(1);
   const chatDay = /^chat\/(\d{4}-\d{2}-\d{2})$/.exec(page);
+  const satireDay = /^chat\/satire\/(\d{4}-\d{2}-\d{2})$/.exec(page);
   const blogMatch=/^blog\/([a-z0-9_-]+)$/.exec(page);
   const selectedBlogger=blogMatch?DATA.bloggers.find(b=>b.id===blogMatch[1]):null;
   const hotMatch=/^hot\/([a-z0-9_-]+)$/.exec(page);
   const selectedHot=hotMatch?approvedHotIssues().find(item=>item.id===hotMatch[1]):null;
-  const route = selectedBlogger ? [selectedBlogger.name,()=>bloggerDetail(selectedBlogger)] : chatDay ? ['아현뚜방 브리핑', () => chatDayDetail(chatDay[1])] : hotMatch ? ['핫이슈',()=>hotIssueDetail(hotMatch[1])] : Object.hasOwn(routes, page) ? routes[page] : null;
-  document.title = selectedBlogger ? selectedBlogger.name+' | 북아현3구역 블로그' : chatDay ? '아현뚜방 브리핑 · '+chatDay[1]+' | 북아현3구역' : selectedHot ? selectedHot.title+' | 북아현3구역 핫이슈' : '북아현3구역 브리핑 | 재개발 시세·소식 대시보드';
+  const route = selectedBlogger ? [selectedBlogger.name,()=>bloggerDetail(selectedBlogger)] : satireDay ? ['아현뚜방', () => chatDayDetail(satireDay[1], 'satire')] : chatDay ? ['아현뚜방 브리핑', () => chatDayDetail(chatDay[1])] : hotMatch ? ['핫이슈',()=>hotIssueDetail(hotMatch[1])] : Object.hasOwn(routes, page) ? routes[page] : null;
+  document.title = selectedBlogger ? selectedBlogger.name+' | 북아현3구역 블로그' : satireDay ? '조합원 대나무숲 · '+satireDay[1]+' | 북아현3구역' : chatDay ? '아현뚜방 브리핑 · '+chatDay[1]+' | 북아현3구역' : selectedHot ? selectedHot.title+' | 북아현3구역 핫이슈' : '북아현3구역 브리핑 | 재개발 시세·소식 대시보드';
   document.body.classList.toggle('view-home', !route);
   $('dashboard').hidden = Boolean(route);
   $('detail').hidden = !route;
-  $('detailChatLink').hidden = page !== 'chat' && !chatDay;
-  $('detail').classList.toggle('chat-route', page === 'chat' || Boolean(chatDay));
-  document.body.classList.toggle('view-chat-day', Boolean(chatDay));
+  $('detailChatLink').hidden = page !== 'chat' && !chatDay && !satireDay;
+  $('detail').classList.toggle('chat-route', page === 'chat' || Boolean(chatDay || satireDay));
+  document.body.classList.toggle('view-chat-day', Boolean(chatDay || satireDay));
   document.body.classList.toggle('view-blogger', Boolean(selectedBlogger));
   if (route) {
     if (page === 'seoul') newsMode = '서울 정비사업';
@@ -448,9 +464,9 @@ function renderRoute() {
       bloggerPosts(selectedBlogger).forEach(p=>seen.add(p.url));
       seenIds.blogs=[...seen];saveSeen();
     }
-    if (chatDay) {
-      const post = CHAT_POSTS.find(item => item.date === chatDay[1]);
-      if (post && !seenIds.chat.includes(post.id)) { seenIds.chat.push(post.id); saveSeen(); }
+    if (chatDay || satireDay) {
+      markChatRead(CHAT_POSTS.find(item => item.date === (chatDay || satireDay)[1]), satireDay ? 'satire' : 'briefing');
+      $('detailContent').querySelector('summary .new-flag')?.remove();
     }
   } else {
     $('detailContent').replaceChildren();
@@ -465,8 +481,20 @@ document.addEventListener('click', event => {
   if(hotShare){shareHotIssue(hotShare.dataset.hotShare);return}
   const blogShare=event.target.closest('[data-blog-share]');
   if(blogShare){shareBlogger(blogShare.dataset.blogShare);return}
+  const chatFilter = event.target.closest('[data-chat-filter]');
+  if (chatFilter) {
+    const mode=chatFilter.dataset.chatFilter;
+    if (['all','briefing','satire'].includes(mode)) $('detailContent').innerHTML=chatDetail(mode);
+    return;
+  }
   const share = event.target.closest('[data-chat-share]');
-  if (share) { shareChatDay(share.dataset.chatShare); return; }
+  if (share) { shareChatDay(share.dataset.chatShare, share.dataset.chatType || 'briefing'); return; }
+  const fold=event.target.closest('[data-chat-fold]');
+  if (fold) {
+    const detail=fold.closest('details.chat-brief');
+    if(detail){detail.open=false;detail.querySelector('summary').scrollIntoView({block:'start'});}
+    return;
+  }
   const navigation = event.target.closest('[data-page]');
   if (navigation) {
     const page = navigation.dataset.page;
@@ -511,6 +539,10 @@ briefingContainer.addEventListener('click', event => {
   });
   brief.open = shouldOpen;
   if (!shouldOpen) return;
+  if(brief.dataset.chatDate){
+    markChatRead(CHAT_POSTS.find(p=>p.date===brief.dataset.chatDate),brief.dataset.chatType);
+    summary.querySelector('.new-flag')?.remove();
+  }
   brief.querySelectorAll('img[data-src]').forEach(img=>{img.src=img.dataset.src;img.removeAttribute('data-src')});
   requestAnimationFrame(() => requestAnimationFrame(() => {
     if (navigation !== briefingNavigation || !brief.isConnected || !brief.open) return;

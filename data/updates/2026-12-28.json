@@ -297,6 +297,47 @@
           "publicScreenVerified": true
         }
       ]
+    },
+    "satire": {
+      "asOf": "2026-12-28T09:25:29+09:00",
+      "source": "사용자가 이 대화에 제공한 최종 원문 4편 및 해당 날짜 브리핑 대조",
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "title": "재개발판에서는 공부하면서 돈도 받을 수 있음?"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "재개발판에서 가짜뉴스가 만들어지는 과정이 참 신기함."
+        },
+        {
+          "date": "2026-12-26",
+          "title": "재개발 조합원한테 알바비 얼마 받냐고 물어보면 안 되는 이유."
+        },
+        {
+          "date": "2026-12-27",
+          "title": "재개발 조합임원 자리가 얼마나 맛있길래?"
+        }
+      ],
+      "newCount": 4,
+      "dailyTotal": 4,
+      "complete": true,
+      "files": [
+        "index.html",
+        "assets/app.js",
+        "assets/styles.css",
+        "sw.js",
+        "data/chat/2026-12-24.json",
+        "data/chat/2026-12-25.json",
+        "data/chat/2026-12-26.json",
+        "data/chat/2026-12-27.json"
+      ],
+      "githubSaved": true,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "reason": "원문 4편 등록 및 동일 날짜 브리핑 보존, 개별 공유·주소·본문 복사·NEW, 캐시 갱신. 배포 검증 대기.",
+      "resumeAt": "저장값 재조회 및 GitHub Pages 배포·공개 화면 검증",
+      "backupCommit": "50eb64f704a5906ea7e0e4c03c4c68dc9820997a"
     }
   },
   "deploymentVerified": true,
