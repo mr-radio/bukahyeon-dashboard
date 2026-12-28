@@ -369,6 +369,31 @@
           "verification": "공개 수정 파일 4개의 Git blob SHA 동일. 모바일 390px에서 대나무숲 4편에 새 AI 생성 안내문 표시, 본문 복사 실제 클립보드 반영, 27일 말미 출처 표기 일치, 브리핑 미적용 및 오류 없음 확인. 기존 브리핑 38편과 대나무숲 본문 보존(27일 말미 출처 문구만 변경). 방문 집계 스크립트 차단.",
           "resumeAt": null
         }
+      ],
+      "uiUpdates": [
+        {
+          "asOf": "2026-12-28T09:54:48+09:00",
+          "scope": "대나무숲 개별 링크 전용 공유",
+          "newCount": 0,
+          "correctedCount": 0,
+          "complete": true,
+          "files": [
+            "assets/app.js",
+            "index.html",
+            "sw.js",
+            "data/updates/2026-12-28.json"
+          ],
+          "backupCommit": "c3c74dee90416c4aecaaf8ba746d8ce577c2de41",
+          "dataCommit": "f2bfe2662cf634c01c2979917ef349e3291a71db",
+          "githubSaved": true,
+          "deploymentVerified": true,
+          "publicScreenVerified": true,
+          "mobileVerified": true,
+          "status": "success",
+          "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52198133175",
+          "verification": "공개 수정 파일 3개의 Git blob SHA 일치. 모바일 390px에서 대나무숲 4편의 본문 복사 영역 제거, 주소 실제 클립보드 복사, 공유 API에 URL만 전달(실제 외부 메시지 발송 없이 모의 검증), 각각의 직접 링크에서 해당 글 및 AI 안내문 열림, 브리핑 본문 복사 및 기존 공유 데이터 유지, 가로 넘침·페이지 오류 없음 확인. 게시물 데이터 미변경. 방문 집계 차단.",
+          "resumeAt": null
+        }
       ]
     }
   },
