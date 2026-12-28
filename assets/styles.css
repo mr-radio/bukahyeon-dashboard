@@ -405,11 +405,6 @@ body.view-home .wrap {height: 100svh; min-height: 0;}
 .detail .hot-issue-route-actions a{color:var(--green);text-decoration:none}
 
 /* 아현뚜방 — combined date cards, based on the approved preview. */
-.detail .chat-filter{display:flex;align-items:center;padding:4px;border-radius:13px;background:#e5ede8;gap:3px;margin:0 0 16px}
-.detail .chat-filter button{flex:1;min-width:0;border:0;background:transparent;padding:9px 4px;font:inherit;font-size:clamp(12px,3.5vw,14px);font-weight:700;color:#556a61;border-radius:10px;white-space:nowrap;cursor:pointer;line-height:1.35}
-.detail .chat-filter button:last-child{flex:1.65}
-.detail .chat-filter button[aria-pressed=true]{color:#fff;background:#174a3c;box-shadow:0 2px 4px #193e311c}
-.detail .chat-filter button:last-child[aria-pressed=true]{background:#974320}
 .detail .chat-date-card{border:1px solid #dce5de;border-radius:16px;background:#fff;box-shadow:0 2px 4px #23433305;margin:0 0 13px;padding:10px 12px 0;min-width:0;overflow:hidden}
 .detail .chat-date-card>time{display:block;color:#546d63;font-size:13px;font-weight:700;margin:0 1px 2px}
 .detail .chat-date-card>.chat-share-row+.chat-share-row{border-top:1px solid #e7ece8}
@@ -417,18 +412,11 @@ body.view-home .wrap {height: 100svh; min-height: 0;}
 .detail .chat-date-card .chat-entry>summary{margin:0;padding:12px 37px 12px 0;font-size:15.5px;line-height:1.55;min-height:52px;font-weight:700;cursor:pointer;word-break:keep-all;overflow-wrap:anywhere}
 .detail .chat-type-label{display:inline-block;font-size:11px;font-weight:750;background:#e6f3ed;color:#155344;border-radius:6px;padding:2px 6px;vertical-align:1px;white-space:nowrap;margin:0 4px 1px 0}
 .detail .chat-type-briefing .chat-entry>summary{color:#174a3c}
-.detail .chat-type-satire .chat-entry>summary{color:#974320}
-.detail .chat-type-satire .chat-type-label{color:#9e441e;background:#fff0df}
-.detail .chat-type-satire .chat-share-button{color:#9e4926}
 .detail .chat-date-card .chat-share-row>.chat-share-button{right:0;top:8px;min-height:36px}
-.detail .chat-type-satire .chat-share-button:hover{background:#fff0df}
 .detail .chat-entry-body{padding:0 3px 14px;font-size:15px;line-height:1.78;color:#1c302a}
-.detail .chat-opinion-note{white-space:pre-line;background:#fff5e9;color:#813918;border-radius:9px;padding:11px;margin:0 0 16px;font-size:12px;line-height:1.55}
-.detail .chat-opinion-text p{white-space:pre-line;margin:0 0 15px;line-height:1.78;font-size:15.5px}
-.detail .chat-opinion-text p:last-of-type{font-weight:700}
 .detail .chat-article-actions{display:flex;gap:8px;margin-top:12px}
 .detail .chat-article-actions button{flex:1;border:0;border-radius:10px;background:#edf4ef;color:#184c3d;padding:10px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
 .chat-share-text{width:100%;box-sizing:border-box;resize:vertical;min-height:120px;font:inherit;font-size:13px;white-space:pre-wrap;margin:6px 0 10px}
 .chat-share-actions{display:flex;flex-wrap:wrap;gap:6px}
 .chat-share-actions button{flex:1;min-width:84px;white-space:nowrap}
-@media(max-width:365px){.detail .chat-date-card{padding-left:9px;padding-right:9px}.detail .chat-date-card .chat-entry>summary{font-size:14px}.detail .chat-filter button{font-size:12px}}
+@media(max-width:365px){.detail .chat-date-card{padding-left:9px;padding-right:9px}.detail .chat-date-card .chat-entry>summary{font-size:14px}}

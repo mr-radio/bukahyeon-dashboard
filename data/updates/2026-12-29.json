@@ -240,5 +240,41 @@
     "최근소식 공개 카페 미확인 원문",
     "북아현3구역 및 2구역 프리미엄 신규 집계"
   ],
-  "resumeAt": "공개 카페 원문 및 집계 허용 프리미엄 자료 확보 후 해당 항목부터 재개"
+  "resumeAt": "공개 카페 원문 및 집계 허용 프리미엄 자료 확보 후 해당 항목부터 재개",
+  "maintenance": [
+    {
+      "asOf": "2026-12-29T06:48:04.481+09:00",
+      "scope": "조합원 대나무숲 공개 종료",
+      "removedCount": 5,
+      "dates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28"
+      ],
+      "briefingPreservedCount": 39,
+      "files": [
+        "data/chat/2026-12-24.json",
+        "data/chat/2026-12-25.json",
+        "data/chat/2026-12-26.json",
+        "data/chat/2026-12-27.json",
+        "data/chat/2026-12-28.json",
+        "index.html",
+        "assets/app.js",
+        "assets/styles.css",
+        "sw.js",
+        "scripts/generate_chat_previews.py",
+        "satire/2026-12-24.html",
+        "satire/2026-12-25.html",
+        "satire/2026-12-26.html",
+        "satire/2026-12-27.html",
+        "satire/2026-12-28.html"
+      ],
+      "baseCommit": "9b05e7bb13a44dbeccd7d5451df9f404f6d3eb74",
+      "validation": "브리핑 39건의 전체 객체 및 렌더링 HTML 동일, 변경 날짜 JSON 일치, JS 및 Python 구문 검증. 배포 및 공개 화면 검증 대기.",
+      "deploymentVerified": false,
+      "publicScreenVerified": false
+    }
+  ]
 }
