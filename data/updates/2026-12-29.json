@@ -272,9 +272,14 @@
         "satire/2026-12-28.html"
       ],
       "baseCommit": "9b05e7bb13a44dbeccd7d5451df9f404f6d3eb74",
-      "validation": "브리핑 39건의 전체 객체 및 렌더링 HTML 동일, 변경 날짜 JSON 일치, JS 및 Python 구문 검증. 배포 및 공개 화면 검증 대기.",
-      "deploymentVerified": false,
-      "publicScreenVerified": false
+      "validation": "브리핑 39건의 객체·카드 HTML 동일, 변경 날짜 JSON 일치 및 공개 JSON 5건 대나무숲 필드 없음, JS 및 Python 구문 검증. Pages 배포 완료, 모바일 390px 홈·목록 가로 넘침 없음, 필터 및 대나무숲 미표시, 기존 브리핑 공유 주소·본문 복사 버튼·직접 링크·자동 접기 정상, 과거 해시 링크 목록 이동, 기존 대나무숲 공유 페이지 5개 HTTP 404 확인. 실제 기기 PWA 설치 및 외부 공유 전송은 미실행.",
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
+      "verifiedAt": "2026-12-29T06:50:03.666+09:00",
+      "githubSaved": true,
+      "dataCommit": "6bffb719db69321f8beeba60a628b7a26c31faca",
+      "mobileVerified": true,
+      "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52392663186"
     }
   ]
 }
