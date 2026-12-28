@@ -403,8 +403,9 @@ async function shareChatDay(date,type='briefing') {
   $('chatCopyLink').onclick=()=>copy(url,field);
   if($('chatCopyText'))$('chatCopyText').onclick=()=>copy(message,area);
   if($('chatShareNative'))$('chatShareNative').onclick=async()=>{
-    try{await navigator.share({title,text:message,url})}
-    catch(error){if(error.name!=='AbortError')status.textContent='주소 또는 본문을 복사해 공유해 주세요.'}
+    // Share the URL alone so Android/Kakao do not prioritize the article text.
+    try{await navigator.share({url})}
+    catch(error){if(error.name!=='AbortError')status.textContent='주소를 복사해 공유해 주세요.'}
   };
   // Keep existing briefing preview URLs for rich Kakao link cards, with hash fallback.
   if(type==='briefing'){

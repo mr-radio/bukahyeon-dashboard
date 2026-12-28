@@ -280,6 +280,20 @@
       "dataCommit": "6bffb719db69321f8beeba60a628b7a26c31faca",
       "mobileVerified": true,
       "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52392663186"
+    },
+    {
+      "asOf": "2026-12-29T06:51:17.707+09:00",
+      "scope": "아현뚜방 브리핑 링크 공유 수정",
+      "files": [
+        "assets/app.js",
+        "index.html",
+        "sw.js"
+      ],
+      "briefingPreservedCount": 39,
+      "baseCommit": "d3c86647e57a9816192d8198ee892c6406284963",
+      "validation": "공유하기 웹 공유 payload URL만 포함, 주소·본문 복사 기능 보존, CHAT_POSTS 39건 완전 동일 및 JS 구문 검증. 공개 배포 검증 대기.",
+      "deploymentVerified": false,
+      "publicScreenVerified": false
     }
   ]
 }
