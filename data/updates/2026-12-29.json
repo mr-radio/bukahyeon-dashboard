@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-29",
+  "timezone": "Asia/Seoul",
+  "asOf": "2026-12-29T06:26:46+09:00",
+  "items": {
+    "news": {
+      "asOf": "2026-12-29T06:26:46+09:00",
+      "githubSaved": true,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
+      "correctedCount": 0,
+      "files": [
+        "index.html"
+      ],
+      "newCount": 2,
+      "dailyTotal": 2,
+      "counts": {
+        "news": 1,
+        "blog": 1,
+        "cafe": 0
+      },
+      "complete": false,
+      "dataCommit": "0e85d41e5ee97cceff12c5643bc836271b139afd",
+      "addedURLs": [
+        "https://www.newsis.com/view/NISX20261228_0003926226",
+        "https://m.blog.naver.com/buk3story/224533877997"
+      ],
+      "reason": "네이버 뉴스·블로그·카페 관련 검색 결과와 원문 대조. 신년사 및 예상 공정표 2건 등록. 미확인 카페 원문과 매물 광고 제외.",
+      "resumeAt": "공개 카페 원문 확인 가능한 자료 재조사"
+    },
+    "blogs": {
+      "asOf": "2026-12-29T06:26:46+09:00",
+      "githubSaved": true,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
+      "correctedCount": 0,
+      "files": [
+        "index.html"
+      ],
+      "newCount": 3,
+      "dailyTotal": 3,
+      "complete": true,
+      "counts": {
+        "ahyeonddu": 0,
+        "philipcommunications": 0,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 0,
+        "joyland7499": 3
+      },
+      "dataCommit": "ce4c47585fbc4a533ebb3f30587ff3f9181b3faa",
+      "addedURLs": [
+        "https://m.blog.naver.com/joyland7499/224533961403",
+        "https://m.blog.naver.com/joyland7499/224533942424",
+        "https://m.blog.naver.com/joyland7499/224533365768"
+      ],
+      "reason": "지정 6곳 목록 및 해당 카테고리를 확인. 부동산랜드북아현 원문 3개 신규 등록."
+    },
+    "seoul": {
+      "asOf": "2026-12-29T06:26:46+09:00",
+      "githubSaved": true,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
+      "correctedCount": 0,
+      "files": [
+        "index.html"
+      ],
+      "newCount": 9,
+      "dailyTotal": 9,
+      "complete": true,
+      "dataCommit": "542c66f0335e19db3f14c305e863ef07e039ab3e",
+      "addedURLs": [
+        "https://www.greened.kr/news/articleView.html?idxno=358795",
+        "https://www.kukinews.com/article/view/kuk202612280165?mtm_campaign=naver",
+        "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241345262940764",
+        "https://www.newsis.com/view/NISX20261228_0003925897",
+        "https://www.news1.kr/realestate/general/6399749",
+        "https://www.cnbizm.com/news/articleView.html?idxno=326224",
+        "https://biz.heraldcorp.com/article/10982162?ref=naver",
+        "https://www.idaegu.co.kr/news/articleView.html?idxno=569708",
+        "https://www.sedaily.com/article/20131760?ref=naver"
+      ],
+      "reason": "네이버 뉴스 최신순·관련도순 및 원문 대조, 중복과 북아현 기사 제외."
+    },
+    "chat": {
+      "asOf": "2026-12-29T06:26:46+09:00",
+      "githubSaved": true,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
+      "correctedCount": 0,
+      "files": [
+        "index.html",
+        "data/chat/2026-12-28.json",
+        "briefing/2026-12-28.html"
+      ],
+      "date": "2026-12-28",
+      "newCount": 1,
+      "dailyTotal": 1,
+      "complete": true,
+      "dataCommit": "93b9f54fd71155e588f1e9cf8a0f68eafdbdba57",
+      "sourceSavedAt": "2026-12-29T06:10:37+09:00",
+      "sourceEnd": "2026-12-29T00:22:00+09:00",
+      "cutoff": "2026-12-28T23:59:59+09:00",
+      "lastIncluded": "2026-12-28T22:11:00+09:00",
+      "reason": "기기 최신 내보내기 원문의 대상일 전체를 발언 경계 단위로 확인. 주요사항 5개와 상세 12개 주제. 의혹과 반론, 확인 여부 분리. JSON 및 CHAT_POSTS 일치."
+    },
+    "satire": {
+      "asOf": "2026-12-29T06:26:46+09:00",
+      "githubSaved": true,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
+      "correctedCount": 0,
+      "files": [
+        "index.html",
+        "data/chat/2026-12-28.json",
+        "satire/2026-12-28.html"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "title": "총회 참석비, 대체 누가 누구한테 주는 돈임?"
+        }
+      ],
+      "newCount": 1,
+      "dailyTotal": 1,
+      "complete": true,
+      "dataCommit": "93b9f54fd71155e588f1e9cf8a0f68eafdbdba57",
+      "reason": "28일 전체 원문 기반 총회 참석비 관련 논평. 가정 계산 및 미확인 사례 명시, AI 생성 고지. 공유 주소와 본문 분리."
+    },
+    "nearby": {
+      "asOf": "2026-12-29T06:23:13+09:00",
+      "githubSaved": true,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
+      "correctedCount": 0,
+      "files": [
+        "index.html"
+      ],
+      "newCount": 0,
+      "dailyTotal": 0,
+      "complete": true,
+      "sourceDate": "2026-12-28",
+      "trades": [
+        {
+          "name": "경희궁자이 2단지",
+          "price": 27.5,
+          "size": "84.61㎡",
+          "date": "2026-11-02",
+          "floor": "21층",
+          "url": "https://www.jipgam.kr/seoul/apt/11110-2445",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-29",
+          "collectionNote": "12월 29일 확인(자료 기준 12월 28일까지 공개된 신고자료). 기존 비교 단지 전용 84㎡대 최신 계약과 해제 여부에 변동 없음."
+        },
+        {
+          "name": "마포래미안푸르지오 2단지",
+          "price": 26.65,
+          "size": "84.60㎡",
+          "date": "2026-09-29",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/11440-5406",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-29",
+          "collectionNote": "12월 29일 확인(자료 기준 12월 28일까지 공개된 신고자료). 기존 비교 단지 전용 84㎡대 최신 계약과 해제 여부에 변동 없음."
+        },
+        {
+          "name": "마포자이힐스테이트 라첼스",
+          "price": 31.5,
+          "size": "84.99㎡",
+          "date": "2026-12-04",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html",
+          "tradeType": "입주권",
+          "checkedAt": "2026-12-29",
+          "collectionNote": "12월 29일 확인(자료 기준 12월 28일까지 공개된 신고자료). 기존 비교 단지 전용 84㎡대 최신 계약과 해제 여부에 변동 없음."
+        }
+      ],
+      "dataCommit": "57f5db68fa3bb6efd288c7b2660e7ebdabe7eab9",
+      "reason": "집감 12월 28일까지 공개된 신고자료의 세 단지 실제 계약일, 면적, 층, 유형, 금액 및 해제 여부 확인. 변경 없음."
+    },
+    "premium3": {
+      "asOf": "2026-12-29T06:23:13+09:00",
+      "githubSaved": true,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
+      "correctedCount": 0,
+      "files": [
+        "index.html",
+        "data/updates/2026-12-29.json"
+      ],
+      "newCount": 0,
+      "dailyTotal": 0,
+      "complete": false,
+      "status": "failed_preserved",
+      "scope": "not_updated",
+      "surveyDate": "2026-12-25",
+      "previousSampleCount": 41,
+      "previousAverage": 10.597560975609756,
+      "previousMin": 9.2,
+      "previousMax": 12,
+      "source": "https://naver.me/G6RJIqgQ",
+      "dataCommit": "57f5db68fa3bb6efd288c7b2660e7ebdabe7eab9",
+      "reason": "12월 29일 별도 공개 프리미엄 통계를 검색했으나 북아현3구역의 당일 검증 가능한 집계 자료를 확인하지 못했습니다. 기존 네이버페이 부동산의 자동화 수단 매물 수집·재가공 제한으로 이전 조사일과 시세를 유지합니다.",
+      "resumeAt": "집계·공개 허용 네이버 매물 자료 또는 사용자 직접 확인 집계 확보 후 재개. 미조사일 비움."
+    },
+    "premium2": {
+      "asOf": "2026-12-29T06:23:13+09:00",
+      "githubSaved": true,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
+      "correctedCount": 0,
+      "files": [
+        "index.html",
+        "data/updates/2026-12-29.json"
+      ],
+      "newCount": 0,
+      "dailyTotal": 0,
+      "complete": false,
+      "status": "failed_preserved",
+      "scope": "not_updated",
+      "surveyDate": "2026-12-25",
+      "previousSampleCount": 29,
+      "previousAverage": 13.161034482758621,
+      "previousMin": 12,
+      "previousMax": 17,
+      "source": "https://naver.me/5c87plL3",
+      "dataCommit": "57f5db68fa3bb6efd288c7b2660e7ebdabe7eab9",
+      "reason": "12월 29일 별도 공개 프리미엄 통계를 검색했으나 북아현2구역의 당일 검증 가능한 집계 자료를 확인하지 못했습니다. 기존 네이버페이 부동산의 자동화 수단 매물 수집·재가공 제한으로 이전 조사일과 시세를 유지합니다.",
+      "resumeAt": "집계·공개 허용 네이버 매물 자료 또는 사용자 직접 확인 집계 확보 후 재개. 미조사일 비움."
+    }
+  },
+  "deploymentVerified": true,
+  "publicScreenVerified": true,
+  "mobileVerified": true,
+  "verifiedAt": "2026-12-29T06:26:46+09:00",
+  "verifiedCommit": "57f5db68fa3bb6efd288c7b2660e7ebdabe7eab9",
+  "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52388489675",
+  "verification": "최종 화면 데이터 커밋 Pages 성공. 공개 HTML Git blob SHA와 main 일치. 모바일 390px 가로 넘침 없음, 홈 신규 표시, 최근소식·서울 정비사업·지정 블로그 신규 글, 두 글 초기 접힘·자동 접기·필터·직접 공유 주소 및 복사, AI 고지, 날짜 JSON, 시세 상세 2개 그래프·재수집 지연·3개 실거래 확인. 테스트 방문 집계 요청 차단. 실제 기기 PWA 설치·외부 공유 전송 미실행. 기존 PWA 메타 경고 외 새로운 실행 오류 확인되지 않음.",
+  "incomplete": [
+    "최근소식 공개 카페 미확인 원문",
+    "북아현3구역 및 2구역 프리미엄 신규 집계"
+  ],
+  "resumeAt": "공개 카페 원문 및 집계 허용 프리미엄 자료 확보 후 해당 항목부터 재개"
+}
