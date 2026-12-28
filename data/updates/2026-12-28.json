@@ -343,7 +343,33 @@
       "dataCommit": "5abe65c228a5dd88d0cfe03a03b96b2fdea40ffe",
       "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52195112182",
       "status": "success",
-      "verification": "공개 8개 데이터·코드 파일의 Git blob SHA 일치. 모바일 390px에서 기존 브리핑 38편과 대나무숲 4편, 전체 기본 탭·브리핑/대나무숲 필터·초기 접힘·자동 접기·독립 NEW·개별 주소 및 본문 복사·공유 후 열림 유지·두 유형 직접 주소·홈 복귀·2×2 카드 및 가로 넘침 없음 확인. PWA v17 캐시 생성 확인. 기존 11/27 미리보기 주소 및 공유 보존. 12/27 미리보기 HTML은 변경 전부터 없으므로 기존 #chat/날짜 링크로 대체. 테스트 중 방문 집계 차단, 페이지 오류 없음. 실제 기기 설치 및 외부 앱 전송은 미실행."
+      "verification": "공개 8개 데이터·코드 파일의 Git blob SHA 일치. 모바일 390px에서 기존 브리핑 38편과 대나무숲 4편, 전체 기본 탭·브리핑/대나무숲 필터·초기 접힘·자동 접기·독립 NEW·개별 주소 및 본문 복사·공유 후 열림 유지·두 유형 직접 주소·홈 복귀·2×2 카드 및 가로 넘침 없음 확인. PWA v17 캐시 생성 확인. 기존 11/27 미리보기 주소 및 공유 보존. 12/27 미리보기 HTML은 변경 전부터 없으므로 기존 #chat/날짜 링크로 대체. 테스트 중 방문 집계 차단, 페이지 오류 없음. 실제 기기 설치 및 외부 앱 전송은 미실행.",
+      "corrections": [
+        {
+          "asOf": "2026-12-28T09:42:34+09:00",
+          "scope": "AI 생성 글 출처 고지",
+          "newCount": 0,
+          "correctedCount": 4,
+          "complete": true,
+          "files": [
+            "assets/app.js",
+            "index.html",
+            "sw.js",
+            "data/chat/2026-12-27.json",
+            "data/updates/2026-12-28.json"
+          ],
+          "backupCommit": "4472787d8c8cf44a48d3641fd6703af17c671dea",
+          "dataCommit": "bd58ec4b97dffdfacfb5e304453e70f2f3611018",
+          "githubSaved": true,
+          "deploymentVerified": true,
+          "publicScreenVerified": true,
+          "mobileVerified": true,
+          "status": "success",
+          "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52196636790",
+          "verification": "공개 수정 파일 4개의 Git blob SHA 동일. 모바일 390px에서 대나무숲 4편에 새 AI 생성 안내문 표시, 본문 복사 실제 클립보드 반영, 27일 말미 출처 표기 일치, 브리핑 미적용 및 오류 없음 확인. 기존 브리핑 38편과 대나무숲 본문 보존(27일 말미 출처 문구만 변경). 방문 집계 스크립트 차단.",
+          "resumeAt": null
+        }
+      ]
     }
   },
   "deploymentVerified": true,
