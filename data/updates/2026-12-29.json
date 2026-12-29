@@ -253,9 +253,14 @@
           "baseCommit": "bf44f567a8ad2fe09d919c1ae6c70049d1e2ebfd",
           "noticeSource": "https://fin.land.naver.com/articles/2670224786",
           "verification": "지정 링크의 공개 통계 화면 확인 시 /404.html로 이동. 네이버 부동산의 자동 수집·재가공 제한 안내를 고려해 개별 매물 일괄 수집은 하지 않음. 공개 검색 및 관련 자료에서 해당일 구역별 명시 프리미엄 집계 미확인. 기존 표본·평균·최저·최대·일별 이력과 대조하여 일치 확인.",
-          "deploymentVerified": false,
-          "publicScreenVerified": false,
-          "githubSaved": false
+          "deploymentVerified": true,
+          "publicScreenVerified": true,
+          "githubSaved": true,
+          "verifiedAt": "2026-12-29T10:14:30.433+09:00",
+          "dataCommit": "82e79b2d3d662a4f31722e139b62cfffd08d7b66",
+          "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52423288930",
+          "mobileVerified": true,
+          "validation": "시세 재수집 상태와 작업 기록만 갱신. GitHub 저장본 및 Pages 공개 HTML·작업 기록의 blob SHA 일치. 모바일 390px 2×2 홈과 상세 금액·표본 수·12월 25일 조사일·12월 29일 재수집 지연 표시 확인. 홈 14일 그래프 14점·13선, 구역별 30일 그래프 29점·27선, 7일 전 대비·홈 복귀 정상. 방문자 집계 차단. 시세 미갱신."
         }
       ]
     },
@@ -334,9 +339,14 @@
           "baseCommit": "bf44f567a8ad2fe09d919c1ae6c70049d1e2ebfd",
           "noticeSource": "https://fin.land.naver.com/articles/2670224786",
           "verification": "지정 링크의 공개 통계 화면 확인 시 /404.html로 이동. 네이버 부동산의 자동 수집·재가공 제한 안내를 고려해 개별 매물 일괄 수집은 하지 않음. 공개 검색 및 관련 자료에서 해당일 구역별 명시 프리미엄 집계 미확인. 기존 표본·평균·최저·최대·일별 이력과 대조하여 일치 확인.",
-          "deploymentVerified": false,
-          "publicScreenVerified": false,
-          "githubSaved": false
+          "deploymentVerified": true,
+          "publicScreenVerified": true,
+          "githubSaved": true,
+          "verifiedAt": "2026-12-29T10:14:30.433+09:00",
+          "dataCommit": "82e79b2d3d662a4f31722e139b62cfffd08d7b66",
+          "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52423288930",
+          "mobileVerified": true,
+          "validation": "시세 재수집 상태와 작업 기록만 갱신. GitHub 저장본 및 Pages 공개 HTML·작업 기록의 blob SHA 일치. 모바일 390px 2×2 홈과 상세 금액·표본 수·12월 25일 조사일·12월 29일 재수집 지연 표시 확인. 홈 14일 그래프 14점·13선, 구역별 30일 그래프 29점·27선, 7일 전 대비·홈 복귀 정상. 방문자 집계 차단. 시세 미갱신."
         }
       ]
     }
