@@ -261,6 +261,35 @@
           "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52423288930",
           "mobileVerified": true,
           "validation": "시세 재수집 상태와 작업 기록만 갱신. GitHub 저장본 및 Pages 공개 HTML·작업 기록의 blob SHA 일치. 모바일 390px 2×2 홈과 상세 금액·표본 수·12월 25일 조사일·12월 29일 재수집 지연 표시 확인. 홈 14일 그래프 14점·13선, 구역별 30일 그래프 29점·27선, 7일 전 대비·홈 복귀 정상. 방문자 집계 차단. 시세 미갱신."
+        },
+        {
+          "asOf": "2026-12-29T10:30:25.368+09:00",
+          "scope": "connection_and_public_premium_statistics_recheck",
+          "source": "https://naver.me/G6RJIqgQ",
+          "status": "failed_preserved",
+          "complete": false,
+          "newCount": 0,
+          "correctedCount": 0,
+          "dailyTotal": 0,
+          "surveyDate": "2026-12-25",
+          "previousSurveyPreserved": true,
+          "previousSampleCount": 41,
+          "previousAverage": 10.597560975609756,
+          "previousMin": 9.2,
+          "previousMax": 12,
+          "reason": "12월 29일 북아현3구역 매물 페이지가 정상적으로 열렸습니다. 네이버페이 부동산의 자동 수집·재가공 제한으로 개별 매물을 집계하지 않았으며, 별도로 공개된 당일 프리미엄 통계도 확인되지 않아 12월 25일 조사값을 유지합니다.",
+          "noticeSource": "https://fin.land.naver.com/articles/2670224786",
+          "noticeCheckedAt": "2026-12-29T10:30:43.825+09:00",
+          "verification": "클라우드 브라우저에서 지정 링크의 구역명과 매물 탭을 확인함. 직전 오류가 발생한 원인은 확인되지 않음. 개별 매물 수집 없이 별도 공개 통계 및 제공 경로만 확인함. 기존 표본·일별 기록 대조 완료.",
+          "resumeAt": "집계와 공개가 허용된 네이버 부동산 표본 또는 직접 확인한 구역별 집계 자료 확보 후 재개.",
+          "files": [
+            "index.html",
+            "data/updates/2026-12-29.json"
+          ],
+          "baseCommit": "59c9b5c27e409c86fcd5b2e4473d9761aafcb75c",
+          "githubSaved": false,
+          "deploymentVerified": false,
+          "publicScreenVerified": false
         }
       ]
     },
@@ -347,6 +376,35 @@
           "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52423288930",
           "mobileVerified": true,
           "validation": "시세 재수집 상태와 작업 기록만 갱신. GitHub 저장본 및 Pages 공개 HTML·작업 기록의 blob SHA 일치. 모바일 390px 2×2 홈과 상세 금액·표본 수·12월 25일 조사일·12월 29일 재수집 지연 표시 확인. 홈 14일 그래프 14점·13선, 구역별 30일 그래프 29점·27선, 7일 전 대비·홈 복귀 정상. 방문자 집계 차단. 시세 미갱신."
+        },
+        {
+          "asOf": "2026-12-29T10:30:38.031+09:00",
+          "scope": "connection_and_public_premium_statistics_recheck",
+          "source": "https://naver.me/5c87plL3",
+          "status": "failed_preserved",
+          "complete": false,
+          "newCount": 0,
+          "correctedCount": 0,
+          "dailyTotal": 0,
+          "surveyDate": "2026-12-25",
+          "previousSurveyPreserved": true,
+          "previousSampleCount": 29,
+          "previousAverage": 13.161034482758621,
+          "previousMin": 12,
+          "previousMax": 17,
+          "reason": "12월 29일 북아현2구역 매물 페이지가 정상적으로 열렸습니다. 네이버페이 부동산의 자동 수집·재가공 제한으로 개별 매물을 집계하지 않았으며, 별도로 공개된 당일 프리미엄 통계도 확인되지 않아 12월 25일 조사값을 유지합니다.",
+          "noticeSource": "https://fin.land.naver.com/articles/2670224786",
+          "noticeCheckedAt": "2026-12-29T10:30:43.825+09:00",
+          "verification": "클라우드 브라우저에서 지정 링크의 구역명과 매물 탭을 확인함. 직전 오류가 발생한 원인은 확인되지 않음. 개별 매물 수집 없이 별도 공개 통계 및 제공 경로만 확인함. 기존 표본·일별 기록 대조 완료.",
+          "resumeAt": "집계와 공개가 허용된 네이버 부동산 표본 또는 직접 확인한 구역별 집계 자료 확보 후 재개.",
+          "files": [
+            "index.html",
+            "data/updates/2026-12-29.json"
+          ],
+          "baseCommit": "59c9b5c27e409c86fcd5b2e4473d9761aafcb75c",
+          "githubSaved": false,
+          "deploymentVerified": false,
+          "publicScreenVerified": false
         }
       ]
     }
