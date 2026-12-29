@@ -14,8 +14,8 @@
         "index.html"
       ],
       "dataCommit": "6ab383a1d5035c701c87093748cc9a1a81a7cf24",
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "counts": {
         "news": 1,
         "blog": 6,
@@ -44,8 +44,8 @@
         "index.html"
       ],
       "dataCommit": "f7e1aff011a10bd113bf5d01e037e8bc5f53917c",
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "counts": {
         "ahyeonddu": 0,
         "philipcommunications": 0,
@@ -72,7 +72,7 @@
         "index.html"
       ],
       "dataCommit": "b00c1fb88c6fc13b4075f769a70baa804cd16fae",
-      "deploymentVerified": false,
+      "deploymentVerified": true,
       "publicScreenVerified": false,
       "addedURLs": [
         "https://www.donga.com/news/Society/article/all/20261230/135287494/2",
@@ -99,8 +99,8 @@
         "briefing/2026-12-29.html"
       ],
       "dataCommit": "9bc8515d5759e4f98a1999d1a890ae0456a3997c",
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "date": "2026-12-29",
       "sourceSavedAt": "2026-12-30T06:07:48+09:00",
       "sourceEnd": "2026-12-30T00:42:00+09:00",
@@ -120,7 +120,7 @@
       "deploymentVerified": false,
       "publicScreenVerified": false,
       "status": "not_published",
-      "reason": "12월 29일 공개 종료 유지. 게시 및 복원하지 않음."
+      "reason": "12월 29일 공개 종료 유지. 게시 및 복원하지 않음. 공개 화면 브리핑 목록 유지 확인."
     },
     "nearby": {
       "asOf": "2026-12-30T06:21:06.101+09:00",
@@ -133,8 +133,8 @@
         "index.html"
       ],
       "dataCommit": "35b93042120a80ea51c3042a989c927f3f14521b",
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "sourceDate": "2026-12-29",
       "trades": [
         {
@@ -184,9 +184,9 @@
         "index.html",
         "data/updates/2026-12-30.json"
       ],
-      "dataCommit": null,
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "dataCommit": "7d0db13329bd44939364b6d39c19d8282585d6aa",
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "status": "failed_preserved",
       "scope": "not_updated",
       "surveyDate": "2026-12-25",
@@ -209,9 +209,9 @@
         "index.html",
         "data/updates/2026-12-30.json"
       ],
-      "dataCommit": null,
-      "deploymentVerified": false,
-      "publicScreenVerified": false,
+      "dataCommit": "7d0db13329bd44939364b6d39c19d8282585d6aa",
+      "deploymentVerified": true,
+      "publicScreenVerified": true,
       "status": "failed_preserved",
       "scope": "not_updated",
       "surveyDate": "2026-12-25",
@@ -224,13 +224,31 @@
       "resumeAt": "집계와 공개가 허용되는 네이버 자료 또는 사용자 직접 확인한 구역별 프리미엄 표본 확보 후 재개."
     }
   },
-  "deploymentVerified": false,
-  "publicScreenVerified": false,
-  "mobileVerified": false,
+  "deploymentVerified": true,
+  "publicScreenVerified": true,
+  "mobileVerified": true,
   "incomplete": [
     "최근소식 공개 카페 및 관련도순 추가 확인",
-    "북아현3구역·2구역 오늘자 프리미엄",
-    "최종 배포·공개 화면 검증"
+    "북아현3구역·2구역 오늘자 프리미엄"
   ],
-  "resumeAt": "공개 페이지 및 GitHub Actions 배포 확인"
+  "resumeAt": "공개 카페 및 관련도순 추가 원문 확인; 이후 구역별 프리미엄의 허용된 공개 자료 확보 시 재개",
+  "verifiedCommit": "7d0db13329bd44939364b6d39c19d8282585d6aa",
+  "verifiedAt": "2026-12-30T06:24:26.395+09:00",
+  "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52616430215",
+  "verification": {
+    "githubPages": "success",
+    "publicBlobSHA": "index, chat JSON, briefing HTML, initial update JSON all matched",
+    "mobileViewport": "390×844",
+    "home": "2×2, no horizontal overflow; updated date and price displayed",
+    "chat": "40 records, initial collapse, auto-fold, link and body copy, simulated share, direct link",
+    "prices": "3/2 district prior values and dates preserved; both detailed graphs and new nearby trade displayed",
+    "navigation": "news, blogs, chat, prices, home return",
+    "errors": [],
+    "notFullyTested": [
+      "서울 정비사업 탭 전체 화면 및 검색·필터·NEW 전수 검증",
+      "실제 기기 PWA 설치",
+      "실제 공유 전송(모의 호출만 검증)",
+      "외부 이미지·방문 집계 요청은 차단"
+    ]
+  }
 }
