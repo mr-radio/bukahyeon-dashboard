@@ -287,9 +287,14 @@
             "data/updates/2026-12-29.json"
           ],
           "baseCommit": "59c9b5c27e409c86fcd5b2e4473d9761aafcb75c",
-          "githubSaved": false,
-          "deploymentVerified": false,
-          "publicScreenVerified": false
+          "githubSaved": true,
+          "deploymentVerified": true,
+          "publicScreenVerified": true,
+          "verifiedAt": "2026-12-29T10:34:00.836+09:00",
+          "dataCommit": "8ed75141a7bc78084c127f62fc4b4929fe5b2186",
+          "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52425819587",
+          "mobileVerified": true,
+          "validation": "GitHub Pages 배포 성공. 공개 HTML과 작업 기록을 저장본과 대조하여 일치 확인. 모바일 390px 홈 2×2 배치 및 시세 상세 금액·표본·조사일·지연 표시, 홈 14일 및 상세 30일 그래프의 점과 연결선, 홈 복귀 정상. 방문 통계 요청 차단. 신규 시세 없음."
         }
       ]
     },
@@ -402,9 +407,14 @@
             "data/updates/2026-12-29.json"
           ],
           "baseCommit": "59c9b5c27e409c86fcd5b2e4473d9761aafcb75c",
-          "githubSaved": false,
-          "deploymentVerified": false,
-          "publicScreenVerified": false
+          "githubSaved": true,
+          "deploymentVerified": true,
+          "publicScreenVerified": true,
+          "verifiedAt": "2026-12-29T10:34:00.836+09:00",
+          "dataCommit": "8ed75141a7bc78084c127f62fc4b4929fe5b2186",
+          "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52425819587",
+          "mobileVerified": true,
+          "validation": "GitHub Pages 배포 성공. 공개 HTML과 작업 기록을 저장본과 대조하여 일치 확인. 모바일 390px 홈 2×2 배치 및 시세 상세 금액·표본·조사일·지연 표시, 홈 14일 및 상세 30일 그래프의 점과 연결선, 홈 복귀 정상. 방문 통계 요청 차단. 신규 시세 없음."
         }
       ]
     }
