@@ -228,6 +228,34 @@
           ],
           "publicScreenVerified": false,
           "source": "https://naver.me/G6RJIqgQ"
+        },
+        {
+          "asOf": "2026-12-29T10:11:59.452+09:00",
+          "scope": "public_premium_statistics_retry",
+          "source": "https://naver.me/G6RJIqgQ",
+          "status": "failed_preserved",
+          "complete": false,
+          "newCount": 0,
+          "correctedCount": 0,
+          "dailyTotal": 0,
+          "surveyDate": "2026-12-25",
+          "previousSurveyPreserved": true,
+          "previousSampleCount": 41,
+          "previousAverage": 10.597560975609756,
+          "previousMin": 9.2,
+          "previousMax": 12,
+          "reason": "12월 29일 북아현3구역 링크가 확인용 브라우저에서 오류 페이지로 이동했습니다. 당일 프리미엄 공개 집계를 확인하지 못해 12월 25일 조사값을 유지합니다.",
+          "resumeAt": "해당 구역의 집계·공개가 허용된 네이버 부동산 프리미엄 표본 또는 직접 확인한 집계 자료 확보 후 재개.",
+          "files": [
+            "index.html",
+            "data/updates/2026-12-29.json"
+          ],
+          "baseCommit": "bf44f567a8ad2fe09d919c1ae6c70049d1e2ebfd",
+          "noticeSource": "https://fin.land.naver.com/articles/2670224786",
+          "verification": "지정 링크의 공개 통계 화면 확인 시 /404.html로 이동. 네이버 부동산의 자동 수집·재가공 제한 안내를 고려해 개별 매물 일괄 수집은 하지 않음. 공개 검색 및 관련 자료에서 해당일 구역별 명시 프리미엄 집계 미확인. 기존 표본·평균·최저·최대·일별 이력과 대조하여 일치 확인.",
+          "deploymentVerified": false,
+          "publicScreenVerified": false,
+          "githubSaved": false
         }
       ]
     },
@@ -281,6 +309,34 @@
           ],
           "publicScreenVerified": false,
           "source": "https://naver.me/5c87plL3"
+        },
+        {
+          "asOf": "2026-12-29T10:11:18.842+09:00",
+          "scope": "public_premium_statistics_retry",
+          "source": "https://naver.me/5c87plL3",
+          "status": "failed_preserved",
+          "complete": false,
+          "newCount": 0,
+          "correctedCount": 0,
+          "dailyTotal": 0,
+          "surveyDate": "2026-12-25",
+          "previousSurveyPreserved": true,
+          "previousSampleCount": 29,
+          "previousAverage": 13.161034482758621,
+          "previousMin": 12,
+          "previousMax": 17,
+          "reason": "12월 29일 북아현2구역 링크가 확인용 브라우저에서 오류 페이지로 이동했습니다. 당일 프리미엄 공개 집계를 확인하지 못해 12월 25일 조사값을 유지합니다.",
+          "resumeAt": "해당 구역의 집계·공개가 허용된 네이버 부동산 프리미엄 표본 또는 직접 확인한 집계 자료 확보 후 재개.",
+          "files": [
+            "index.html",
+            "data/updates/2026-12-29.json"
+          ],
+          "baseCommit": "bf44f567a8ad2fe09d919c1ae6c70049d1e2ebfd",
+          "noticeSource": "https://fin.land.naver.com/articles/2670224786",
+          "verification": "지정 링크의 공개 통계 화면 확인 시 /404.html로 이동. 네이버 부동산의 자동 수집·재가공 제한 안내를 고려해 개별 매물 일괄 수집은 하지 않음. 공개 검색 및 관련 자료에서 해당일 구역별 명시 프리미엄 집계 미확인. 기존 표본·평균·최저·최대·일별 이력과 대조하여 일치 확인.",
+          "deploymentVerified": false,
+          "publicScreenVerified": false,
+          "githubSaved": false
         }
       ]
     }
