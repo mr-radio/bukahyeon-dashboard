@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-31",
+  "timezone": "Asia/Seoul",
+  "asOf": "2026-12-31T07:21:32.871+09:00",
+  "items": {
+    "news": {
+      "asOf": "2026-12-31T07:21:32.871+09:00",
+      "newCount": 3,
+      "dailyTotal": 3,
+      "correctedCount": 0,
+      "complete": false,
+      "githubSaved": true,
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": null,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "counts": {
+        "news": 3,
+        "blog": 0,
+        "cafe": 0
+      },
+      "addedURLs": [
+        "https://www.arunews.com/news/articleView.html?idxno=71388",
+        "https://www.arunews.com/news/articleView.html?idxno=71386",
+        "https://www.arunews.com/news/articleView.html?idxno=71379"
+      ],
+      "reason": "네이버 최신순 북아현 재개발 및 공개 검색 결과, 언론사 입찰공고 원문 제목·게시일을 대조해 서로 다른 용역 공고 3건 등록. 블로그·카페는 원문 접근 제한으로 게시 보류, 나머지 변형 검색과 관련도순 미완료.",
+      "resumeAt": "허용된 네이버 블로그·공개 카페 원문 및 북아현 변형 키워드 관련도순 추가 확인."
+    },
+    "blogs": {
+      "asOf": "2026-12-31T07:21:32.871+09:00",
+      "newCount": 0,
+      "dailyTotal": 0,
+      "correctedCount": 0,
+      "complete": false,
+      "githubSaved": false,
+      "files": [],
+      "dataCommit": null,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "counts": {
+        "ahyeonddu": 0,
+        "philipcommunications": 0,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 0,
+        "joyland7499": 0
+      },
+      "reason": "네이버 블로그 원문 접근 제한으로 기존 자료 유지. 아현뚜 신규 공유 링크 후보 1건은 본문 미검증으로 미등록. 6개 모두 신규 0건 확정이 아님.",
+      "resumeAt": "6개 지정 블로그 허용된 공개 원문 확보와 카테고리·게시일 대조."
+    },
+    "seoul": {
+      "asOf": "2026-12-31T07:21:32.871+09:00",
+      "newCount": 6,
+      "dailyTotal": 6,
+      "correctedCount": 0,
+      "complete": false,
+      "githubSaved": true,
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": null,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "addedURLs": [
+        "https://view.asiae.co.kr/article/2026123010025025206",
+        "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097332",
+        "https://www.news1.kr/realestate/general/6403129",
+        "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301452521370380",
+        "https://www.mt.co.kr/estate/2026/12/31/2026123019172264416",
+        "https://www.cnbizm.com/news/articleView.html?idxno=326468"
+      ],
+      "reason": "네이버 서울 재개발·재건축 정비사업 최신순 검색에서 원문 6건 확인, 중복 사건·기사 제외. 추가 검색어 전수조사 미완료.",
+      "resumeAt": "다른 검색어 및 관련도순 추가 확인."
+    },
+    "chat": {
+      "asOf": "2026-12-31T07:21:32.871+09:00",
+      "newCount": 1,
+      "dailyTotal": 1,
+      "correctedCount": 0,
+      "complete": true,
+      "githubSaved": true,
+      "files": [
+        "index.html",
+        "data/chat/2026-12-30.json",
+        "briefing/2026-12-30.html"
+      ],
+      "dataCommit": null,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "date": "2026-12-30",
+      "sourceSavedAt": "2026-12-31T07:11:55+09:00",
+      "sourceEnd": "2026-12-31T07:02:00+09:00",
+      "cutoff": "2026-12-30T23:59:59+09:00",
+      "lastIncluded": "2026-12-30T23:59:00+09:00",
+      "reason": "최신 대화 파일의 12월 30일 자정 시작부터 오후 11:59 마지막 발언 및 다음 날짜 경계 확인. 39,286자 전체 6개 발언경계 단위 검토. 주요사항 5개, 상세 11개. 개인 식별정보와 미확인 사진 내용 제외."
+    },
+    "satire": {
+      "asOf": "2026-12-31T07:21:32.871+09:00",
+      "newCount": 0,
+      "dailyTotal": 0,
+      "correctedCount": 0,
+      "complete": true,
+      "githubSaved": false,
+      "files": [],
+      "dataCommit": null,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "status": "not_published",
+      "reason": "12월 29일 공개 종료 상태 유지. 복원·게시하지 않음."
+    },
+    "nearby": {
+      "asOf": "2026-12-31T07:21:32.871+09:00",
+      "newCount": 0,
+      "dailyTotal": 0,
+      "correctedCount": 0,
+      "complete": true,
+      "githubSaved": true,
+      "files": [
+        "index.html"
+      ],
+      "dataCommit": null,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "sourceDate": "2026-12-30",
+      "trades": [
+        {
+          "name": "경희궁자이 2단지",
+          "price": 27.75,
+          "size": "84.84㎡",
+          "date": "2026-11-21",
+          "floor": "7층",
+          "url": "https://www.jipgam.kr/seoul/apt/11110-2445",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-31",
+          "collectionNote": "12월 31일 확인(12월 30일까지 신고된 자료). 전용 84㎡대 최신 계약과 해제 여부 변동 없음."
+        },
+        {
+          "name": "마포래미안푸르지오 2단지",
+          "price": 26.65,
+          "size": "84.60㎡",
+          "date": "2026-09-29",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/11440-5406",
+          "tradeType": "매매",
+          "checkedAt": "2026-12-31",
+          "collectionNote": "12월 31일 확인(12월 30일까지 신고된 자료). 전용 84㎡대 최신 계약과 해제 여부 변동 없음."
+        },
+        {
+          "name": "마포자이힐스테이트 라첼스",
+          "price": 31.5,
+          "size": "84.99㎡",
+          "date": "2026-12-04",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html",
+          "tradeType": "입주권",
+          "checkedAt": "2026-12-31",
+          "collectionNote": "12월 31일 확인(12월 30일까지 신고된 자료). 전용 84㎡대 최신 계약과 해제 여부 변동 없음."
+        }
+      ],
+      "reason": "집감 12월 30일까지 신고된 원문 최근 거래표를 확인. 비교 3개 단지 전용 84㎡대 최신 거래와 해제 여부 변동 없음. 확인일만 갱신."
+    },
+    "premium3": {
+      "asOf": "2026-12-31T07:21:32.871+09:00",
+      "newCount": 0,
+      "dailyTotal": 0,
+      "correctedCount": 0,
+      "complete": false,
+      "githubSaved": false,
+      "files": [],
+      "dataCommit": null,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "status": "failed_preserved",
+      "scope": "not_updated",
+      "surveyDate": "2026-12-25",
+      "previousSampleCount": 41,
+      "previousAverage": 10.597560975609756,
+      "previousMin": 9.2,
+      "previousMax": 12,
+      "source": "https://naver.me/G6RJIqgQ",
+      "reason": "직전 12월 30일 네이버 부동산 개별 매물 자동 수집·재가공 제한이 확인되어 동일 제한에 대한 재시도를 하지 않음. 신규 허용 표본 미확보. 기존 시세·조사일·이력 보존.",
+      "resumeAt": "사용자가 직접 제공한 개별 매물 프리미엄 표본 또는 집계·공개가 허용되는 최신 네이버 자료 확보."
+    },
+    "premium2": {
+      "asOf": "2026-12-31T07:21:32.871+09:00",
+      "newCount": 0,
+      "dailyTotal": 0,
+      "correctedCount": 0,
+      "complete": false,
+      "githubSaved": false,
+      "files": [],
+      "dataCommit": null,
+      "deploymentVerified": false,
+      "publicScreenVerified": false,
+      "status": "failed_preserved",
+      "scope": "not_updated",
+      "surveyDate": "2026-12-25",
+      "previousSampleCount": 29,
+      "previousAverage": 13.161034482758621,
+      "previousMin": 12,
+      "previousMax": 17,
+      "source": "https://naver.me/5c87plL3",
+      "reason": "직전 12월 30일 지정 링크 오류 및 개별 매물 자동 수집 제한 확인 이후 신규 허용 표본 미확보. 오늘 신규 직접 수집은 시도하지 않음. 기존 조사값·이력 보존.",
+      "resumeAt": "사용자가 직접 제공한 개별 매물 프리미엄 표본 또는 집계·공개가 허용되는 최신 네이버 자료 확보."
+    }
+  },
+  "deploymentVerified": false,
+  "publicScreenVerified": false,
+  "mobileVerified": false,
+  "incomplete": [
+    "최근소식 블로그·카페 원문 및 변형 키워드/관련도순 추가 확인",
+    "지정 블로그 6개 원문",
+    "서울 정비사업 추가 검색어",
+    "2·3구역 오늘자 프리미엄",
+    "배포와 공개 화면 검증"
+  ],
+  "resumeAt": "최종 저장 후 배포 확인 및 미확인 공개 원문 확보",
+  "verification": {
+    "dataValidation": "DATA·CHAT_POSTS JSON 파싱, 인라인 JS 구문 확인, 기존 자료 보존, 시세 금액·이력·기존 기능 코드 동일"
+  }
+}
