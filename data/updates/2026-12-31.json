@@ -13,7 +13,7 @@
       "files": [
         "index.html"
       ],
-      "dataCommit": null,
+      "dataCommit": "6551034961b983e38a808a578dbb22025f8e6b7e",
       "deploymentVerified": false,
       "publicScreenVerified": false,
       "counts": {
@@ -61,7 +61,7 @@
       "files": [
         "index.html"
       ],
-      "dataCommit": null,
+      "dataCommit": "6551034961b983e38a808a578dbb22025f8e6b7e",
       "deploymentVerified": false,
       "publicScreenVerified": false,
       "addedURLs": [
@@ -87,7 +87,7 @@
         "data/chat/2026-12-30.json",
         "briefing/2026-12-30.html"
       ],
-      "dataCommit": null,
+      "dataCommit": "6551034961b983e38a808a578dbb22025f8e6b7e",
       "deploymentVerified": false,
       "publicScreenVerified": false,
       "date": "2026-12-30",
@@ -121,7 +121,7 @@
       "files": [
         "index.html"
       ],
-      "dataCommit": null,
+      "dataCommit": "6551034961b983e38a808a578dbb22025f8e6b7e",
       "deploymentVerified": false,
       "publicScreenVerified": false,
       "sourceDate": "2026-12-30",
@@ -217,8 +217,16 @@
     "2·3구역 오늘자 프리미엄",
     "배포와 공개 화면 검증"
   ],
-  "resumeAt": "최종 저장 후 배포 확인 및 미확인 공개 원문 확보",
+  "resumeAt": "GitHub Pages 배포 성공 및 공개 화면 오늘 자료 반영 검증부터 재개. 이후 미확인 원문과 허용된 프리미엄 표본 확보.",
   "verification": {
-    "dataValidation": "DATA·CHAT_POSTS JSON 파싱, 인라인 JS 구문 확인, 기존 자료 보존, 시세 금액·이력·기존 기능 코드 동일"
-  }
+    "dataValidation": "DATA·CHAT_POSTS JSON 파싱, 인라인 JS 구문 확인, 기존 자료 보존, 시세 금액·이력·기존 기능 코드 동일",
+    "githubSaved": "4개 연동 파일을 한 커밋으로 저장, 커밋 및 main 재조회 일치",
+    "githubPages": "queued",
+    "publicScreen": "이전 버전 표시: 브리핑 12월 29일, 최근소식 228건, 서울정비사업 191건. 오늘 변경 미반영",
+    "mobileViewport": "390×844, 기존 버전만 검증. 신규 화면 기능 검증 보류",
+    "publicCheckAt": "2026-12-31T07:25:07.283+09:00"
+  },
+  "verifiedCommit": "6551034961b983e38a808a578dbb22025f8e6b7e",
+  "verifiedAt": "2026-12-31T07:25:07.283+09:00",
+  "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52852136018"
 }
