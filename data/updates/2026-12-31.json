@@ -1,67 +1,84 @@
 {
   "date": "2026-12-31",
   "timezone": "Asia/Seoul",
-  "asOf": "2026-12-31T07:21:32.871+09:00",
+  "asOf": "2026-12-31T07:37:31.742+09:00",
   "items": {
     "news": {
-      "asOf": "2026-12-31T07:21:32.871+09:00",
-      "newCount": 3,
-      "dailyTotal": 3,
+      "asOf": "2026-12-31T07:37:31.742+09:00",
+      "newCount": 5,
+      "dailyTotal": 8,
       "correctedCount": 0,
       "complete": false,
       "githubSaved": true,
       "files": [
         "index.html"
       ],
-      "dataCommit": "6551034961b983e38a808a578dbb22025f8e6b7e",
+      "dataCommit": null,
       "deploymentVerified": false,
       "publicScreenVerified": false,
       "counts": {
-        "news": 3,
-        "blog": 0,
+        "news": 4,
+        "blog": 4,
         "cafe": 0
       },
       "addedURLs": [
         "https://www.arunews.com/news/articleView.html?idxno=71388",
         "https://www.arunews.com/news/articleView.html?idxno=71386",
-        "https://www.arunews.com/news/articleView.html?idxno=71379"
+        "https://www.arunews.com/news/articleView.html?idxno=71379",
+        "https://m.blog.naver.com/ahyeonddu/224536441202",
+        "https://m.blog.naver.com/heros0694/224536937530",
+        "https://m.blog.naver.com/joyland7499/224536741974",
+        "https://m.blog.naver.com/mr-radio/224536217769",
+        "https://magazine.hankyung.com/business/article/202612300466b"
       ],
-      "reason": "네이버 최신순 북아현 재개발 및 공개 검색 결과, 언론사 입찰공고 원문 제목·게시일을 대조해 서로 다른 용역 공고 3건 등록. 블로그·카페는 원문 접근 제한으로 게시 보류, 나머지 변형 검색과 관련도순 미완료.",
-      "resumeAt": "허용된 네이버 블로그·공개 카페 원문 및 북아현 변형 키워드 관련도순 추가 확인."
+      "reason": "네이버 공개 검색 및 확인한 지정 블로그 원문을 기존 등록분과 대조. 공개 카페는 메뉴만 열리고 본문 미확인으로 미등록. 매물 광고와 중복 사건 제외.",
+      "resumeAt": "나머지 변형 검색어와 관련도순 및 공개 카페 원문 확인",
+      "previousDataCommit": "6551034961b983e38a808a578dbb22025f8e6b7e",
+      "dataCommitRef": "이 작업기록과 같은 원자적 커밋"
     },
     "blogs": {
-      "asOf": "2026-12-31T07:21:32.871+09:00",
-      "newCount": 0,
-      "dailyTotal": 0,
+      "asOf": "2026-12-31T07:37:31.742+09:00",
+      "newCount": 5,
+      "dailyTotal": 5,
       "correctedCount": 0,
-      "complete": false,
-      "githubSaved": false,
-      "files": [],
+      "complete": true,
+      "githubSaved": true,
+      "files": [
+        "index.html"
+      ],
       "dataCommit": null,
       "deploymentVerified": false,
       "publicScreenVerified": false,
       "counts": {
-        "ahyeonddu": 0,
+        "ahyeonddu": 1,
         "philipcommunications": 0,
         "yoonyoung17": 0,
         "miryeo2032": 0,
-        "heros0694": 0,
-        "joyland7499": 0
+        "heros0694": 2,
+        "joyland7499": 2
       },
-      "reason": "네이버 블로그 원문 접근 제한으로 기존 자료 유지. 아현뚜 신규 공유 링크 후보 1건은 본문 미검증으로 미등록. 6개 모두 신규 0건 확정이 아님.",
-      "resumeAt": "6개 지정 블로그 허용된 공개 원문 확보와 카테고리·게시일 대조."
+      "reason": "6개 공개 목록과 지정 카테고리 및 신규 원문 대조. 본문 사진 링크 중 링크 미리보기·프로필·광고 가능성 있는 이미지를 제외해 등록.",
+      "addedURLs": [
+        "https://m.blog.naver.com/ahyeonddu/224536441202",
+        "https://m.blog.naver.com/heros0694/224536972187",
+        "https://m.blog.naver.com/heros0694/224536937530",
+        "https://m.blog.naver.com/joyland7499/224536741974",
+        "https://m.blog.naver.com/joyland7499/224536216989"
+      ],
+      "previousDataCommit": null,
+      "dataCommitRef": "이 작업기록과 같은 원자적 커밋"
     },
     "seoul": {
-      "asOf": "2026-12-31T07:21:32.871+09:00",
-      "newCount": 6,
-      "dailyTotal": 6,
+      "asOf": "2026-12-31T07:37:31.742+09:00",
+      "newCount": 4,
+      "dailyTotal": 10,
       "correctedCount": 0,
       "complete": false,
       "githubSaved": true,
       "files": [
         "index.html"
       ],
-      "dataCommit": "6551034961b983e38a808a578dbb22025f8e6b7e",
+      "dataCommit": null,
       "deploymentVerified": false,
       "publicScreenVerified": false,
       "addedURLs": [
@@ -70,10 +87,16 @@
         "https://www.news1.kr/realestate/general/6403129",
         "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301452521370380",
         "https://www.mt.co.kr/estate/2026/12/31/2026123019172264416",
-        "https://www.cnbizm.com/news/articleView.html?idxno=326468"
+        "https://www.cnbizm.com/news/articleView.html?idxno=326468",
+        "https://www.yna.co.kr/view/AKR20261231015700004",
+        "https://realty.chosun.com/site/data/html_dir/2026/12/30/2026123002411.html",
+        "https://www.newsis.com/view/NISX20261230_0003930110",
+        "https://www.kmib.co.kr/article/20261230501985"
       ],
-      "reason": "네이버 서울 재개발·재건축 정비사업 최신순 검색에서 원문 6건 확인, 중복 사건·기사 제외. 추가 검색어 전수조사 미완료.",
-      "resumeAt": "다른 검색어 및 관련도순 추가 확인."
+      "reason": "네이버 검색에서 연합뉴스·땅집고·뉴시스·국민일보 원문 확인. 반포현대의 확정 부과, 미아16구역 해제 현장 후속 취재 등 의미 있는 후속 기사 포함. 세운4구역 중복 제외.",
+      "resumeAt": "남은 변형 검색어 관련도순 확인",
+      "previousDataCommit": "6551034961b983e38a808a578dbb22025f8e6b7e",
+      "dataCommitRef": "이 작업기록과 같은 원자적 커밋"
     },
     "chat": {
       "asOf": "2026-12-31T07:21:32.871+09:00",
@@ -211,22 +234,125 @@
   "publicScreenVerified": false,
   "mobileVerified": false,
   "incomplete": [
-    "최근소식 블로그·카페 원문 및 변형 키워드/관련도순 추가 확인",
-    "지정 블로그 6개 원문",
-    "서울 정비사업 추가 검색어",
+    "최근소식 변형 검색어/관련도순 및 카페 원문 추가 확인",
+    "서울 정비사업 변형 검색어 관련도순",
     "2·3구역 오늘자 프리미엄",
     "배포와 공개 화면 검증"
   ],
-  "resumeAt": "GitHub Pages 배포 성공 및 공개 화면 오늘 자료 반영 검증부터 재개. 이후 미확인 원문과 허용된 프리미엄 표본 확보.",
+  "resumeAt": "최신 저장 커밋의 GitHub Pages 배포 성공·공개 화면 확인, 이후 미완료 수집",
   "verification": {
-    "dataValidation": "DATA·CHAT_POSTS JSON 파싱, 인라인 JS 구문 확인, 기존 자료 보존, 시세 금액·이력·기존 기능 코드 동일",
-    "githubSaved": "4개 연동 파일을 한 커밋으로 저장, 커밋 및 main 재조회 일치",
-    "githubPages": "queued",
-    "publicScreen": "이전 버전 표시: 브리핑 12월 29일, 최근소식 228건, 서울정비사업 191건. 오늘 변경 미반영",
-    "mobileViewport": "390×844, 기존 버전만 검증. 신규 화면 기능 검증 보류",
-    "publicCheckAt": "2026-12-31T07:25:07.283+09:00"
+    "dataValidation": "신규 URL·제목과 기존 자료 대조, DATA JSON 파싱 및 인라인 JS 구문 검사, 기존 자료/시세/브리핑/기능 코드 보존",
+    "githubSaved": "index.html과 이 기록을 동일 커밋으로 저장; 커밋 SHA는 이 파일의 GitHub 변경 이력 참조",
+    "githubPages": "pending",
+    "publicScreen": "신규 커밋 배포 후 검증 필요",
+    "mobileViewport": "신규 버전 검증 필요"
   },
   "verifiedCommit": "6551034961b983e38a808a578dbb22025f8e6b7e",
   "verifiedAt": "2026-12-31T07:25:07.283+09:00",
-  "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52852136018"
+  "workflow": "https://github.com/mr-radio/bukahyeon-dashboard/actions/runs/52852136018",
+  "previousAttempts": [
+    {
+      "asOf": "2026-12-31T07:21:32.871+09:00",
+      "items": {
+        "news": {
+          "asOf": "2026-12-31T07:37:31.742+09:00",
+          "newCount": 5,
+          "dailyTotal": 8,
+          "correctedCount": 0,
+          "complete": false,
+          "githubSaved": true,
+          "files": [
+            "index.html"
+          ],
+          "dataCommit": "6551034961b983e38a808a578dbb22025f8e6b7e",
+          "deploymentVerified": false,
+          "publicScreenVerified": false,
+          "counts": {
+            "news": 4,
+            "blog": 4,
+            "cafe": 0
+          },
+          "addedURLs": [
+            "https://www.arunews.com/news/articleView.html?idxno=71388",
+            "https://www.arunews.com/news/articleView.html?idxno=71386",
+            "https://www.arunews.com/news/articleView.html?idxno=71379",
+            "https://m.blog.naver.com/ahyeonddu/224536441202",
+            "https://m.blog.naver.com/heros0694/224536937530",
+            "https://m.blog.naver.com/joyland7499/224536741974",
+            "https://m.blog.naver.com/mr-radio/224536217769",
+            "https://magazine.hankyung.com/business/article/202612300466b"
+          ],
+          "reason": "네이버 공개 검색 및 확인한 지정 블로그 원문을 기존 등록분과 대조. 공개 카페는 메뉴만 열리고 본문 미확인으로 미등록. 매물 광고와 중복 사건 제외.",
+          "resumeAt": "나머지 변형 검색어와 관련도순 및 공개 카페 원문 확인"
+        },
+        "blogs": {
+          "asOf": "2026-12-31T07:37:31.742+09:00",
+          "newCount": 5,
+          "dailyTotal": 5,
+          "correctedCount": 0,
+          "complete": true,
+          "githubSaved": true,
+          "files": [
+            "index.html"
+          ],
+          "dataCommit": null,
+          "deploymentVerified": false,
+          "publicScreenVerified": false,
+          "counts": {
+            "ahyeonddu": 1,
+            "philipcommunications": 0,
+            "yoonyoung17": 0,
+            "miryeo2032": 0,
+            "heros0694": 2,
+            "joyland7499": 2
+          },
+          "reason": "6개 공개 목록과 지정 카테고리 및 신규 원문 대조. 본문 사진 링크 중 링크 미리보기·프로필·광고 가능성 있는 이미지를 제외해 등록.",
+          "addedURLs": [
+            "https://m.blog.naver.com/ahyeonddu/224536441202",
+            "https://m.blog.naver.com/heros0694/224536972187",
+            "https://m.blog.naver.com/heros0694/224536937530",
+            "https://m.blog.naver.com/joyland7499/224536741974",
+            "https://m.blog.naver.com/joyland7499/224536216989"
+          ]
+        },
+        "seoul": {
+          "asOf": "2026-12-31T07:37:31.742+09:00",
+          "newCount": 4,
+          "dailyTotal": 10,
+          "correctedCount": 0,
+          "complete": false,
+          "githubSaved": true,
+          "files": [
+            "index.html"
+          ],
+          "dataCommit": "6551034961b983e38a808a578dbb22025f8e6b7e",
+          "deploymentVerified": false,
+          "publicScreenVerified": false,
+          "addedURLs": [
+            "https://view.asiae.co.kr/article/2026123010025025206",
+            "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097332",
+            "https://www.news1.kr/realestate/general/6403129",
+            "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301452521370380",
+            "https://www.mt.co.kr/estate/2026/12/31/2026123019172264416",
+            "https://www.cnbizm.com/news/articleView.html?idxno=326468",
+            "https://www.yna.co.kr/view/AKR20261231015700004",
+            "https://realty.chosun.com/site/data/html_dir/2026/12/30/2026123002411.html",
+            "https://www.newsis.com/view/NISX20261230_0003930110",
+            "https://www.kmib.co.kr/article/20261230501985"
+          ],
+          "reason": "네이버 검색에서 연합뉴스·땅집고·뉴시스·국민일보 원문 확인. 반포현대의 확정 부과, 미아16구역 해제 현장 후속 취재 등 의미 있는 후속 기사 포함. 세운4구역 중복 제외.",
+          "resumeAt": "남은 변형 검색어 관련도순 확인"
+        }
+      },
+      "verification": {
+        "dataValidation": "DATA·CHAT_POSTS JSON 파싱, 인라인 JS 구문 확인, 기존 자료 보존, 시세 금액·이력·기존 기능 코드 동일",
+        "githubSaved": "4개 연동 파일을 한 커밋으로 저장, 커밋 및 main 재조회 일치",
+        "githubPages": "queued",
+        "publicScreen": "이전 버전 표시: 브리핑 12월 29일, 최근소식 228건, 서울정비사업 191건. 오늘 변경 미반영",
+        "mobileViewport": "390×844, 기존 버전만 검증. 신규 화면 기능 검증 보류",
+        "publicCheckAt": "2026-12-31T07:25:07.283+09:00"
+      }
+    }
+  ],
+  "baseCommit": "083f8b861ff4d908559e75cc151d04a5b3cdfff3"
 }
