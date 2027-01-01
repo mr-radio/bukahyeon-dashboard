@@ -73,7 +73,7 @@ const contentIds = {
   news: DATA.news.map(item => item.url),
   seoul: DATA.seoul.map(item => item.url),
   blogs: DATA.bloggers.flatMap(blogger => bloggerPosts(blogger).map(post => post.url)),
-  chat: CHAT_POSTS.filter(post => post.summary).map(post => post.id)
+  chat: CHAT_POSTS.filter(post => post.summary).flatMap(post => post.daily ? [post.daily.id,post.id] : [post.id])
 };
 const storedSeen = readStored(SEEN_KEY, {});
 const seenIds = Object.fromEntries(Object.entries(contentIds).map(([key, ids]) =>
@@ -202,7 +202,7 @@ function homeTiles() {
     const posts = bloggerPosts(blogger);
     return `<div class="minirow blog-row"><div class="desc"><span class="row-title" title="${esc(blogger.name)}">${posts.some(post => newIds.blogs.has(post.url)) ? newMark() : ''}${esc(blogger.name)}</span></div><span class="pill">${posts.length}건</span></div>`;
   }).join('');
-  const chatMarkup = newestFirst(CHAT_POSTS).filter(post => post.summary).slice(0, 5).map(post =>
+  const chatMarkup = newestFirst(CHAT_POSTS).flatMap(post=>post.daily?[post.daily,post]:[post]).filter(post => post.summary).slice(0, 5).map(post =>
     `<div class="minirow"><div class="desc"><small>${esc(post.date.slice(5).replace('-', '.'))} 브리핑</small><span class="row-title">${badgeIfNew('chat', post.id)}${esc(post.title.replace(/^.*?·\s*/, ''))}</span></div></div>`).join('') || '<p class="empty">등록된 요약 없음</p>';
   $('priceTile').innerHTML = `<div class="pricegrid">${['3', '2'].map(zone =>
     `<div class="pricebox ${zone === '3' ? 'primary' : ''}"><small>${zone}구역</small><strong>${money(latestPremium(zone).value)}</strong>${weeklyComparison(zone) ? changeHtml(zone) : '<span class="delta">전주 비교 자료 없음</span>'}</div>`).join('')}</div>
@@ -340,7 +340,11 @@ async function shareBlogger(id){
 
 // Date-specific share URLs reuse the existing published briefing data.
 const chatShareIcon = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></svg>';
-const chatTypeName = () => '브리핑';
+const chatEntryFor = (date,type) => {
+  const day=CHAT_POSTS.find(item=>item.date===date);
+  return type==='daily'?day?.daily:day;
+};
+const chatTypeName = type => type==='daily'?'일반 브리핑':'브리핑';
 const chatTitle = post => (post.title || '').replace(/^.*?·\s*/, '');
 const chatText = post => post.summary;
 const chatId = post => post.id;
@@ -366,17 +370,17 @@ function chatActions(post,type,fold=false){
 }
 function chatArticle(post,type,open=false){
   const title=chatTitle(post,type);
-  return '<div class="chat-share-row chat-type-'+type+'"><details class="chat-brief chat-entry" data-chat-date="'+esc(post.date)+'" data-chat-type="'+type+'"'+(open?' open':'')+'><summary><span class="chat-type-label">'+chatTypeName(type)+'</span> '+badgeIfNew('chat',chatId(post,type))+esc(title)+'</summary><div class="chat-entry-body">'+chatArticleBody(post,type)+chatActions(post,type,true)+'</div></details>'+chatShareButton(post,type)+'</div>';
+  return '<div class="chat-share-row chat-type-briefing"><details class="chat-brief chat-entry" data-chat-date="'+esc(post.date)+'" data-chat-type="'+type+'"'+(open?' open':'')+'><summary><span class="chat-type-label">'+chatTypeName(type)+'</span> '+badgeIfNew('chat',chatId(post,type))+esc(title)+'</summary><div class="chat-entry-body">'+chatArticleBody(post,type)+chatActions(post,type,true)+'</div></details>'+chatShareButton(post,type)+'</div>';
 }
 function chatDetail() {
   const cards=newestFirst(CHAT_POSTS).filter(post=>post.summary).map(post=>{
     const dateLabel=post.title?.split(/\s*·\s*/)[0]||post.date.replaceAll('-','.');
-    return '<article class="chat-date-card"><time datetime="'+esc(post.date)+'">'+esc(dateLabel)+'</time>'+chatArticle(post,'briefing')+'</article>';
+    return '<article class="chat-date-card"><time datetime="'+esc(post.date)+'">'+esc(dateLabel)+'</time>'+(post.daily?chatArticle(post.daily,'daily'):'')+chatArticle(post,'briefing')+'</article>';
   }).join('');
   return '<div class="chat-date-list">'+(cards||'<p class="empty">등록된 글이 없습니다.</p>')+'</div>';
 }
 function chatDayDetail(date,type='briefing') {
-  const post=CHAT_POSTS.find(item=>item.date===date);
+  const post=chatEntryFor(date,type);
   const nav='<div class="chat-day-nav"><a href="#chat">다른 날짜 보기</a><button type="button" data-page="home">전체 대시보드 보기</button></div>';
   if(!post||!chatHas(post,type))return '<p class="panel">해당 날짜의 글이 없습니다.</p>'+nav;
   return '<article class="chat-date-card"><time datetime="'+esc(date)+'">'+esc(date.replaceAll('-','.'))+'</time>'+chatArticle(post,type,true)+'</article>'+nav;
@@ -397,12 +401,12 @@ function chatShareSummary(post) {
   return two.length<=150 ? two : points[0] || '';
 }
 async function shareChatDay(date,type='briefing') {
-  const post=CHAT_POSTS.find(item=>item.date===date);
+  const post=chatEntryFor(date,type);
   if(!post||!chatHas(post,type))return;
   const title=chatTitle(post,type);
   const message='[아현뚜방 '+chatTypeName(type)+'] '+date+'\n'+title+'\n\n'+chatText(post,type);
   const root=new URL('./',location.href),target=new URL(root);
-  target.hash='chat/'+date;
+  target.hash='chat/'+date+(type==='daily'?'/daily':'');
   const shareTarget=target;
   const dialog=$('pwaDialog'),body=$('pwaBody'),status=$('pwaStatus');
   $('pwaTitle').textContent=chatTypeName(type)+' 공유';
@@ -424,8 +428,8 @@ async function shareChatDay(date,type='briefing') {
     catch(error){if(error.name!=='AbortError')status.textContent='주소를 복사해 공유해 주세요.'}
   };
   // Keep existing briefing preview URLs for rich Kakao link cards, with hash fallback.
-  if(type==='briefing'){
-    const preview=new URL('briefing/'+date+'.html',root);
+  if(type==='briefing'||type==='daily'){
+    const preview=new URL('briefing/'+date+(type==='daily'?'-daily':'')+'.html',root);
     const linkButtons=[$('chatCopyLink'),$('chatShareNative')].filter(Boolean);
     linkButtons.forEach(button=>button.disabled=true);
     try{const available=await Promise.race([fetch(preview.href,{method:'HEAD',cache:'no-cache'}).then(r=>r.ok),new Promise(resolve=>setTimeout(()=>resolve(false),1800))]);
@@ -453,12 +457,12 @@ function renderRoute() {
     history.replaceState(null, '', location.pathname + location.search + '#chat');
     page = 'chat';
   }
-  const chatDay = /^chat\/(\d{4}-\d{2}-\d{2})$/.exec(page);
+  const chatDay = /^chat\/(\d{4}-\d{2}-\d{2})(?:\/(daily))?$/.exec(page);
   const blogMatch=/^blog\/([a-z0-9_-]+)$/.exec(page);
   const selectedBlogger=blogMatch?DATA.bloggers.find(b=>b.id===blogMatch[1]):null;
   const hotMatch=/^hot\/([a-z0-9_-]+)$/.exec(page);
   const selectedHot=hotMatch?approvedHotIssues().find(item=>item.id===hotMatch[1]):null;
-  const route = selectedBlogger ? [selectedBlogger.name,()=>bloggerDetail(selectedBlogger)] : chatDay ? ['아현뚜방 브리핑', () => chatDayDetail(chatDay[1])] : hotMatch ? ['핫이슈',()=>hotIssueDetail(hotMatch[1])] : Object.hasOwn(routes, page) ? routes[page] : null;
+  const route = selectedBlogger ? [selectedBlogger.name,()=>bloggerDetail(selectedBlogger)] : chatDay ? ['아현뚜방 브리핑', () => chatDayDetail(chatDay[1],chatDay[2])] : hotMatch ? ['핫이슈',()=>hotIssueDetail(hotMatch[1])] : Object.hasOwn(routes, page) ? routes[page] : null;
   document.title = selectedBlogger ? selectedBlogger.name+' | 북아현3구역 블로그' : chatDay ? '아현뚜방 브리핑 · '+chatDay[1]+' | 북아현3구역' : selectedHot ? selectedHot.title+' | 북아현3구역 핫이슈' : '북아현3구역 브리핑 | 재개발 시세·소식 대시보드';
   document.body.classList.toggle('view-home', !route);
   $('dashboard').hidden = Boolean(route);
@@ -481,7 +485,7 @@ function renderRoute() {
       seenIds.blogs=[...seen];saveSeen();
     }
     if (chatDay) {
-      markChatRead(CHAT_POSTS.find(item => item.date === chatDay[1]), 'briefing');
+      markChatRead(chatEntryFor(chatDay[1],chatDay[2]),chatDay[2]||'briefing');
       $('detailContent').querySelector('summary .new-flag')?.remove();
     }
   } else {
@@ -550,7 +554,7 @@ briefingContainer.addEventListener('click', event => {
   brief.open = shouldOpen;
   if (!shouldOpen) return;
   if(brief.dataset.chatDate){
-    markChatRead(CHAT_POSTS.find(p=>p.date===brief.dataset.chatDate),brief.dataset.chatType);
+    markChatRead(chatEntryFor(brief.dataset.chatDate,brief.dataset.chatType),brief.dataset.chatType);
     summary.querySelector('.new-flag')?.remove();
   }
   brief.querySelectorAll('img[data-src]').forEach(img=>{img.src=img.dataset.src;img.removeAttribute('data-src')});

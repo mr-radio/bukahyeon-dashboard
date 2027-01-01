@@ -79,22 +79,28 @@
       "deploymentVerified": true
     },
     "chat": {
-      "asOf": "2027-01-01T09:37:52.680+09:00",
-      "newCount": 0,
-      "dailyTotal": 0,
+      "asOf": "2027-01-01T09:42:57.168+09:00",
+      "through": "2026-12-31T23:59:59+09:00",
+      "newCount": 1,
+      "dailyTotal": 1,
       "correctedCount": 0,
       "complete": true,
-      "status": "checked",
-      "files": [],
-      "addedURLs": [],
-      "through": "2026-12-31T23:59:59+09:00",
       "dates": {
         "2026-12-31": {
-          "status": "existing_special_preserved",
-          "lastMessage": "21:56",
-          "note": "특집 이후 대화까지 확인. 기존 확정 문안 및 날짜별 단일 게시 유지."
+          "status": "daily_added_special_preserved",
+          "id": "chat-2026-12-31-daily-v1",
+          "sections": 11,
+          "lastMessage": "21:56"
         }
-      }
+      },
+      "files": [
+        "index.html",
+        "data/chat/2026-12-31.json",
+        "assets/app.js",
+        "sw.js",
+        "briefing/2026-12-31-daily.html"
+      ],
+      "deployment": "pending"
     },
     "nearby": {
       "asOf": "2027-01-01T09:37:52.680+09:00",
@@ -195,6 +201,10 @@
   },
   "files": [
     "index.html",
+    "data/chat/2026-12-31.json",
+    "assets/app.js",
+    "sw.js",
+    "briefing/2026-12-31-daily.html",
     "data/updates/2027-01-01.json"
   ],
   "deployment": {
@@ -220,5 +230,27 @@
     "premium3",
     "premium2"
   ],
-  "dataCommit": "485e46cc5f1d7f75d4337433162aa7d6d6e344b8"
+  "dataCommit": "485e46cc5f1d7f75d4337433162aa7d6d6e344b8",
+  "history": [
+    {
+      "chat": {
+        "asOf": "2027-01-01T09:37:52.680+09:00",
+        "newCount": 0,
+        "dailyTotal": 0,
+        "correctedCount": 0,
+        "complete": true,
+        "status": "checked",
+        "files": [],
+        "addedURLs": [],
+        "through": "2026-12-31T23:59:59+09:00",
+        "dates": {
+          "2026-12-31": {
+            "status": "existing_special_preserved",
+            "lastMessage": "21:56",
+            "note": "특집 이후 대화까지 확인. 기존 확정 문안 및 날짜별 단일 게시 유지."
+          }
+        }
+      }
+    }
+  ]
 }
