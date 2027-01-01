@@ -100,7 +100,17 @@
         "sw.js",
         "briefing/2026-12-31-daily.html"
       ],
-      "deployment": "pending"
+      "deployment": "success",
+      "dataCommit": "265c4274b5a00c3716dae87f252e22cc693e21b0",
+      "githubSaved": true,
+      "runId": 53064020506,
+      "publicScreenVerified": true,
+      "verifiedAt": "2027-01-01T09:44:35.577+09:00",
+      "checks": [
+        "날짜별 JSON과 CHAT_POSTS 일치, 기존 특집 제목·본문·ID 동일",
+        "390px 홈, 날짜 카드 42개, 12월 31일 일반 브리핑과 특집 각각 표시",
+        "기본 접힘·자동 접기·제목 상단·본문 복사·두 공유 주소 새 창 직접 접속 확인"
+      ]
     },
     "nearby": {
       "asOf": "2027-01-01T09:37:52.680+09:00",
