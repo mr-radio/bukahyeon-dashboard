@@ -1,0 +1,186 @@
+{
+  "date": "2027-01-02",
+  "timezone": "Asia/Seoul",
+  "asOf": "2027-01-02T07:27:47.797+09:00",
+  "baseCommit": "4a0499cd9f237a664fca953d55a717c10f9d773c",
+  "items": {
+    "news": {
+      "asOf": "2027-01-02T07:27:47.797+09:00",
+      "newCount": 10,
+      "dailyTotal": 10,
+      "complete": false,
+      "status": "partial",
+      "addedURLs": [
+        "https://m.blog.naver.com/mr-radio/224539959562",
+        "https://m.blog.naver.com/mr-radio/224539943224",
+        "https://m.blog.naver.com/mr-radio/224539225333",
+        "https://m.blog.naver.com/buk3story/224539749602",
+        "https://m.blog.naver.com/buk3story/224539595160",
+        "https://m.blog.naver.com/buk3story/224539566718",
+        "https://m.blog.naver.com/buk3story/224539232773",
+        "https://m.blog.naver.com/buk3story/224539178744",
+        "https://m.blog.naver.com/buk3story/224538482914",
+        "https://m.blog.naver.com/joyland7499/224539260645"
+      ],
+      "note": "네이버 통합/블로그 최신순, 주요 검색 변형 원문 확인. 동일 신년사 기사 및 광고·무관 글 제외. 카페 원문 신규 확인 불가 및 일부 검색 범위 미완료.",
+      "resumeAt": "네이버 공개 카페 및 추가 검색 변형 확인"
+    },
+    "blogs": {
+      "asOf": "2027-01-02T07:27:47.797+09:00",
+      "newCount": 1,
+      "dailyTotal": 1,
+      "complete": true,
+      "status": "checked",
+      "byBlogger": {
+        "ahyeonddu": 0,
+        "philipcommunications": 0,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 0,
+        "joyland7499": 1
+      },
+      "addedURLs": [
+        "https://m.blog.naver.com/joyland7499/224539260645"
+      ],
+      "note": "6곳 목록과 기존 최신 등록 비교. 부동산랜드북아현 신년인사 글 원문 확인, 전체 범위 블로그 카테고리 번호 미노출로 필드 생략."
+    },
+    "seoul": {
+      "asOf": "2027-01-02T07:27:47.797+09:00",
+      "newCount": 6,
+      "dailyTotal": 6,
+      "complete": false,
+      "status": "partial",
+      "addedURLs": [
+        "https://news.mtn.co.kr/article/2027010117440757514",
+        "https://www.newsis.com/view/NISX20261231_0003931752",
+        "https://www.mk.co.kr/news/politics/12247841",
+        "https://www.mk.co.kr/news/realestate/12247843",
+        "https://www.hankyung.com/article/2027010151721",
+        "https://www.dpnews.co.kr/news/articleView.html?idxno=3037"
+      ],
+      "note": "네이버 뉴스 최신순 검색. 중복 기사·일자 불일치 자료 제외. 추가 관련도 검색 여지 있음.",
+      "resumeAt": "서울 정비사업 추가 관련도순 확인"
+    },
+    "chat": {
+      "asOf": "2027-01-02T07:27:47.797+09:00",
+      "newCount": 1,
+      "dailyTotal": 1,
+      "complete": true,
+      "status": "checked",
+      "through": "2027-01-01T23:59:59+09:00",
+      "dates": {
+        "2027-01-01": {
+          "status": "added",
+          "lastMessage": "23:39",
+          "id": "chat-2027-01-01-detail-v1",
+          "sections": 10
+        }
+      },
+      "files": [
+        "data/chat/2027-01-01.json",
+        "index.html",
+        "briefing/2027-01-01.html"
+      ]
+    },
+    "nearby": {
+      "asOf": "2027-01-02T07:27:47.797+09:00",
+      "newCount": 0,
+      "dailyTotal": 0,
+      "complete": true,
+      "status": "checked",
+      "trades": [
+        {
+          "name": "경희궁자이 2단지",
+          "price": 27.75,
+          "size": "84.84㎡",
+          "date": "2026-11-21",
+          "floor": "7층",
+          "url": "https://www.jipgam.kr/seoul/apt/11110-2445",
+          "tradeType": "매매",
+          "checkedAt": "2027-01-02",
+          "collectionNote": "1월 2일 공개 거래표 확인. 전용 84㎡대 최신 계약과 해제 표기 변동 없음."
+        },
+        {
+          "name": "마포래미안푸르지오 2단지",
+          "price": 26.65,
+          "size": "84.60㎡",
+          "date": "2026-09-29",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/11440-5406",
+          "tradeType": "매매",
+          "checkedAt": "2027-01-02",
+          "collectionNote": "1월 2일 공개 거래표 확인. 전용 84㎡대 최신 계약과 해제 표기 변동 없음."
+        },
+        {
+          "name": "마포자이힐스테이트 라첼스",
+          "price": 31.5,
+          "size": "84.99㎡",
+          "date": "2026-12-04",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html",
+          "tradeType": "입주권",
+          "checkedAt": "2027-01-02",
+          "collectionNote": "1월 2일 공개 거래표 확인. 전용 84㎡대 최신 계약과 해제 표기 변동 없음."
+        }
+      ]
+    },
+    "premium3": {
+      "asOf": "2027-01-02T07:27:47.797+09:00",
+      "newCount": 1,
+      "dailyTotal": 1,
+      "complete": false,
+      "status": "success",
+      "scope": "partial",
+      "surveyDate": "2027-01-02",
+      "totalAdvertised": 43,
+      "sampleCount": 23,
+      "average": 10.430434782608696,
+      "min": 9.2,
+      "max": 12,
+      "source": "https://naver.me/G6RJIqgQ",
+      "files": [
+        "data/premium/2027-01-02-3.json",
+        "index.html"
+      ],
+      "note": "(부분 조사) 네이버 표시 매물 43건 중 공개 목록 30행 확인. 명시 프리미엄 23건 집계(상세 확인 보완 2건), 금액 미표시·상세 미확인 7건 제외. 추가 목록 미노출로 전체 평균과 다를 수 있습니다.",
+      "resumeAt": "목록 누락 행·상세 미확인 및 묶음 매물 원문 노출 시 보완"
+    },
+    "premium2": {
+      "asOf": "2027-01-02T07:27:47.797+09:00",
+      "newCount": 1,
+      "dailyTotal": 1,
+      "complete": false,
+      "status": "success",
+      "scope": "partial",
+      "surveyDate": "2027-01-02",
+      "totalAdvertised": 33,
+      "sampleCount": 19,
+      "average": 13.03578947368421,
+      "min": 12,
+      "max": 16.48,
+      "source": "https://naver.me/5c87plL3",
+      "files": [
+        "data/premium/2027-01-02-2.json",
+        "index.html"
+      ],
+      "note": "(부분 조사) 네이버 표시 매물 33건 중 공개 목록 30행 확인. 명시 프리미엄 19건 집계(상세 확인 보완 3건), 금액 미표시·상세 미확인 7건·중복 가능 1건·묶음 3행 제외. 추가 목록 미노출로 전체 평균과 다를 수 있습니다.",
+      "resumeAt": "목록 누락 행·상세 미확인 및 묶음 매물 원문 노출 시 보완"
+    }
+  },
+  "files": [
+    "index.html",
+    "data/chat/2027-01-01.json",
+    "briefing/2027-01-01.html",
+    "data/premium/2027-01-02-3.json",
+    "data/premium/2027-01-02-2.json",
+    "data/updates/2027-01-02.json"
+  ],
+  "deployment": "pending",
+  "resumeAt": [
+    "news",
+    "seoul",
+    "premium3",
+    "premium2",
+    "deployment"
+  ]
+}
