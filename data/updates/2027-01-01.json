@@ -1,0 +1,190 @@
+{
+  "date": "2027-01-01",
+  "timezone": "Asia/Seoul",
+  "asOf": "2027-01-01T09:37:52.680+09:00",
+  "baseCommit": "ec8638d43f7136de4899d0e75be84866196f9399",
+  "items": {
+    "news": {
+      "asOf": "2027-01-01T09:37:52.680+09:00",
+      "newCount": 7,
+      "dailyTotal": 7,
+      "correctedCount": 0,
+      "complete": false,
+      "status": "partial",
+      "files": [
+        "index.html"
+      ],
+      "addedURLs": [
+        "https://m.blog.naver.com/buk3story/224538706727",
+        "https://m.blog.naver.com/valueestate/224538537045",
+        "https://m.blog.naver.com/mr-radio/224538289031",
+        "https://m.blog.naver.com/105959gg/224538163520",
+        "https://m.blog.naver.com/sj_h826/224537925736",
+        "https://m.blog.naver.com/ahyeonddu/224537625749",
+        "https://www.arunews.com/news/articleView.html?idxno=71387"
+      ],
+      "resumeAt": "네이버 검색 변형·공개 카페 원문 재확인(로그인 필요 게시물 제외)"
+    },
+    "blogs": {
+      "asOf": "2027-01-01T09:37:52.680+09:00",
+      "newCount": 4,
+      "dailyTotal": 4,
+      "correctedCount": 0,
+      "complete": true,
+      "status": "checked",
+      "files": [
+        "index.html"
+      ],
+      "addedURLs": [
+        "https://m.blog.naver.com/ahyeonddu/224537625749",
+        "https://m.blog.naver.com/joyland7499/224538254278",
+        "https://m.blog.naver.com/joyland7499/224537846169",
+        "https://m.blog.naver.com/joyland7499/224537588665"
+      ],
+      "byBlogger": {
+        "ahyeonddu": 1,
+        "philipcommunications": 0,
+        "yoonyoung17": 0,
+        "miryeo2032": 0,
+        "heros0694": 0,
+        "joyland7499": 3
+      }
+    },
+    "seoul": {
+      "asOf": "2027-01-01T09:37:52.680+09:00",
+      "newCount": 5,
+      "dailyTotal": 5,
+      "correctedCount": 0,
+      "complete": false,
+      "status": "partial",
+      "files": [
+        "index.html"
+      ],
+      "addedURLs": [
+        "https://view.asiae.co.kr/article/2026123111192638166",
+        "https://news.dealsitetv.com/articles/180615",
+        "https://go.seoul.co.kr/news/newsView.php?id=20261231500112&wlog_tag3=naver",
+        "https://www.news1.kr/local/seoul/6403630",
+        "https://biz.chosun.com/real_estate/real_estate_general/2026/12/30/YWMRDDOQ2JG6TIG4VHMU4LLSE4/"
+      ],
+      "resumeAt": "네이버 뉴스 정비사업 추가 검색 및 기존 등록 경계까지 대조"
+    },
+    "chat": {
+      "asOf": "2027-01-01T09:37:52.680+09:00",
+      "newCount": 0,
+      "dailyTotal": 0,
+      "correctedCount": 0,
+      "complete": true,
+      "status": "checked",
+      "files": [],
+      "addedURLs": [],
+      "through": "2026-12-31T23:59:59+09:00",
+      "dates": {
+        "2026-12-31": {
+          "status": "existing_special_preserved",
+          "lastMessage": "21:56",
+          "note": "특집 이후 대화까지 확인. 기존 확정 문안 및 날짜별 단일 게시 유지."
+        }
+      }
+    },
+    "nearby": {
+      "asOf": "2027-01-01T09:37:52.680+09:00",
+      "newCount": 0,
+      "dailyTotal": 0,
+      "correctedCount": 0,
+      "complete": true,
+      "status": "checked",
+      "files": [
+        "index.html"
+      ],
+      "addedURLs": [],
+      "trades": [
+        {
+          "name": "경희궁자이 2단지",
+          "price": 27.75,
+          "size": "84.84㎡",
+          "date": "2026-11-21",
+          "floor": "7층",
+          "url": "https://www.jipgam.kr/seoul/apt/11110-2445",
+          "tradeType": "매매",
+          "checkedAt": "2027-01-01",
+          "collectionNote": "1월 1일 확인(1월 1일까지 신고된 자료). 전용 84㎡대 최신 계약과 해제 여부 변동 없음."
+        },
+        {
+          "name": "마포래미안푸르지오 2단지",
+          "price": 26.65,
+          "size": "84.60㎡",
+          "date": "2026-09-29",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/11440-5406",
+          "tradeType": "매매",
+          "checkedAt": "2027-01-01",
+          "collectionNote": "1월 1일 확인(1월 1일까지 신고된 자료). 전용 84㎡대 최신 계약과 해제 여부 변동 없음."
+        },
+        {
+          "name": "마포자이힐스테이트 라첼스",
+          "price": 31.5,
+          "size": "84.99㎡",
+          "date": "2026-12-04",
+          "floor": "20층",
+          "url": "https://www.jipgam.kr/seoul/apt/fa41af0bed4d.html",
+          "tradeType": "입주권",
+          "checkedAt": "2027-01-01",
+          "collectionNote": "1월 1일 확인(1월 1일까지 신고된 자료). 전용 84㎡대 최신 계약과 해제 여부 변동 없음."
+        }
+      ]
+    },
+    "premium3": {
+      "asOf": "2027-01-01T09:37:52.680+09:00",
+      "newCount": 0,
+      "dailyTotal": 0,
+      "correctedCount": 0,
+      "complete": false,
+      "status": "failed_preserved",
+      "files": [
+        "index.html"
+      ],
+      "addedURLs": [],
+      "surveyDate": "2026-12-25",
+      "previousSampleCount": 41,
+      "previousAverage": 10.597560975609756,
+      "previousMin": 9.2,
+      "previousMax": 12,
+      "source": "https://naver.me/G6RJIqgQ",
+      "reason": "공개 집계 미확인 및 개별 매물 자동 수집 제한",
+      "resumeAt": "네이버 부동산 원문 표본 확보 후 재집계"
+    },
+    "premium2": {
+      "asOf": "2027-01-01T09:37:52.680+09:00",
+      "newCount": 0,
+      "dailyTotal": 0,
+      "correctedCount": 0,
+      "complete": false,
+      "status": "failed_preserved",
+      "files": [
+        "index.html"
+      ],
+      "addedURLs": [],
+      "surveyDate": "2026-12-25",
+      "previousSampleCount": 29,
+      "previousAverage": 13.161034482758621,
+      "previousMin": 12,
+      "previousMax": 17,
+      "source": "https://naver.me/5c87plL3",
+      "reason": "공개 집계 미확인 및 개별 매물 자동 수집 제한",
+      "resumeAt": "네이버 부동산 원문 표본 확보 후 재집계"
+    }
+  },
+  "files": [
+    "index.html",
+    "data/updates/2027-01-01.json"
+  ],
+  "deployment": "pending",
+  "resumeAt": [
+    "news",
+    "seoul",
+    "premium3",
+    "premium2",
+    "deployment"
+  ]
+}
